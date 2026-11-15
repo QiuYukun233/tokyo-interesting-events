@@ -20,7 +20,8 @@
     "apply-gate": "node scripts/apply-gate.mjs",
     "tag-candidates": "node scripts/tag-candidates.mjs",
     "push-cloud": "node scripts/push-cloud.mjs",
-    "collect-infra-tourism": "node scripts/collect-infra-tourism.mjs"
+    "collect-infra-tourism": "node scripts/collect-infra-tourism.mjs",
+    "set-turso-token": "node scripts/set-turso-token.mjs"
   },
   "dependencies": {
     "@libsql/client": "^0.17.4",
