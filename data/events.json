@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-03T14:01:07+09:00",
-  "updatedAtLabel": "今日 14:01",
+  "updatedAt": "2026-12-04T06:32:24+09:00",
+  "updatedAtLabel": "今日 06:32",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -16,11 +16,6 @@
       "name": "東京都公園協会 · 特別体験",
       "ok": true,
       "count": 1
-    },
-    {
-      "name": "JR-Cross",
-      "ok": true,
-      "count": 5
     },
     {
       "name": "My TOKYO",
@@ -70,7 +65,7 @@
     {
       "name": "東京都歴史文化財団 · 体験100",
       "ok": true,
-      "count": 52
+      "count": 51
     },
     {
       "name": "渋谷PARCO",
@@ -91,7 +86,7 @@
     {
       "name": "東京ミステリーサーカス",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "YOSHIMOTO ROPPONGI THEATER",
@@ -114,24 +109,14 @@
       "count": 1
     },
     {
-      "name": "CoRich舞台芸術！",
-      "ok": true,
-      "count": 323
-    },
-    {
-      "name": "スポーツエントリー",
-      "ok": true,
-      "count": 385
-    },
-    {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 49
+      "count": 52
     },
     {
       "name": "阿佐ヶ谷ロフトA",
       "ok": true,
-      "count": 50
+      "count": 52
     },
     {
       "name": "LOFT9 Shibuya",
@@ -141,12 +126,12 @@
     {
       "name": "Rock Cafe Loft",
       "ok": true,
-      "count": 34
+      "count": 37
     },
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 42
+      "count": 46
     },
     {
       "name": "東京ミニシアター上映時間",
@@ -162,6 +147,21 @@
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
       "count": 262
+    },
+    {
+      "name": "JR-Cross",
+      "ok": true,
+      "count": 5
+    },
+    {
+      "name": "CoRich舞台芸術！",
+      "ok": true,
+      "count": 323
+    },
+    {
+      "name": "スポーツエントリー",
+      "ok": true,
+      "count": 385
     }
   ],
   "events": [
@@ -493,8 +493,8 @@
       "time": "2026/12/14",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#3d66f5",
-      "symbol": "◒",
+      "color": "#6c59c8",
+      "symbol": "♪",
       "sourceUrl": "https://inclusion-art.jp/archive/event/2026/20261214-411.html",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "鑑賞サポート",
@@ -510,8 +510,8 @@
       "time": "2027/03/07",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#6c59c8",
-      "symbol": "♪",
+      "color": "#ef5b3f",
+      "symbol": "✦",
       "sourceUrl": "https://www.geigeki.jp/performance/theater414/",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "ワークショップ",
@@ -527,8 +527,8 @@
       "time": "2027/03/13",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#3d66f5",
-      "symbol": "◒",
+      "color": "#d6a72d",
+      "symbol": "●",
       "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "見学・ツアー",
