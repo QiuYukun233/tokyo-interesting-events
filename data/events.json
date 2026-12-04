@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T14:00:55+09:00",
-  "updatedAtLabel": "今日 14:00",
+  "updatedAt": "2026-12-04T20:02:54+09:00",
+  "updatedAtLabel": "今日 20:02",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -16,11 +16,6 @@
       "name": "東京都公園協会 · 特別体験",
       "ok": true,
       "count": 1
-    },
-    {
-      "name": "JR-Cross",
-      "ok": true,
-      "count": 6
     },
     {
       "name": "My TOKYO",
@@ -86,7 +81,7 @@
     {
       "name": "リアル脱出ゲーム吉祥寺店",
       "ok": true,
-      "count": 12
+      "count": 15
     },
     {
       "name": "東京ミステリーサーカス",
@@ -114,19 +109,9 @@
       "count": 1
     },
     {
-      "name": "CoRich舞台芸術！",
-      "ok": true,
-      "count": 318
-    },
-    {
-      "name": "スポーツエントリー",
-      "ok": true,
-      "count": 385
-    },
-    {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 52
+      "count": 53
     },
     {
       "name": "阿佐ヶ谷ロフトA",
@@ -136,7 +121,7 @@
     {
       "name": "LOFT9 Shibuya",
       "ok": true,
-      "count": 53
+      "count": 54
     },
     {
       "name": "Rock Cafe Loft",
@@ -162,6 +147,21 @@
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
       "count": 262
+    },
+    {
+      "name": "JR-Cross",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "CoRich舞台芸術！",
+      "ok": true,
+      "count": 318
+    },
+    {
+      "name": "スポーツエントリー",
+      "ok": true,
+      "count": 385
     }
   ],
   "events": [
