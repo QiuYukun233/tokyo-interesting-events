@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-04T20:02:54+09:00",
-  "updatedAtLabel": "今日 20:02",
+  "updatedAt": "2026-12-05T12:38:38+09:00",
+  "updatedAtLabel": "今日 12:38",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -65,7 +65,7 @@
     {
       "name": "東京都歴史文化財団 · 体験100",
       "ok": true,
-      "count": 51
+      "count": 50
     },
     {
       "name": "渋谷PARCO",
@@ -111,7 +111,7 @@
     {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 53
+      "count": 56
     },
     {
       "name": "阿佐ヶ谷ロフトA",
@@ -121,22 +121,22 @@
     {
       "name": "LOFT9 Shibuya",
       "ok": true,
-      "count": 54
+      "count": 55
     },
     {
       "name": "Rock Cafe Loft",
       "ok": true,
-      "count": 37
+      "count": 38
     },
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 47
+      "count": 45
     },
     {
       "name": "東京ミニシアター上映時間",
       "ok": true,
-      "count": 497
+      "count": 505
     },
     {
       "name": "東京都立産業貿易センター 台東館",
@@ -493,8 +493,8 @@
       "time": "2026/12/14",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#6c59c8",
-      "symbol": "♪",
+      "color": "#ef5b3f",
+      "symbol": "✦",
       "sourceUrl": "https://inclusion-art.jp/archive/event/2026/20261214-411.html",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "鑑賞サポート",
@@ -510,8 +510,8 @@
       "time": "2027/03/07",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#ef5b3f",
-      "symbol": "✦",
+      "color": "#6c59c8",
+      "symbol": "♪",
       "sourceUrl": "https://www.geigeki.jp/performance/theater414/",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "ワークショップ",
@@ -527,8 +527,8 @@
       "time": "2027/03/13",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#d6a72d",
-      "symbol": "●",
+      "color": "#3d66f5",
+      "symbol": "◒",
       "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "見学・ツアー",
