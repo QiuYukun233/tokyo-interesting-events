@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-06T14:00:50+09:00",
+  "updatedAt": "2026-12-07T12:24:37+09:00",
   "summary": {
-    "total": 6523,
-    "pending": 6043,
+    "total": 6543,
+    "pending": 6063,
     "published": 138,
     "rejected": 342,
     "byType": [
@@ -34,7 +34,7 @@
       {
         "objectType": "event",
         "state": "pending",
-        "n": 5029
+        "n": 5050
       },
       {
         "objectType": "event",
@@ -49,7 +49,7 @@
       {
         "objectType": "exhibition",
         "state": "pending",
-        "n": 517
+        "n": 516
       },
       {
         "objectType": "exhibition",
@@ -116,12 +116,17 @@
       {
         "source": "えん食べ",
         "state": "pending",
-        "n": 284
+        "n": 289
       },
       {
         "source": "My TOKYO",
         "state": "pending",
-        "n": 224
+        "n": 233
+      },
+      {
+        "source": "阿佐ヶ谷ロフトA",
+        "state": "pending",
+        "n": 182
       },
       {
         "source": "Tokyo Big Sight",
@@ -129,14 +134,9 @@
         "n": 181
       },
       {
-        "source": "阿佐ヶ谷ロフトA",
-        "state": "pending",
-        "n": 181
-      },
-      {
         "source": "新宿ロフトプラスワン",
         "state": "pending",
-        "n": 179
+        "n": 180
       },
       {
         "source": "LOFT9 Shibuya",
@@ -146,7 +146,7 @@
       {
         "source": "Rock Cafe Loft",
         "state": "pending",
-        "n": 162
+        "n": 166
       },
       {
         "source": "モノマチ2026",
@@ -1898,347 +1898,6 @@
           "firstSeenAt": "2026-09-23T09:27:55.888Z"
         },
         {
-          "id": "7ec78fa06a93",
-          "startDate": "2026-12-01",
-          "endDate": "2026-12-06",
-          "title": "もう見えなくなるまでまって",
-          "titleZh": "もう見えなくなるまでまって",
-          "place": "水性",
-          "time": "详见场次",
-          "price": "3,500円 ～ 6,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/504137",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "ジャパニーズ生活",
-          "objectType": "event",
-          "popularity": 1,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "3891b1481304",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "蒲田行進曲",
-          "titleZh": "蒲田行進曲",
-          "place": "紀伊國屋ホール",
-          "time": "详见场次",
-          "price": "5,000円 ～ 10,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/522957",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "１ZA",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "45c9d3f01175",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "12月国立演芸場寄席（2日～6日）",
-          "titleZh": "12月国立演芸場寄席（2日～6日）",
-          "place": "江東区深川江戸資料館小劇場",
-          "time": "详见场次",
-          "price": "1,500円 ～ 2,300円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/527138",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "国立劇場",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater",
-            "signal:comedy"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:comedy",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "4b4cd3cf1180",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "C-WALK",
-          "titleZh": "C-WALK",
-          "place": "シアター1010稽古場１（ミニシアター）",
-          "time": "详见场次",
-          "price": "4,000円 ～ 4,500円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/521132",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "東葛スポーツ",
-          "objectType": "event",
-          "popularity": 6,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "719cef65225e",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "宇宙の旅、セミが鳴いて",
-          "titleZh": "宇宙の旅、セミが鳴いて",
-          "place": "遊空間がざびぃ",
-          "time": "详见场次",
-          "price": "4,500円 ～ 4,500円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/484931",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "八角家",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:nature",
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:nature",
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "71d6026551a8",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "九蓮宝燈の夜",
-          "titleZh": "九蓮宝燈の夜",
-          "place": "浅草九劇",
-          "time": "详见场次",
-          "price": "1,000円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/523739",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団スポーツ",
-          "objectType": "event",
-          "popularity": 3,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "8448f0d6d646",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "Stillness Within Silence",
-          "titleZh": "Stillness Within Silence",
-          "place": "雑遊",
-          "time": "详见场次",
-          "price": "3,500円 ～ 4,500円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/493577",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "Antikame?",
-          "objectType": "event",
-          "popularity": 9,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "8a21a9987753",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "「だからどうした」歌舞伎町死闘編",
-          "titleZh": "「だからどうした」歌舞伎町死闘編",
-          "place": "インディペンデントシアターOji",
-          "time": "详见场次",
-          "price": "4,500円 ～ 99,500円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/522984",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "道楽息子",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "93f7dacb292d",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "『花咲く館の執事たち ― The Perfect Christmas? ―』",
-          "titleZh": "『花咲く館の執事たち ― The Perfect Christmas? ―』",
-          "place": "六行会ホール",
-          "time": "详见场次",
-          "price": "8,000円 ～ 10,800円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/523079",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "ILLUMINUS",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "982b181edb3c",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "ここから。",
-          "titleZh": "ここから。",
-          "place": "オメガ東京",
-          "time": "详见场次",
-          "price": "5,000円 ～ 6,500円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/518129",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "しろ＋くろ",
-          "objectType": "event",
-          "popularity": 6,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "a625ad5ac5ba",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "春雪",
-          "titleZh": "春雪",
-          "place": "ウッディシアター中目黒",
-          "time": "详见场次",
-          "price": "6,000円 ～ 6,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/514400",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "株式会社フリーハンド/株式会社オフィスケイ",
-          "objectType": "event",
-          "popularity": 7,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "b14c6271c49a",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "みんなの物語 2026ver",
-          "titleZh": "みんなの物語 2026ver",
-          "place": "三鷹Rｉ劇場（旧 三鷹ＲＩスタジオ）",
-          "time": "详见场次",
-          "price": "2,500円 ～ 10,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/503378",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "カプセル兵団",
-          "objectType": "event",
-          "popularity": 11,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "c91741d20c78",
           "startDate": "2026-12-02",
           "endDate": "2026-12-08",
@@ -2256,62 +1915,6 @@
           "attribution": "丸福ボンバーズ",
           "objectType": "event",
           "popularity": 3,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "c969cbb6e225",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "まだ終わってないよ",
-          "titleZh": "まだ終わってないよ",
-          "place": "ザ・ポケット",
-          "time": "详见场次",
-          "price": "4,000円 ～ 7,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/506942",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "Nana Produce",
-          "objectType": "event",
-          "popularity": 7,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "e8f27e739a41",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "お気に召すまま笑わせて",
-          "titleZh": "お気に召すまま笑わせて",
-          "place": "新宿シアタートップス",
-          "time": "详见场次",
-          "price": "3,500円 ～ 8,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/508361",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "ソックとバスキン",
-          "objectType": "event",
-          "popularity": 6,
           "state": "pending",
           "decidedBy": null,
           "reasons": [
@@ -2351,62 +1954,6 @@
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
-          "id": "f06f54783ecd",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "ひといきれ",
-          "titleZh": "ひといきれ",
-          "place": "「劇」小劇場",
-          "time": "详见场次",
-          "price": "5,500円 ～ 6,300円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/496679",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団7枠13番",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "fac8a2dd7074",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-06",
-          "title": "銀幕ボイス",
-          "titleZh": "銀幕ボイス",
-          "place": "萬劇場",
-          "time": "详见场次",
-          "price": "4,000円 ～ 8,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/507372",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "盆栽サイダー",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "0065a10fe140",
           "startDate": "2026-12-03",
           "endDate": "2026-12-07",
@@ -2422,174 +1969,6 @@
           "source": "CoRich舞台芸術！",
           "category": "舞台・演劇",
           "attribution": "東のボルゾイ",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "1ebd007f30c9",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "独鬼 -ひとりおに-",
-          "titleZh": "独鬼 -ひとりおに-",
-          "place": "シアターグリーン BIG TREE THEATER",
-          "time": "详见场次",
-          "price": "3,500円 ～ 10,500円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/494486",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "壱劇屋",
-          "objectType": "event",
-          "popularity": 1,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "38eb7fefe17e",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "化けの川のほとり",
-          "titleZh": "化けの川のほとり",
-          "place": "新宿シアターモリエール",
-          "time": "详见场次",
-          "price": "4,000円 ～ 12,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/515225",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "H2×2",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "469837cbb684",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "いってらっしゃい",
-          "titleZh": "いってらっしゃい",
-          "place": "恵比寿・エコー劇場",
-          "time": "详见场次",
-          "price": "5,000円 ～ 8,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/521660",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "CoZaTo ×",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "4f11b35f44a4",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "百花百話物語vol.2",
-          "titleZh": "百花百話物語vol.2",
-          "place": "劇場HOPE",
-          "time": "详见场次",
-          "price": "4,000円 ～ 4,500円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/521462",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "Drama Creation REnga",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "602027d12035",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "ふしぎなことに",
-          "titleZh": "ふしぎなことに",
-          "place": "上野ストアハウス",
-          "time": "详见场次",
-          "price": "3,000円 ～ 7,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/522584",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団あしからず。",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "8b39b1a44c8c",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "演劇ユニットCorneliusCockBlue(s)まだまだ行こう！限界突破ツアー2026-2027 第49回公演「冬がはじまる。」",
-          "titleZh": "演劇ユニットCorneliusCockBlue(s)まだまだ行こう！限界突破ツアー2026-2027 第49回公演「冬がはじまる。」",
-          "place": "小劇場 楽園",
-          "time": "详见场次",
-          "price": "4,800円 ～ 6,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/515324",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "演劇ユニットCorneliusCockBlue(s)",
           "objectType": "event",
           "popularity": 0,
           "state": "pending",
@@ -2655,147 +2034,6 @@
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
-          "id": "bc6762759eb5",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "恋愛日記",
-          "titleZh": "恋愛日記",
-          "place": "ステージカフェ下北沢亭",
-          "time": "详见场次",
-          "price": "3,800円 ～ 3,800円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/516347",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団ノックステージ",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "c0ddecae6acf",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "『ガンガラ』東京公演",
-          "titleZh": "『ガンガラ』東京公演",
-          "place": "シアターグリーン BOX in BOX THEATER",
-          "time": "详见场次",
-          "price": "3,000円 ～ 6,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/498957",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "演劇組織KIMYO",
-          "objectType": "event",
-          "popularity": 1,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "c3604d1abf6a",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "身も蓋もなくても構わない",
-          "titleZh": "身も蓋もなくても構わない",
-          "place": "アルネ543",
-          "time": "详见场次",
-          "price": "3,600円 ～ 3,600円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/511694",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "面白いセり詞",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "ce01da0475fa",
-          "startDate": "2026-12-03",
-          "endDate": "2026-12-06",
-          "title": "MESSENGER~描き続ける痛みと代償~",
-          "titleZh": "MESSENGER~描き続ける痛みと代償~",
-          "place": "千本桜ホール",
-          "time": "详见场次",
-          "price": "4,000円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/500705",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "TEAM LRINE",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "048080eee6ca",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "スプリング・スプリング",
-          "titleZh": "スプリング・スプリング",
-          "place": "早稲田大学学生会館",
-          "time": "详见场次",
-          "price": "0円 ～ 0円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/512750",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "システマ・アンジェリカ",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "1720eecfbb01",
           "startDate": "2026-12-04",
           "endDate": "2026-12-10",
@@ -2824,34 +2062,6 @@
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
         },
         {
-          "id": "17a440b0f438",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "タチアガレ",
-          "titleZh": "タチアガレ",
-          "place": "武蔵野芸能劇場 小劇場",
-          "time": "详见场次",
-          "price": "4,000円 ～ 5,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/503939",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団fool",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "2fd0896071b5",
           "startDate": "2026-12-04",
           "endDate": "2026-12-10",
@@ -2874,34 +2084,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-05T03:38:07.388Z"
-        },
-        {
-          "id": "3d571405f53f",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "ルーサイトシアターVo.6 芝居と語り「菎蒻本」「紙女房ー楼閣興信所通信」",
-          "titleZh": "ルーサイトシアターVo.6 芝居と語り「菎蒻本」「紙女房ー楼閣興信所通信」",
-          "place": "ルーサイトギャラリー",
-          "time": "详见场次",
-          "price": "0円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/507404",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "MyrtleArts",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
           "id": "41b3a0453873",
@@ -2932,35 +2114,6 @@
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
-          "id": "86340dc30946",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "No Ghost! No Life!!",
-          "titleZh": "No Ghost! No Life!!",
-          "place": "早稲田大学学生会館",
-          "time": "详见场次",
-          "price": "0円 ～ 0円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/507008",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団24区",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "b78c6ca3bb49",
           "startDate": "2026-12-04",
           "endDate": "2026-12-08",
@@ -2987,119 +2140,6 @@
           "firstSeenAt": "2026-12-03T05:00:06.361Z"
         },
         {
-          "id": "d148d1dfcea3",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "それ、サギです",
-          "titleZh": "それ、サギです",
-          "place": "シアターグスタフ",
-          "time": "详见场次",
-          "price": "2,500円 ～ 6,500円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/499452",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団グスタフ",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "d6da747098da",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "この中に1人、台本を知らない役者がいるvol.14",
-          "titleZh": "この中に1人、台本を知らない役者がいるvol.14",
-          "place": "Paperback Studio",
-          "time": "详见场次",
-          "price": "500円 ～ 2,500円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/510638",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "ろーまの平日",
-          "objectType": "event",
-          "popularity": 6,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "d9c6ef6ad64c",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "されど罪人の貌が棲む",
-          "titleZh": "されど罪人の貌が棲む",
-          "place": "中板橋 新生館スタジオ",
-          "time": "详见场次",
-          "price": "4,000円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/510342",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団 安全分子",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "ec07e99aca48",
-          "startDate": "2026-12-04",
-          "endDate": "2026-12-06",
-          "title": "『M.JOURNEY in the KITCHEN』東京公演",
-          "titleZh": "『M.JOURNEY in the KITCHEN』東京公演",
-          "place": "SCOOL",
-          "time": "详见场次",
-          "price": "3,000円 ～ 3,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/520209",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "MAO WORKS",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "f2655846c6f9",
           "startDate": "2026-12-04",
           "endDate": "2026-12-09",
@@ -3115,34 +2155,6 @@
           "source": "CoRich舞台芸術！",
           "category": "舞台・演劇",
           "attribution": "劇団ミュ",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "05a6bcbefb86",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-06",
-          "title": "クリスマスキャロル",
-          "titleZh": "クリスマスキャロル",
-          "place": "MoN Takanawa: The Museum of Narratives",
-          "time": "详见场次",
-          "price": "12,100円 ～ 19,800円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/509186",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "Alexandrite World",
           "objectType": "event",
           "popularity": 0,
           "state": "pending",
@@ -3206,34 +2218,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "16adb29a68ba",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-06",
-          "title": "博物クリスマス2026",
-          "titleZh": "博物クリスマス2026",
-          "place": "东京都立产业贸易中心 台东馆（浅草） · ７階",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/taito/event/40232",
-          "source": "東京都立産業貿易センター 台東館",
-          "category": "即売会",
-          "audience": "公開",
-          "attribution": "株式会社マッチスティック",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street"
-          ],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
           "id": "2721377f3618",
           "startDate": "2026-12-05",
           "endDate": "2026-12-11",
@@ -3282,34 +2266,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "423e4d455f33",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-06",
-          "title": "DANCE PRESENTATION -LUXE EDITION-",
-          "titleZh": "DANCE PRESENTATION -LUXE EDITION-",
-          "place": "東京芸術劇場 シアターイースト",
-          "time": "详见场次",
-          "price": "4,400円 ～ 4,400円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/519317",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "TURNS NEXT",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
           "id": "558372c37249",
@@ -3362,34 +2318,6 @@
           "firstSeenAt": "2026-11-22T02:10:56.316Z"
         },
         {
-          "id": "77ebf2c17482",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-06",
-          "title": "ふわちゅーのうみねこ羽もぎ大作戦",
-          "titleZh": "ふわちゅーのうみねこ羽もぎ大作戦",
-          "place": "新宿眼科画廊",
-          "time": "详见场次",
-          "price": "2,000円 ～ 2,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/523146",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "ふわちゅー",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "8895a43ca054",
           "startDate": "2026-12-05",
           "endDate": "2026-12-11",
@@ -3413,62 +2341,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-22T02:10:56.316Z"
-        },
-        {
-          "id": "92fde8b749a5",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-06",
-          "title": "バレエ・コンサート 2026",
-          "titleZh": "バレエ・コンサート 2026",
-          "place": "新国立劇場 中劇場",
-          "time": "详见场次",
-          "price": "1,980円 ～ 3,850円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/515423",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "新国立劇場",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "97cd4294a9a7",
-          "startDate": "2026-12-05",
-          "endDate": "2026-12-06",
-          "title": "JAPAN PANTOMIME NEXT 2026",
-          "titleZh": "JAPAN PANTOMIME NEXT 2026",
-          "place": "シアターX",
-          "time": "详见场次",
-          "price": "1,000円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/514532",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "一般社団法人日本パントマイム協会",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
           "id": "c67469381001",
@@ -3644,31 +2516,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "04091d224e03",
-          "startDate": "2026-12-06",
-          "title": "アット・ザ・ベンチ",
-          "titleZh": "アット・ザ・ベンチ",
-          "place": "ヒューマントラストシネマ有楽町",
-          "time": "1回上映 · 21:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%8D%E3%83%9E%E6%9C%89%E6%A5%BD%E7%94%BA&q=%E3%82%A2%E3%83%83%E3%83%88%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%99%E3%83%B3%E3%83%81",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-27T04:12:58.404Z"
         },
         {
           "id": "06897b58abb0",
@@ -4006,30 +2853,6 @@
           "firstSeenAt": "2026-11-29T03:01:33.491Z"
         },
         {
-          "id": "10a2e13bcde9",
-          "startDate": "2026-12-06",
-          "title": "「好き」や「面白い」が東京の魅力をつくる！中高生向け「観光のシゴト発見セミナー＆ワークショップ」を開催",
-          "titleZh": "「好き」や「面白い」が東京の魅力をつくる！中高生向け「観光のシゴト発見セミナー＆ワークショップ」を開催",
-          "place": "東京たま未来メッセ第5会議室、株式会社エイチ・アイ・エス本社会議室",
-          "time": "2026年12月06日～2026年12月12日",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/029-20261105-276563719",
-          "source": "My TOKYO",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:hands_on"
-          ],
-          "signals": [
-            "signal:hands_on"
-          ],
-          "firstSeenAt": "2026-12-06T03:12:22.015Z"
-        },
-        {
           "id": "112415fb6803",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -4200,52 +3023,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "173f3b4b331e",
-          "startDate": "2026-12-06",
-          "title": "愛欲の報酬 第1部 狂愛篇",
-          "titleZh": "愛欲の報酬 第1部 狂愛篇",
-          "place": "テアトル新宿",
-          "time": "1回上映 · 18:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%86%E3%82%A2%E3%83%88%E3%83%AB%E6%96%B0%E5%AE%BF&q=%E6%84%9B%E6%AC%B2%E3%81%AE%E5%A0%B1%E9%85%AC+%E7%AC%AC1%E9%83%A8+%E7%8B%82%E6%84%9B%E7%AF%87",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-04T05:00:07.233Z"
-        },
-        {
-          "id": "1787345e5efc",
-          "startDate": "2026-12-06",
-          "title": "仁義なき戦い 広島死闘篇",
-          "titleZh": "仁義なき戦い 広島死闘篇",
-          "place": "国立映画アーカイブ",
-          "time": "1回上映 · 19:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E5%9B%BD%E7%AB%8B%E6%98%A0%E7%94%BB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96&q=%E4%BB%81%E7%BE%A9%E3%81%AA%E3%81%8D%E6%88%A6%E3%81%84+%E5%BA%83%E5%B3%B6%E6%AD%BB%E9%97%98%E7%AF%87",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-28T03:53:04.275Z"
         },
         {
           "id": "17f8b7e44509",
@@ -4420,33 +3197,6 @@
             "signal:in_building"
           ],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "281e35d65465",
-          "startDate": "2026-12-06",
-          "title": "江戸東京博物館リニューアル記念特別展「円山応挙 リアルの先へ 空間革命」関連講座空間革命絵師 円山応挙",
-          "titleZh": "江戸東京博物館リニューアル記念特別展「円山応挙 リアルの先へ 空間革命」関連講座空間革命絵師 円山応挙",
-          "place": "東京都江戸東京博物館",
-          "time": "2026/12/06",
-          "price": "详见活动页",
-          "vibe": "好好聊天",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12097/",
-          "source": "東京都歴史文化財団 · 体験100",
-          "category": "トーク・講座",
-          "attribution": "東京都江戸東京博物館",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:art"
-          ],
-          "signals": [
-            "signal:art",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-09-03T23:51:12.642Z"
         },
         {
           "id": "283ecbaa9b97",
@@ -5139,30 +3889,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "3b4375f93c45",
-          "startDate": "2026-12-06",
-          "title": "【東京荒川】THE CHALLENGE RACE 43｜日本陸連公認レース",
-          "titleZh": "【東京荒川】THE CHALLENGE RACE 43｜日本陸連公認レース",
-          "place": "东京都内 · 详见主办方",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/105930",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "popularity": 1,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T12:01:01.557Z"
-        },
-        {
           "id": "3c783074520b",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -5209,31 +3935,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-01T05:00:06.839Z"
-        },
-        {
-          "id": "3df6d539c5a8",
-          "startDate": "2026-12-06",
-          "title": "アット・ザ・ベンチ 劇場公開2周年記念 特別上映",
-          "titleZh": "アット・ザ・ベンチ 劇場公開2周年記念 特別上映",
-          "place": "ヒューマントラストシネマ有楽町",
-          "time": "1回上映 · 21:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%8D%E3%83%9E%E6%9C%89%E6%A5%BD%E7%94%BA&q=%E3%82%A2%E3%83%83%E3%83%88%E3%83%BB%E3%82%B6%E3%83%BB%E3%83%99%E3%83%B3%E3%83%81+%E5%8A%87%E5%A0%B4%E5%85%AC%E9%96%8B2%E5%91%A8%E5%B9%B4%E8%A8%98%E5%BF%B5+%E7%89%B9%E5%88%A5%E4%B8%8A%E6%98%A0",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:hands_on"
-          ],
-          "signals": [
-            "signal:hands_on"
-          ],
-          "firstSeenAt": "2026-11-26T04:07:52.080Z"
         },
         {
           "id": "3e3f3ab4e206",
@@ -5284,53 +3985,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "3e88572e9576",
-          "startDate": "2026-12-06",
-          "title": "調律師 Настройщик",
-          "titleZh": "調律師 Настройщик",
-          "place": "アンスティチュ・フランセ東京",
-          "time": "1回上映 · 14:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%A2%E3%83%B3%E3%82%B9%E3%83%86%E3%82%A3%E3%83%81%E3%83%A5%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BB%E6%9D%B1%E4%BA%AC&q=%E8%AA%BF%E5%BE%8B%E5%B8%AB+%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%89%D0%B8%D0%BA",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "キーラ・ムラートワ監督傑作選 ─東京フィルメックス共催企画",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "3e9fc01cd260",
-          "startDate": "2026-12-06",
-          "title": "『惡熊会 2026 大暴燃会』",
-          "titleZh": "『惡熊会 2026 大暴燃会』",
-          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
-          "time": "OPEN 18:00 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/368088",
-          "source": "阿佐ヶ谷ロフトA",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
           "id": "3f235964e7df",
@@ -5531,29 +4185,6 @@
           "firstSeenAt": "2026-11-20T03:06:46.288Z"
         },
         {
-          "id": "477d28e1b98a",
-          "startDate": "2026-12-06",
-          "title": "【ｶﾝﾇ2026】ザ・ダイアリー・オブ・ア・チ",
-          "titleZh": "【ｶﾝﾇ2026】ザ・ダイアリー・オブ・ア・チ",
-          "place": "ヒューマントラストシネマ渋谷",
-          "time": "1回上映 · 18:50",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%8D%E3%83%9E%E6%B8%8B%E8%B0%B7&q=%E3%80%90%EF%BD%B6%EF%BE%9D%EF%BE%872026%E3%80%91%E3%82%B6%E3%83%BB%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%A2%E3%83%BB%E3%83%81",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
           "id": "493bc4df71e0",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -5733,52 +4364,6 @@
           "firstSeenAt": "2026-12-05T05:00:06.399Z"
         },
         {
-          "id": "54db1cfdd554",
-          "startDate": "2026-12-06",
-          "title": "【猿江恩賜公園】12/6（日）「オリジナル クリスマス飾りを作ろう」を開催します！",
-          "titleZh": "【猿江恩賜公園】12/6（日）「オリジナル クリスマス飾りを作ろう」を開催します！",
-          "place": "猿江恩賜公園サービスセンター前",
-          "time": "2026年12月06日",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261113-278763670",
-          "source": "My TOKYO",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-05T03:38:07.388Z"
-        },
-        {
-          "id": "56353b2d9005",
-          "startDate": "2026-12-06",
-          "title": "味の素スタジアム ラン＆ウォーク Presented by 味の素KK",
-          "titleZh": "味の素スタジアム ラン＆ウォーク Presented by 味の素KK",
-          "place": "府中市 味の素スタジアム",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/107058",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "popularity": 38,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-11T05:54:13.820Z"
-        },
-        {
           "id": "573ee8f22a8e",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -5801,29 +4386,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "584049b209a2",
-          "startDate": "2026-12-06",
-          "title": "第2回 スポーツメイトラン平井荒川マラソン",
-          "titleZh": "第2回 スポーツメイトラン平井荒川マラソン",
-          "place": "平井運動公園",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/107148",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-11T05:54:13.820Z"
         },
         {
           "id": "584a5b95cbc4",
@@ -5949,29 +4511,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-26T04:07:52.080Z"
-        },
-        {
-          "id": "5e0eddbef062",
-          "startDate": "2026-12-06",
-          "title": "이창동: 아이러니의 예술",
-          "titleZh": "이창동: 아이러니의 예술",
-          "place": "シネマリス",
-          "time": "1回上映 · 09:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%AA%E3%82%B9&q=%EC%9D%B4%EC%B0%BD%EB%8F%99%3A+%EC%95%84%EC%9D%B4%EB%9F%AC%EB%8B%88%EC%9D%98+%EC%98%88%EC%88%A0",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-04T05:00:07.233Z"
         },
         {
           "id": "5e2927706bc5",
@@ -6324,29 +4863,6 @@
           "firstSeenAt": "2026-11-28T03:53:04.275Z"
         },
         {
-          "id": "67e2aa7bc243",
-          "startDate": "2026-12-06",
-          "title": "LIFE GOES ON～東ティモール アメウ父さん一家の物語",
-          "titleZh": "LIFE GOES ON～東ティモール アメウ父さん一家の物語",
-          "place": "K's Cinema (ケイズシネマ)",
-          "time": "1回上映 · 18:10",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=K%27s+Cinema+%28%E3%82%B1%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%8D%E3%83%9E%29&q=LIFE+GOES+ON%EF%BD%9E%E6%9D%B1%E3%83%86%E3%82%A3%E3%83%A2%E3%83%BC%E3%83%AB+%E3%82%A2%E3%83%A1%E3%82%A6%E7%88%B6%E3%81%95%E3%82%93%E4%B8%80%E5%AE%B6%E3%81%AE%E7%89%A9%E8%AA%9E",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
           "id": "68bbc4ac9ea8",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -6541,33 +5057,6 @@
           "firstSeenAt": "2026-11-26T04:07:52.080Z"
         },
         {
-          "id": "6f73a94cde90",
-          "startDate": "2026-12-06",
-          "title": "第21回 山井綱雄之會",
-          "titleZh": "第21回 山井綱雄之會",
-          "place": "国立能楽堂",
-          "time": "详见活动页",
-          "price": "3,000円 ～ 12,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/527204",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "山井綱雄事務所",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
           "id": "704f934e3879",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -6641,29 +5130,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "720d79e430b9",
-          "startDate": "2026-12-06",
-          "title": "火まつり",
-          "titleZh": "火まつり",
-          "place": "国立映画アーカイブ",
-          "time": "1回上映 · 15:45",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E5%9B%BD%E7%AB%8B%E6%98%A0%E7%94%BB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96&q=%E7%81%AB%E3%81%BE%E3%81%A4%E3%82%8A",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-29T03:01:33.491Z"
         },
         {
           "id": "731c79d60300",
@@ -7020,30 +5486,6 @@
           "firstSeenAt": "2026-11-26T04:07:52.080Z"
         },
         {
-          "id": "852ba7eaadd8",
-          "startDate": "2026-12-06",
-          "title": "第117回 季節の荒川ハーフマラソン",
-          "titleZh": "第117回 季節の荒川ハーフマラソン",
-          "place": "都営新宿線高架下付近",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/106741",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "popularity": 2,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T12:01:01.557Z"
-        },
-        {
           "id": "853d4d5ca82f",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -7142,29 +5584,6 @@
           "firstSeenAt": "2026-11-27T04:12:58.404Z"
         },
         {
-          "id": "87c8b9c73a8a",
-          "startDate": "2026-12-06",
-          "title": "雨に謳い 風に描く",
-          "titleZh": "雨に謳い 風に描く",
-          "place": "K's Cinema (ケイズシネマ)",
-          "time": "1回上映 · 16:25",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=K%27s+Cinema+%28%E3%82%B1%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%8D%E3%83%9E%29&q=%E9%9B%A8%E3%81%AB%E8%AC%B3%E3%81%84+%E9%A2%A8%E3%81%AB%E6%8F%8F%E3%81%8F",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
           "id": "884c967aa311",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -7187,29 +5606,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-09-23T09:27:55.888Z"
-        },
-        {
-          "id": "89395e22ab3b",
-          "startDate": "2026-12-06",
-          "title": "コアチョコTシャツデスマッチ 最強タッグリーグ戦2026",
-          "titleZh": "コアチョコTシャツデスマッチ 最強タッグリーグ戦2026",
-          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
-          "time": "OPEN 11:15 / START 12:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/368268",
-          "source": "新宿ロフトプラスワン",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
           "id": "8a890e7a0d16",
@@ -7458,29 +5854,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "90ee10edc927",
-          "startDate": "2026-12-06",
-          "title": "あるく",
-          "titleZh": "あるく",
-          "place": "K's Cinema (ケイズシネマ)",
-          "time": "1回上映 · 14:05",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=K%27s+Cinema+%28%E3%82%B1%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%8D%E3%83%9E%29&q=%E3%81%82%E3%82%8B%E3%81%8F",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
           "id": "91729e4f3add",
           "startDate": "2026-12-06",
           "endDate": "2026-12-12",
@@ -7675,56 +6048,6 @@
           "firstSeenAt": "2026-11-26T04:07:52.080Z"
         },
         {
-          "id": "98fd9b3f9b3e",
-          "startDate": "2026-12-06",
-          "title": "ドールアニマルウィンターフェスティバル2026",
-          "titleZh": "ドールアニマルウィンターフェスティバル2026",
-          "place": "东京都立产业贸易中心 滨松町馆 · ４階",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event/39968",
-          "source": "東京都立産業貿易センター 浜松町館",
-          "category": "即売会",
-          "audience": "公開",
-          "attribution": "有限会社みくにビスクドール内 ドールワールドＮ...",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street"
-          ],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "992edfd3d39c",
-          "startDate": "2026-12-06",
-          "title": "長い見送り",
-          "titleZh": "長い見送り",
-          "place": "アンスティチュ・フランセ東京",
-          "time": "1回上映 · 18:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%A2%E3%83%B3%E3%82%B9%E3%83%86%E3%82%A3%E3%83%81%E3%83%A5%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BB%E6%9D%B1%E4%BA%AC&q=%E9%95%B7%E3%81%84%E8%A6%8B%E9%80%81%E3%82%8A",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-28T03:53:04.275Z"
-        },
-        {
           "id": "9a7a2fceda16",
           "startDate": "2026-12-06",
           "endDate": "2026-12-09",
@@ -7799,33 +6122,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-26T04:07:52.080Z"
-        },
-        {
-          "id": "9ed938d3069c",
-          "startDate": "2026-12-06",
-          "title": "第3回せいはCL",
-          "titleZh": "第3回せいはCL",
-          "place": "东京都立产业贸易中心 滨松町馆 · ２階",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event/42570",
-          "source": "東京都立産業貿易センター 浜松町館",
-          "category": "イベント",
-          "audience": "招待",
-          "attribution": "株式会社ラズミ",
-          "objectType": "event",
-          "state": "rejected",
-          "decidedBy": "rule:not_open_to_public",
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street"
-          ],
-          "firstSeenAt": "2026-11-16T01:58:26.339Z"
         },
         {
           "id": "9fa811ca865b",
@@ -8099,29 +6395,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-19T03:20:25.802Z"
-        },
-        {
-          "id": "a899eaaab4e4",
-          "startDate": "2026-12-06",
-          "title": "『惡熊会 2026 大暴燃会』",
-          "titleZh": "『惡熊会 2026 大暴燃会』",
-          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
-          "time": "OPEN 12:00 / START 13:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/368086",
-          "source": "阿佐ヶ谷ロフトA",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
           "id": "aa6823f1474c",
@@ -8426,30 +6699,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "b442c2a57814",
-          "startDate": "2026-12-06",
-          "title": "【有明親水海浜公園】ノルディックウォーキング体験会のお知らせ",
-          "titleZh": "【有明親水海浜公園】ノルディックウォーキング体験会のお知らせ",
-          "place": "有明親水海浜公園",
-          "time": "2026年12月06日",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/019-20261107-277158393",
-          "source": "My TOKYO",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:hands_on"
-          ],
-          "signals": [
-            "signal:hands_on"
-          ],
-          "firstSeenAt": "2026-12-06T03:12:22.015Z"
-        },
-        {
           "id": "b5abe70e6d81",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -8672,29 +6921,6 @@
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
         },
         {
-          "id": "bb924d69e6f4",
-          "startDate": "2026-12-06",
-          "title": "ピーエスエス皇居健康ラン12月6日大会",
-          "titleZh": "ピーエスエス皇居健康ラン12月6日大会",
-          "place": "千代田区にある皇居・桜田門内にある時計塔付近",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/106268",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T12:01:01.557Z"
-        },
-        {
           "id": "bddf08d521f5",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -8743,53 +6969,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "c1ec1233d915",
-          "startDate": "2026-12-06",
-          "title": "男はつらいよ 寅次郎忘れな草",
-          "titleZh": "男はつらいよ 寅次郎忘れな草",
-          "place": "国立映画アーカイブ",
-          "time": "1回上映 · 15:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E5%9B%BD%E7%AB%8B%E6%98%A0%E7%94%BB%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96&q=%E7%94%B7%E3%81%AF%E3%81%A4%E3%82%89%E3%81%84%E3%82%88+%E5%AF%85%E6%AC%A1%E9%83%8E%E5%BF%98%E3%82%8C%E3%81%AA%E8%8D%89",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-28T03:53:04.275Z"
-        },
-        {
-          "id": "c24eb3bf4bdc",
-          "startDate": "2026-12-06",
-          "title": "長い見送り Долгие проводы",
-          "titleZh": "長い見送り Долгие проводы",
-          "place": "アンスティチュ・フランセ東京",
-          "time": "1回上映 · 18:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%A2%E3%83%B3%E3%82%B9%E3%83%86%E3%82%A3%E3%83%81%E3%83%A5%E3%83%BB%E3%83%95%E3%83%A9%E3%83%B3%E3%82%BB%E6%9D%B1%E4%BA%AC&q=%E9%95%B7%E3%81%84%E8%A6%8B%E9%80%81%E3%82%8A+%D0%94%D0%BE%D0%BB%D0%B3%D0%B8%D0%B5+%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D1%8B",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "キーラ・ムラートワ監督傑作選 ─東京フィルメックス共催企画",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
           "id": "c2f7176a1b30",
@@ -8944,29 +7123,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "c9944f0abc65",
-          "startDate": "2026-12-06",
-          "title": "春日太一presents 「洋画をミーハーに語る 42」",
-          "titleZh": "春日太一presents 「洋画をミーハーに語る 42」",
-          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
-          "time": "OPEN 12:00 / START 12:30",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/rockcafe/368486",
-          "source": "Rock Cafe Loft",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
           "id": "c9bb296a343d",
@@ -9313,29 +7469,6 @@
           "firstSeenAt": "2026-12-04T05:00:07.233Z"
         },
         {
-          "id": "d9f6b82bc03d",
-          "startDate": "2026-12-06",
-          "title": "ミステリー・トレイン",
-          "titleZh": "ミステリー・トレイン",
-          "place": "アップリンク吉祥寺",
-          "time": "1回上映 · 18:10",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%A2%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E5%90%89%E7%A5%A5%E5%AF%BA&q=%E3%83%9F%E3%82%B9%E3%83%86%E3%83%AA%E3%83%BC%E3%83%BB%E3%83%88%E3%83%AC%E3%82%A4%E3%83%B3",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-03T05:00:06.361Z"
-        },
-        {
           "id": "db215a10c69b",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -9438,33 +7571,6 @@
           "firstSeenAt": "2026-12-03T05:00:06.361Z"
         },
         {
-          "id": "dc82aaab9767",
-          "startDate": "2026-12-06",
-          "title": "あれから一年",
-          "titleZh": "あれから一年",
-          "place": "本所松坂亭",
-          "time": "详见活动页",
-          "price": "4,500円 ～ 7,000円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/519284",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "株式会社HONEY BEES",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "df5aa0bf0890",
           "startDate": "2026-12-06",
           "endDate": "2026-12-11",
@@ -9537,29 +7643,6 @@
           "firstSeenAt": "2026-12-05T05:00:06.399Z"
         },
         {
-          "id": "e09ee051c5ed",
-          "startDate": "2026-12-06",
-          "title": "ザ・ダイアリー・オブ・ア・チャンバーメイド",
-          "titleZh": "ザ・ダイアリー・オブ・ア・チャンバーメイド",
-          "place": "ヒューマントラストシネマ渋谷",
-          "time": "1回上映 · 18:50",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%8D%E3%83%9E%E6%B8%8B%E8%B0%B7&q=%E3%82%B6%E3%83%BB%E3%83%80%E3%82%A4%E3%82%A2%E3%83%AA%E3%83%BC%E3%83%BB%E3%82%AA%E3%83%96%E3%83%BB%E3%82%A2%E3%83%BB%E3%83%81%E3%83%A3%E3%83%B3%E3%83%90%E3%83%BC%E3%83%A1%E3%82%A4%E3%83%89",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-04T05:00:07.233Z"
-        },
-        {
           "id": "e1a4a06ecf61",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -9582,53 +7665,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "e234c3316cb9",
-          "startDate": "2026-12-06",
-          "title": "【30Kの部】ピーエスエス皇居健康ラン12月6日大会",
-          "titleZh": "【30Kの部】ピーエスエス皇居健康ラン12月6日大会",
-          "place": "千代田区にある皇居・桜田門内にある時計塔付近",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/106216",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T12:01:01.557Z"
-        },
-        {
-          "id": "e29cd19f4f42",
-          "startDate": "2026-12-06",
-          "title": "こりゃ多摩ラン20km10km5km in 12月",
-          "titleZh": "こりゃ多摩ラン20km10km5km in 12月",
-          "place": "東京都調布市 武蔵野の路～府中市多摩川かぜのみち",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/107281",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "popularity": 1,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
           "id": "e492c6cdb013",
@@ -9730,29 +7766,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-01T05:00:06.839Z"
-        },
-        {
-          "id": "e82289f651aa",
-          "startDate": "2026-12-06",
-          "title": "練習会 初心者向け 山手線1周ラン 10 21 30 42キロ キロ約7～8分 3000円",
-          "titleZh": "練習会 初心者向け 山手線1周ラン 10 21 30 42キロ キロ約7～8分 3000円",
-          "place": "東京駅丸の内南口改札口前",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/106201",
-          "source": "スポーツエントリー",
-          "category": "ランイベント・練習会",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T12:01:01.557Z"
         },
         {
           "id": "e89525a39af5",
@@ -9959,52 +7972,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "f20cac014c9b",
-          "startDate": "2026-12-06",
-          "title": "愛欲の報酬 第2部 不敵篇",
-          "titleZh": "愛欲の報酬 第2部 不敵篇",
-          "place": "テアトル新宿",
-          "time": "1回上映 · 20:05",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%86%E3%82%A2%E3%83%88%E3%83%AB%E6%96%B0%E5%AE%BF&q=%E6%84%9B%E6%AC%B2%E3%81%AE%E5%A0%B1%E9%85%AC+%E7%AC%AC2%E9%83%A8+%E4%B8%8D%E6%95%B5%E7%AF%87",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-04T05:00:07.233Z"
-        },
-        {
-          "id": "f27ec8f96ec6",
-          "startDate": "2026-12-06",
-          "title": "宮内タカユキLIVE2026 〜宮桃黄(みやぴい)とちょっと早めのクリスマス〜",
-          "titleZh": "宮内タカユキLIVE2026 〜宮桃黄(みやぴい)とちょっと早めのクリスマス〜",
-          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
-          "time": "OPEN 18:00 / START 18:30",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/367614",
-          "source": "新宿ロフトプラスワン",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
           "id": "f2d71d6c3b02",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -10173,30 +8140,6 @@
           "firstSeenAt": "2026-12-03T05:00:06.361Z"
         },
         {
-          "id": "f8fa7aa81702",
-          "startDate": "2026-12-06",
-          "title": "北渋RunRunフェスタ2026",
-          "titleZh": "北渋RunRunフェスタ2026",
-          "place": "渋谷区 水道道路特設コース／オペラ通り",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.sportsentry.ne.jp/event/t/106163",
-          "source": "スポーツエントリー",
-          "category": "マラソン・ランニング",
-          "objectType": "event",
-          "popularity": 51,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T12:01:01.557Z"
-        },
-        {
           "id": "f972cf87dc3c",
           "startDate": "2026-12-06",
           "endDate": "2026-12-10",
@@ -10269,33 +8212,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "fbeba3c5c629",
-          "startDate": "2026-12-06",
-          "title": "白鳥の湖 ～全2幕～",
-          "titleZh": "白鳥の湖 ～全2幕～",
-          "place": "調布市グリーンホール大ホール",
-          "time": "详见活动页",
-          "price": "5,000円 ～ 5,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/462201",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "インプレサリオ東京",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
           "id": "fc1a5ab26022",
@@ -10374,52 +8290,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "fea609bcce1b",
-          "startDate": "2026-12-06",
-          "title": "おしゃべりTWEEDEES vol.4",
-          "titleZh": "おしゃべりTWEEDEES vol.4",
-          "place": "LOFT9 Shibuya（渋谷区円山町）",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/loft9/368623",
-          "source": "LOFT9 Shibuya",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "ff19bb479017",
-          "startDate": "2026-12-06",
-          "title": "布多天神社つくる市",
-          "titleZh": "布多天神社つくる市",
-          "place": "東京都調布市",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.tedukuriichi.com/index.php?mono=event&event_id=2422",
-          "source": "ものづくり応援団",
-          "category": "手作り市",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-09-02T13:10:44.495Z"
         },
         {
           "id": "ff9fbccf1205",
@@ -10575,8 +8445,8 @@
           "time": "2026年12月07日",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/114-20261008-270477424",
           "source": "My TOKYO",
           "objectType": "event",
@@ -10633,6 +8503,29 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
+        },
+        {
+          "id": "4152dcb676b3",
+          "startDate": "2026-12-07",
+          "title": "モスバーガー味の「ベビースター」が12月7日発売！モスチキン味も、初コラボのドデカイラーメン 「イカ天モスチキン味」も同日登場",
+          "titleZh": "モスバーガー味の「ベビースター」が12月7日発売！モスチキン味も、初コラボのドデカイラーメン 「イカ天モスチキン味」も同日登場",
+          "place": "モスバーガー 都内店舗",
+          "time": "营业时间内",
+          "price": "详见记事",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://entabe.jp/62409/mos-babystar-dodekai-ramen-2026-12",
+          "source": "えん食べ",
+          "category": "スナック菓子",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
         },
         {
           "id": "47ebf9d0dee0",
@@ -10731,6 +8624,29 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
+        },
+        {
+          "id": "58d9603bae97",
+          "startDate": "2026-12-07",
+          "title": "ももかのひみつきち vol.4",
+          "titleZh": "ももかのひみつきち vol.4",
+          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
+          "time": "OPEN 19:00 / START 19:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/rockcafe/370721",
+          "source": "Rock Cafe Loft",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
         },
         {
           "id": "638b4896eacf",
@@ -11198,8 +9114,8 @@
           "time": "2026年12月07日",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/114-20261124-281111812",
           "source": "My TOKYO",
           "objectType": "event",
@@ -11971,6 +9887,29 @@
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
         },
         {
+          "id": "3990e637560b",
+          "startDate": "2026-12-08",
+          "title": "松屋「炙り中落カルビ丼」12月8日発売1,280円！なか卯「炭火焼き鶏ハラミ親子重」、はなまる「濃厚担々うどん」など冬の丼・うどん新作まとめ",
+          "titleZh": "松屋「炙り中落カルビ丼」12月8日発売1,280円！なか卯「炭火焼き鶏ハラミ親子重」、はなまる「濃厚担々うどん」など冬の丼・うどん新作まとめ",
+          "place": "松屋 都内店舗",
+          "time": "营业时间内",
+          "price": "详见记事",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://entabe.jp/62410/chain-don-udon-shinsaku-2026-12",
+          "source": "えん食べ",
+          "category": "丼もの",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "3d7919291b3e",
           "startDate": "2026-12-08",
           "title": "立川談笑 月例独選会 其の284回",
@@ -12214,6 +10153,29 @@
           "firstSeenAt": "2026-12-03T05:00:06.361Z"
         },
         {
+          "id": "7a9c9d5afd23",
+          "startDate": "2026-12-08",
+          "title": "りこにーのクリスマスぱーちー！",
+          "titleZh": "りこにーのクリスマスぱーちー！",
+          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
+          "time": "OPEN 19:00 / START 19:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/rockcafe/368882",
+          "source": "Rock Cafe Loft",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "8b29e1d276c8",
           "startDate": "2026-12-08",
           "title": "軍神」と「国賊」-朝鮮人特攻隊員を追って-/梓特別攻撃隊-3000キロ特攻の新事実-",
@@ -12442,8 +10404,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62375/marugame-kimetsu-collab-2026",
           "source": "えん食べ",
           "category": "うどん",
@@ -12866,8 +10828,8 @@
           "time": "2026/12/09",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.mot-art-museum.jp/events/2026/11/20261116160039/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "その他",
@@ -12916,8 +10878,8 @@
           "time": "2026年12月09日",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/109-20261116-279307031",
           "source": "My TOKYO",
           "objectType": "event",
@@ -13269,8 +11231,8 @@
           "time": "2026年12月09日",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/003-20260916-267480804",
           "source": "My TOKYO",
           "objectType": "event",
@@ -13578,8 +11540,8 @@
           "time": "2026年12月09日",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/118-20260820-265102191",
           "source": "My TOKYO",
           "objectType": "event",
@@ -13685,6 +11647,29 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
+        },
+        {
+          "id": "c1fa1ce4426d",
+          "startDate": "2026-12-09",
+          "title": "【12月9日〜】焼肉チェーン最新フェアまとめ！焼肉きんぐ「石焼かに飯」全7品の北海道フェア・安楽亭「松阪牛 特選カルビ」・焼肉の和民「北海道産水ダコのしゃぶしゃぶ」",
+          "titleZh": "【12月9日〜】焼肉チェーン最新フェアまとめ！焼肉きんぐ「石焼かに飯」全7品の北海道フェア・安楽亭「松阪牛 特選カルビ」・焼肉の和民「北海道産水ダコのしゃぶしゃぶ」",
+          "place": "焼肉きんぐ 都内店舗",
+          "time": "营业时间内",
+          "price": "详见记事",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://entabe.jp/62266/2026-dec09-yakiniku-kingu-hokkaido-fair-ishiyaki-kanimeshi-anrakutei-matsusakagyu-watami-matome",
+          "source": "えん食べ",
+          "category": "焼肉",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
         },
         {
           "id": "c682ce9a3139",
@@ -15195,8 +13180,8 @@
           "time": "2026/12/11",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.tobikan.jp/exhibition/2026_archives.html",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -16231,8 +14216,8 @@
           "time": "2026/12/12",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12099/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -16361,8 +14346,8 @@
           "time": "2026/12/12",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.tobikan.jp/100th/project_symposium.html",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -16464,8 +14449,8 @@
           "time": "2026年12月12日",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261113-278763637",
           "source": "My TOKYO",
           "objectType": "event",
@@ -16749,6 +14734,31 @@
           "firstSeenAt": "2026-11-24T05:58:16.753Z"
         },
         {
+          "id": "75bef0f0b400",
+          "startDate": "2026-12-12",
+          "title": "地震や消火を体験し、災害への備えを学ぶ外国人向け防災体験ツアーを実施 英語・中国語の通訳付き Let's learn about disaster prevention",
+          "titleZh": "地震や消火を体験し、災害への備えを学ぶ外国人向け防災体験ツアーを実施 英語・中国語の通訳付き Let's learn about disaster prevention",
+          "place": "立川防災館",
+          "time": "2026年12月12日",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/116-20261028-274865883",
+          "source": "My TOKYO",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "signal:hands_on"
+          ],
+          "signals": [
+            "signal:hands_on",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "7a7b9969aca5",
           "startDate": "2026-12-12",
           "endDate": "2026-12-13",
@@ -16798,6 +14808,29 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-05T05:00:06.399Z"
+        },
+        {
+          "id": "848746fe7bc2",
+          "startDate": "2026-12-12",
+          "title": "SILK LABO presents 師走 FES ～in Asagaya LOFT A～",
+          "titleZh": "SILK LABO presents 師走 FES ～in Asagaya LOFT A～",
+          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
+          "time": "OPEN 11:30 / START 12:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370705",
+          "source": "阿佐ヶ谷ロフトA",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
         },
         {
           "id": "871596f214e8",
@@ -17418,6 +15451,28 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
+          "id": "07b0c68f2297",
+          "startDate": "2026-12-13",
+          "title": "【猿江恩賜公園】12/13（日）「チューリップの球根植え付け」を開催します！",
+          "titleZh": "【猿江恩賜公園】12/13（日）「チューリップの球根植え付け」を開催します！",
+          "place": "猿江恩賜公園",
+          "time": "2026年12月13日",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261111-278197955",
+          "source": "My TOKYO",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "0ba8688a3fb2",
           "startDate": "2026-12-13",
           "endDate": "2026-12-14",
@@ -17606,8 +15661,8 @@
           "time": "OPEN 12:00 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369249",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -17844,6 +15899,28 @@
           "firstSeenAt": "2026-12-01T10:49:09.547Z"
         },
         {
+          "id": "84aea8b26430",
+          "startDate": "2026-12-13",
+          "title": "【猿江恩賜公園】12/13（日）「自然観察会」開催のお知らせ",
+          "titleZh": "【猿江恩賜公園】12/13（日）「自然観察会」開催のお知らせ",
+          "place": "猿江恩賜公園",
+          "time": "2026年12月13日",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261111-278197939",
+          "source": "My TOKYO",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "895c8c6cd35d",
           "startDate": "2026-12-13",
           "title": "アメイジング商店街13",
@@ -17871,6 +15948,28 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
+          "id": "989bb5560776",
+          "startDate": "2026-12-13",
+          "title": "【有明親水海浜公園】第3回有明クエスト開催のお知らせ",
+          "titleZh": "【有明親水海浜公園】第3回有明クエスト開催のお知らせ",
+          "place": "有明親水海浜公園、有明テニスの森駅",
+          "time": "2026年12月13日",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/019-20261114-278928706",
+          "source": "My TOKYO",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "9cdb7832e821",
           "startDate": "2026-12-13",
           "title": "【夜の部】森嶋優花と厚木那奈美の クリスマス＆忘年会イベント2026 ～あつもちサンタからの贈り物♡～",
@@ -17879,8 +15978,8 @@
           "time": "OPEN 17:00 / START 18:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369255",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -18084,6 +16183,28 @@
           "firstSeenAt": "2026-09-15T07:26:04.954Z"
         },
         {
+          "id": "de7eadeff0da",
+          "startDate": "2026-12-13",
+          "title": "B.LEAGUEの試合で東京都の公式ボランティアポータルサイト「VLN」をPRします！ユーザー登録でVLN×アルバルク東京のコラボグッズなどをプレゼント！",
+          "titleZh": "B.LEAGUEの試合で東京都の公式ボランティアポータルサイト「VLN」をPRします！ユーザー登録でVLN×アルバルク東京のコラボグッズなどをプレゼント！",
+          "place": "TOYOTA ARENA TOKYO",
+          "time": "2026年12月13日",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/116-20261028-274865203",
+          "source": "My TOKYO",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "eec968a5d132",
           "startDate": "2026-12-13",
           "title": "第57回 スポーツメイトラン北千住荒川ハーフマラソン",
@@ -18234,8 +16355,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369550",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -18455,8 +16576,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369272",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -19636,8 +17757,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369162",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -20435,8 +18556,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370367",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -21271,8 +19392,8 @@
           "time": "OPEN 23:30 / START 24:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/368352",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -21294,8 +19415,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/338777",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -21414,8 +19535,8 @@
           "time": "OPEN 12:00 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369655",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -22192,8 +20313,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/365603",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -22609,8 +20730,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369848",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -22758,8 +20879,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369287",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -22806,8 +20927,8 @@
           "time": "2026/12/22",
           "price": "详见活动页",
           "vibe": "好好聊天",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12109/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -22939,8 +21060,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/366434",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -23672,8 +21793,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370687",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -23803,8 +21924,8 @@
           "time": "OPEN 24:00 / START 24:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369141",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -24012,8 +22133,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369578",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -24318,8 +22439,8 @@
           "time": "OPEN 23:30 / START 24:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/367496",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -24750,8 +22871,8 @@
           "time": "OPEN 17:00 / START 17:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370257",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25041,8 +23162,8 @@
           "time": "OPEN 12:00 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369924",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25196,8 +23317,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369265",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25221,8 +23342,8 @@
           "time": "2026/12/28",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.teien-art-museum.ne.jp/event/concert_2026_1228/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "パフォーマンス",
@@ -25391,8 +23512,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369519",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25593,8 +23714,8 @@
           "time": "OPEN 10:30 / START 11:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369793",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25616,8 +23737,8 @@
           "time": "OPEN 24:00 / START 24:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369125",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25803,8 +23924,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/368866",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25897,8 +24018,8 @@
           "time": "OPEN 12:00 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369385",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26086,8 +24207,8 @@
           "time": "OPEN 22:30 / START 23:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/368304",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26155,8 +24276,8 @@
           "time": "OPEN 13:30 / START 14:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369727",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26897,6 +25018,29 @@
           "firstSeenAt": "2026-12-06T05:00:05.829Z"
         },
         {
+          "id": "e2e16f8a5770",
+          "startDate": "2027-01-06",
+          "title": "金井球、文化人への道vol.2",
+          "titleZh": "金井球、文化人への道vol.2",
+          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
+          "time": "OPEN 18:00 / START 19:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370711",
+          "source": "新宿ロフトプラスワン",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-07T03:24:04.783Z"
+        },
+        {
           "id": "f23411d83eb7",
           "startDate": "2027-01-06",
           "title": "春風亭一之輔・春風亭一蔵・春風亭一花 兄弟会",
@@ -26985,8 +25129,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369415",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27079,8 +25223,8 @@
           "time": "2027/01/09",
           "price": "详见活动页",
           "vibe": "好好聊天",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.tokyoartsandspace.jp/archive/event/2027/20270109-7625.html",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -27150,8 +25294,8 @@
           "time": "OPEN 23:59 / START 1:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370613",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27220,8 +25364,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369919",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27381,8 +25525,8 @@
           "time": "OPEN 10:30 / START 11:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369796",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27568,8 +25712,8 @@
           "time": "OPEN 18:45 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/368599",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27591,8 +25735,8 @@
           "time": "OPEN 11:15 / START 12:15",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369210",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27827,8 +25971,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/367597",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -28061,8 +26205,8 @@
           "time": "OPEN 12:30 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370503",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -28107,8 +26251,8 @@
           "time": "OPEN 11:00 / START 12:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/368861",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -28201,8 +26345,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369821",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -28295,8 +26439,8 @@
           "time": "OPEN 20:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370537",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -28462,8 +26606,8 @@
           "time": "OPEN 17:30 / START 18:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370314",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -28698,8 +26842,8 @@
           "time": "2027/01/24",
           "price": "详见活动页",
           "vibe": "好好聊天",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.mot-art-museum.jp/events/2026/11/20261116184730/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -28845,8 +26989,8 @@
           "time": "OPEN 12:00 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369871",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -29112,8 +27256,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/367376",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -29181,8 +27325,8 @@
           "time": "OPEN 12:00 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369836",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -29368,8 +27512,8 @@
           "time": "OPEN 11:30 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370568",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -29541,8 +27685,8 @@
           "time": "2027/02/06",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.t-bunka.jp/stage/34217/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "パフォーマンス",
@@ -29590,8 +27734,8 @@
           "time": "2027/02/06",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.tobikan.jp/exhibition/2026_orsay.html",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "トーク・講座",
@@ -29879,8 +28023,8 @@
           "time": "2027/02/08",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.teien-art-museum.ne.jp/event/concert_2026_0208/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "パフォーマンス",
@@ -31420,8 +29564,8 @@
           "time": "2027/03/05",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.t-bunka.jp/stage/33578/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "パフォーマンス",
@@ -32907,58 +31051,6 @@
           "firstSeenAt": "2026-08-27T18:20:11.801Z"
         },
         {
-          "id": "c0372350b4c3",
-          "startDate": "2026-08-29",
-          "endDate": "2026-12-06",
-          "title": "多田美波―光、凛と ゆれる",
-          "titleZh": "多田美波―光、凛と ゆれる",
-          "place": "東京都現代美術館",
-          "time": "2026/8/29（土）− 2026/12/6（日）",
-          "price": "一般 ￥1600",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/Tada-Minami/",
-          "source": "東京都歴史文化財団",
-          "attribution": "東京都現代美術館",
-          "objectType": "exhibition",
-          "state": "published",
-          "decidedBy": "ai:claude",
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-27T18:20:11.801Z"
-        },
-        {
-          "id": "682b31a2884f",
-          "startDate": "2026-09-03",
-          "endDate": "2026-12-06",
-          "title": "【吉祥寺店】リアル脱出ゲーム『監獄アルバトロスからの脱出』（リバイバル）",
-          "titleZh": "【吉祥寺店】リアル脱出ゲーム『監獄アルバトロスからの脱出』（リバイバル）",
-          "place": "リアル脱出ゲーム吉祥寺店",
-          "time": "限时60分 · 2～4人 · 全程约100分",
-          "price": "一般チケット：前売券 3,800円〜",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://realdgame.jp/shop/kichijoji/events/rekangoku/",
-          "source": "リアル脱出ゲーム吉祥寺店",
-          "category": "脱出ゲーム・謎解き",
-          "objectType": "exhibition",
-          "state": "published",
-          "decidedBy": "human",
-          "reasons": [
-            "signal:escape_room"
-          ],
-          "signals": [
-            "signal:escape_room"
-          ],
-          "firstSeenAt": "2026-08-28T07:27:01.439Z"
-        },
-        {
           "id": "20e9788c80ea",
           "startDate": "2026-09-05",
           "endDate": "2026-12-13",
@@ -33249,34 +31341,6 @@
           "firstSeenAt": "2026-10-12T09:13:42.933Z"
         },
         {
-          "id": "2ea524be05ea",
-          "startDate": "2026-11-02",
-          "endDate": "2026-12-06",
-          "title": "THE BEE",
-          "titleZh": "THE BEE",
-          "place": "本多劇場",
-          "time": "详见场次",
-          "price": "5,000円 ～ 9,900円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/509549",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "NODA・MAP",
-          "objectType": "exhibition",
-          "popularity": 5,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-10-12T09:13:42.933Z"
-        },
-        {
           "id": "9860fe49dd0c",
           "startDate": "2026-11-02",
           "endDate": "2027-02-01",
@@ -33333,34 +31397,6 @@
           "firstSeenAt": "2026-10-12T09:13:42.933Z"
         },
         {
-          "id": "25532584718f",
-          "startDate": "2026-11-07",
-          "endDate": "2026-12-06",
-          "title": "果てない ～甦る母篇～",
-          "titleZh": "果てない ～甦る母篇～",
-          "place": "シアタートラム",
-          "time": "详见场次",
-          "price": "6,000円 ～ 10,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/494480",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "シス・カンパニー",
-          "objectType": "exhibition",
-          "popularity": 5,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-10-12T09:13:42.933Z"
-        },
-        {
           "id": "be201b9b6d08",
           "startDate": "2026-11-07",
           "endDate": "2027-02-23",
@@ -33412,34 +31448,6 @@
           "firstSeenAt": "2026-10-12T09:13:42.933Z"
         },
         {
-          "id": "7fc31a59e346",
-          "startDate": "2026-11-13",
-          "endDate": "2026-12-06",
-          "title": "ロックンロール",
-          "titleZh": "ロックンロール",
-          "place": "東京建物 ぴあ シアター＆カンファレンス",
-          "time": "详见场次",
-          "price": "12,500円 ～ 12,500円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/514071",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "シーエイティプロデュース／ぴあ",
-          "objectType": "exhibition",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "55700f8396cd",
           "startDate": "2026-11-14",
           "endDate": "2027-03-28",
@@ -33465,33 +31473,6 @@
             "signal:in_building"
           ],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "6741b89de76b",
-          "startDate": "2026-11-14",
-          "endDate": "2026-12-06",
-          "title": "りんご狩りかもしれない展2026",
-          "titleZh": "りんご狩りかもしれない展2026",
-          "place": "涩谷 PARCO · 8F ほぼ日曜日",
-          "time": "2026.11.14 - 2026.12.6",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://shibuya.parco.jp/event/detail/?id=9065",
-          "source": "渋谷PARCO",
-          "category": "GALLERY",
-          "imageUrl": "https://image.parco.jp/SCCWEB/image/shibuya/store/storage/w1240/popup_cname_20261105151730.jpg",
-          "objectType": "exhibition",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street"
-          ],
-          "firstSeenAt": "2026-11-30T03:22:55.084Z"
         },
         {
           "id": "95a799196dd1",
@@ -33704,31 +31685,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "3bd7508056f8",
-          "startDate": "2026-11-21",
-          "endDate": "2026-12-06",
-          "title": "原色の蝶は見ていた・死の匂い",
-          "titleZh": "原色の蝶は見ていた・死の匂い",
-          "place": "シネマヴェーラ渋谷",
-          "time": "3回上映 · 11:00 / 14:40 / 14:45",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%A9%E6%B8%8B%E8%B0%B7&q=%E5%8E%9F%E8%89%B2%E3%81%AE%E8%9D%B6%E3%81%AF%E8%A6%8B%E3%81%A6%E3%81%84%E3%81%9F%E3%83%BB%E6%AD%BB%E3%81%AE%E5%8C%82%E3%81%84",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "モダニスト増村保造",
-          "objectType": "exhibition",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-22T02:10:56.316Z"
-        },
-        {
           "id": "78e9c53c4a9c",
           "startDate": "2026-11-21",
           "endDate": "2027-11-23",
@@ -33754,34 +31710,6 @@
           ],
           "signals": [
             "signal:nature",
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "2cf61010a63b",
-          "startDate": "2026-11-24",
-          "endDate": "2026-12-06",
-          "title": "博多湾岸台風小僧2026",
-          "titleZh": "博多湾岸台風小僧2026",
-          "place": "すみだパークシアター倉",
-          "time": "详见场次",
-          "price": "3,500円 ～ 4,500円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/496349",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団桟敷童子",
-          "objectType": "exhibition",
-          "popularity": 9,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
@@ -33868,62 +31796,6 @@
           "firstSeenAt": "2026-08-27T18:20:11.801Z"
         },
         {
-          "id": "3182aef63707",
-          "startDate": "2026-11-26",
-          "endDate": "2026-12-06",
-          "title": "「かげきなデイリープレイス」「ご町内デュエル」",
-          "titleZh": "「かげきなデイリープレイス」「ご町内デュエル」",
-          "place": "シアター・アルファ東京",
-          "time": "详见场次",
-          "price": "3,000円 ～ 15,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/497174",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "sitcomLab",
-          "objectType": "exhibition",
-          "popularity": 17,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "027085aed410",
-          "startDate": "2026-11-27",
-          "endDate": "2026-12-06",
-          "title": "2Cheat7",
-          "titleZh": "2Cheat7",
-          "place": "ニュー・サンナイ",
-          "time": "详见场次",
-          "price": "3,000円 ～ 6,000円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/505920",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "2Cheat",
-          "objectType": "exhibition",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "b2a88b3d3a1f",
           "startDate": "2026-11-27",
           "endDate": "2027-01-31",
@@ -33978,63 +31850,6 @@
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
-          "id": "e94fa57c3821",
-          "startDate": "2026-11-27",
-          "endDate": "2026-12-06",
-          "title": "Much Ado About Nothing から騒ぎ",
-          "titleZh": "Much Ado About Nothing から騒ぎ",
-          "place": "テアトルBONBON",
-          "time": "详见场次",
-          "price": "5,000円 ～ 6,500円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/526016",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "シープドッグシアター",
-          "objectType": "exhibition",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "59ff22d24ffb",
-          "startDate": "2026-11-28",
-          "endDate": "2026-12-06",
-          "title": "歌の銀座パラダイス♪",
-          "titleZh": "歌の銀座パラダイス♪",
-          "place": "博品館劇場",
-          "time": "详见场次",
-          "price": "0円 ～ 12,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/498428",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "MAパブリッシング／1006Entertainment Group",
-          "objectType": "exhibition",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "6048abfd1915",
           "startDate": "2026-11-28",
           "endDate": "2027-01-24",
@@ -34071,8 +31886,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62359/hamasushi-chutoro-fugu-matsuri-2026",
           "source": "えん食べ",
           "category": "回転寿司",
@@ -34095,8 +31910,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62379/starbucks-egift-send1-get1",
           "source": "えん食べ",
           "category": "カフェ",
@@ -36758,8 +34573,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event?year=2027&month=3",
           "source": "東京都立産業貿易センター 浜松町館",
           "category": "展示会・見本市",
@@ -46658,7 +44473,7 @@
         },
         {
           "id": "0588a1ce5106",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-07",
           "title": "ルミネtheよしもと",
           "titleZh": "ルミネtheよしもと",
           "place": "新宿 · ルミネtheよしもと",
@@ -46686,7 +44501,7 @@
         },
         {
           "id": "1a7c89c95576",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-07",
           "title": "渋谷よしもと漫才劇場",
           "titleZh": "渋谷よしもと漫才劇場",
           "place": "渋谷 · 渋谷よしもと漫才劇場",
@@ -46714,7 +44529,7 @@
         },
         {
           "id": "674fdacf147d",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-07",
           "title": "神保町よしもと漫才劇場",
           "titleZh": "神保町よしもと漫才劇場",
           "place": "神保町 · 神保町よしもと漫才劇場",
@@ -46733,16 +44548,18 @@
           "state": "pending",
           "decidedBy": null,
           "reasons": [
+            "signal:nature",
             "signal:comedy"
           ],
           "signals": [
+            "signal:nature",
             "signal:comedy"
           ],
           "firstSeenAt": "2026-08-29T16:54:32.054Z"
         },
         {
           "id": "7edc507ca8f8",
-          "startDate": "2026-12-06",
+          "startDate": "2026-12-07",
           "title": "YOSHIMOTO ROPPONGI THEATER",
           "titleZh": "YOSHIMOTO ROPPONGI THEATER",
           "place": "六本木 · YOSHIMOTO ROPPONGI THEATER",
@@ -46935,32 +44752,6 @@
       "label": "可参与的体验",
       "items": [
         {
-          "id": "e404c0d56a0a",
-          "startDate": "2026-12-06",
-          "title": "小宮りさ麻吏奈 Skinsphereリサーチラボ Vol.2「有用／無用という視点を超えて多様性を考える」",
-          "titleZh": "小宮りさ麻吏奈 Skinsphereリサーチラボ Vol.2「有用／無用という視点を超えて多様性を考える」",
-          "place": "シビック・クリエイティブ・ベース東京［CCBT］",
-          "time": "2026/12/06",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://ccbt.rekibun.or.jp/events/skinsphere-research-2",
-          "source": "東京都歴史文化財団 · 体験100",
-          "category": "ワークショップ",
-          "attribution": "シビック・クリエイティブ・ベース東京［CCBT］",
-          "objectType": "activity",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:hands_on"
-          ],
-          "signals": [
-            "signal:hands_on"
-          ],
-          "firstSeenAt": "2026-11-27T04:12:58.404Z"
-        },
-        {
           "id": "ca0639984646",
           "startDate": "2026-12-13",
           "title": "冬のワークショップ2026 つたえるカラダ、うけとるカラダ",
@@ -46969,8 +44760,8 @@
           "time": "2026/12/13",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.mot-art-museum.jp/events/2026/10/20260927180005/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "ワークショップ",
@@ -46996,8 +44787,8 @@
           "time": "2026/12/14",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://inclusion-art.jp/archive/event/2026/20261214-411.html",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "鑑賞サポート",
@@ -47022,8 +44813,8 @@
           "time": "2026/12/16",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12827/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47048,8 +44839,8 @@
           "time": "2026/12/18",
           "price": "详见活动页",
           "vibe": "好好聊天",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://topmuseum.jp/exhibition/5421/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "鑑賞サポート",
@@ -47074,8 +44865,8 @@
           "time": "2026/12/19",
           "price": "详见活动页",
           "vibe": "好好聊天",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.tatemonoen.jp/event/schedule/2026/schedule101112.php",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "鑑賞サポート",
@@ -47090,30 +44881,6 @@
           "firstSeenAt": "2026-09-03T23:51:12.642Z"
         },
         {
-          "id": "f8e37f5e9094",
-          "startDate": "2026-12-22",
-          "title": "東京芸術劇場 劇場ツアー ［2026年12月］",
-          "titleZh": "東京芸術劇場 劇場ツアー ［2026年12月］",
-          "place": "東京芸術劇場",
-          "time": "2026/12/22",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.geigeki.jp/performance/gt2026-12/",
-          "source": "東京都歴史文化財団 · 体験100",
-          "category": "見学・ツアー",
-          "attribution": "東京芸術劇場",
-          "objectType": "activity",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-27T04:12:58.404Z"
-        },
-        {
           "id": "689cd91e7fa0",
           "startDate": "2026-12-26",
           "title": "Music Program TOKYO Workshop Workshop! 国際連携企画東京文化会館ミュージック・ワークショップ ワークショップ・コンサート「海の仲間の音楽会～ふしぎな宝箱のひみつ～」～0歳から大人まで～見つけよう、音楽で広がる新しい世界",
@@ -47122,8 +44889,8 @@
           "time": "2026/12/26",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.t-bunka.jp/stage/33572/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47140,42 +44907,40 @@
           "firstSeenAt": "2026-09-08T00:08:09.193Z"
         },
         {
-          "id": "915a869fe601",
-          "startDate": "2027-01-10",
-          "title": "「ふたたびくみたてる 日本の新進作家 vol.23」出品作家とゲストによるトーク 藤倉麻子（出品作家）×南後由和（社会学者、法政大学教授）",
-          "titleZh": "「ふたたびくみたてる 日本の新進作家 vol.23」出品作家とゲストによるトーク 藤倉麻子（出品作家）×南後由和（社会学者、法政大学教授）",
-          "place": "東京都写真美術館",
-          "time": "2027/01/10",
+          "id": "f8e37f5e9094",
+          "startDate": "2026-12-26",
+          "title": "東京芸術劇場 劇場ツアー ［2026年12月］",
+          "titleZh": "東京芸術劇場 劇場ツアー ［2026年12月］",
+          "place": "東京芸術劇場",
+          "time": "2026/12/26",
           "price": "详见活动页",
-          "vibe": "好好聊天",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://topmuseum.jp/exhibition/5423/",
+          "vibe": "艺术现场",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.geigeki.jp/performance/gt2026-12/",
           "source": "東京都歴史文化財団 · 体験100",
-          "category": "鑑賞サポート",
-          "attribution": "東京都写真美術館",
+          "category": "見学・ツアー",
+          "attribution": "東京芸術劇場",
           "objectType": "activity",
           "state": "pending",
           "decidedBy": null,
           "reasons": [
             "review:no_public_experience_signal"
           ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-09-03T23:51:12.642Z"
+          "signals": [],
+          "firstSeenAt": "2026-11-27T04:12:58.404Z"
         },
         {
           "id": "21373410cfbb",
-          "startDate": "2027-01-17",
+          "startDate": "2026-12-27",
           "title": "ワークショップ「SUNDAY HIDEOUT PRESS」",
           "titleZh": "ワークショップ「SUNDAY HIDEOUT PRESS」",
           "place": "シビック・クリエイティブ・ベース東京［CCBT］",
-          "time": "2027/01/17",
+          "time": "2026/12/27",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://ccbt.rekibun.or.jp/events/dailytouslesjours-ws",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "ワークショップ",
@@ -47192,6 +44957,32 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
+          "id": "915a869fe601",
+          "startDate": "2027-01-10",
+          "title": "「ふたたびくみたてる 日本の新進作家 vol.23」出品作家とゲストによるトーク 藤倉麻子（出品作家）×南後由和（社会学者、法政大学教授）",
+          "titleZh": "「ふたたびくみたてる 日本の新進作家 vol.23」出品作家とゲストによるトーク 藤倉麻子（出品作家）×南後由和（社会学者、法政大学教授）",
+          "place": "東京都写真美術館",
+          "time": "2027/01/10",
+          "price": "详见活动页",
+          "vibe": "好好聊天",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://topmuseum.jp/exhibition/5423/",
+          "source": "東京都歴史文化財団 · 体験100",
+          "category": "鑑賞サポート",
+          "attribution": "東京都写真美術館",
+          "objectType": "activity",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-09-03T23:51:12.642Z"
+        },
+        {
           "id": "25eb5684333f",
           "startDate": "2027-01-17",
           "title": "Music Program TOKYO Workshop Workshop! 国際連携企画東京文化会館ミュージック・ワークショップ「音のお菓子屋さん」～0歳から大人まで～見つけよう、音楽で広がる新しい世界",
@@ -47200,8 +44991,8 @@
           "time": "2027/01/17",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.t-bunka.jp/stage/33573/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47226,8 +45017,8 @@
           "time": "2027/01/17",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.t-bunka.jp/stage/33574/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47252,8 +45043,8 @@
           "time": "2027/01/17",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.t-bunka.jp/stage/33575/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47270,6 +45061,32 @@
           "firstSeenAt": "2026-09-08T00:08:09.193Z"
         },
         {
+          "id": "f2e26b33c948",
+          "startDate": "2027-01-20",
+          "title": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「間」のプログラム",
+          "titleZh": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「間」のプログラム",
+          "place": "東京都江戸東京博物館",
+          "time": "2027/01/20",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12831/",
+          "source": "東京都歴史文化財団 · 体験100",
+          "category": "こども",
+          "attribution": "東京都江戸東京博物館",
+          "objectType": "activity",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-11-27T04:12:58.404Z"
+        },
+        {
           "id": "0716605a029f",
           "startDate": "2027-01-21",
           "title": "TOKYO ART BOOK FAIR Talk & Workshop「Distance ofinTEAmacy」Kang Eunkyung（Zebby）",
@@ -47278,8 +45095,8 @@
           "time": "2027/01/21",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.mot-art-museum.jp/events/2026/11/20261112200554/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "ワークショップ",
@@ -47307,8 +45124,8 @@
           "time": "2027/01/23",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.t-bunka.jp/stage/33576/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47325,32 +45142,6 @@
           "firstSeenAt": "2026-09-08T00:08:09.193Z"
         },
         {
-          "id": "f2e26b33c948",
-          "startDate": "2027-01-27",
-          "title": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「間」のプログラム",
-          "titleZh": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「間」のプログラム",
-          "place": "東京都江戸東京博物館",
-          "time": "2027/01/27",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12831/",
-          "source": "東京都歴史文化財団 · 体験100",
-          "category": "こども",
-          "attribution": "東京都江戸東京博物館",
-          "objectType": "activity",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-11-27T04:12:58.404Z"
-        },
-        {
           "id": "a853951291d3",
           "startDate": "2027-02-06",
           "title": "東京文化会館ミュージック・ワークショップ in 立川 2027「ココとペペのわくわくカーニバル」～0歳から大人まで～見つけよう、音楽で広がる新しい世界",
@@ -47359,8 +45150,8 @@
           "time": "2027/02/06",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.t-bunka.jp/stage/34216/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47385,8 +45176,8 @@
           "time": "2027/02/07",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.t-bunka.jp/stage/34219/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47411,8 +45202,8 @@
           "time": "2027/02/07",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.t-bunka.jp/stage/34218/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47437,8 +45228,8 @@
           "time": "2027/03/05",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.t-bunka.jp/stage/33577/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47463,8 +45254,8 @@
           "time": "2027/03/06",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.t-bunka.jp/stage/33580/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "ワークショップ",
@@ -47489,8 +45280,8 @@
           "time": "2027/03/06",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.t-bunka.jp/stage/33579/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
@@ -47515,8 +45306,8 @@
           "time": "2027/03/07",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.geigeki.jp/performance/theater414/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "ワークショップ",
@@ -47541,8 +45332,8 @@
           "time": "2027/03/13",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "見学・ツアー",
@@ -47567,8 +45358,8 @@
           "time": "2027/03/14",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.t-bunka.jp/stage/33582/",
           "source": "東京都歴史文化財団 · 体験100",
           "category": "こども",
