@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T03:24:04.783Z",
+  "updatedAt": "2026-12-07T05:00:05.543Z",
   "entries": [
     {
       "id": "産総研・臨海副都心センター::https://www.aist.go.jp/aist_j/information/research_bases/waterfront/news/exhibition2026.html",
@@ -14,17 +14,12 @@
       "parserVersion": "2026-09-07",
       "trustTier": "S0",
       "ownerOrContact": "国立研究開発法人産業技術総合研究所",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -87,6 +82,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 1
         }
@@ -105,17 +105,12 @@
       "parserVersion": "2026-09-07",
       "trustTier": "S0",
       "ownerOrContact": "国立研究開発法人科学技術振興機構",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -178,6 +173,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 1
         }
@@ -196,17 +196,12 @@
       "parserVersion": "2026-09-07",
       "trustTier": "S0",
       "ownerOrContact": "公益財団法人東京都公園協会",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -271,6 +266,102 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "JR-Cross::https://www.jr-cross.co.jp/info/xml/newslist_2026.xml",
+      "name": "JR-Cross",
+      "sourceFamily": "shop_lifecycle",
+      "baseUrl": "https://www.jr-cross.co.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-09-07",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-07",
+      "trustTier": "S0",
+      "ownerOrContact": "株式会社JR東日本クロスステーション",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
+      "lastItemCount": 6,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-09-15T07:26:04.954Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-09-23T09:27:55.888Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-10-12T09:13:42.933Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-10-13T03:01:17.773Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-11-15T13:37:08.543Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-11-15T14:22:29.501Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-11-29T05:00:07.023Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-01T05:00:06.839Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-02T05:00:06.114Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-03T05:00:06.361Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-04T05:00:07.233Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 6
         }
       ]
     },
@@ -287,17 +378,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S1",
       "ownerOrContact": "东京都",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 20,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 20
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -360,6 +446,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 20
         }
@@ -378,17 +469,12 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "东京国际展示场（東京都开放数据）",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 93,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 93
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -451,6 +537,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 93
         }
@@ -469,17 +560,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "东京大学",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 6,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 6
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -542,6 +628,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 6
         }
@@ -560,17 +651,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "东京都美术馆",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 5,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 5
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -633,6 +719,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 5
         }
@@ -651,17 +742,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "东京艺术大学",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 0,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -724,6 +810,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 0
         }
@@ -742,17 +833,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "东京艺术大学",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 0,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -815,6 +901,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 0
         }
@@ -833,17 +924,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "东京艺术大学",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 0,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 0
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -906,6 +992,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 0
         }
@@ -924,17 +1015,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "早稻田大学",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 15,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 27
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -997,6 +1083,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 15
         }
@@ -1015,17 +1106,12 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "公益财团法人东京都历史文化财团",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 9,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 9
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -1090,6 +1176,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 9
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 9
         }
       ]
     },
@@ -1106,17 +1197,12 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "公益财团法人东京都历史文化财团",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 46,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 54
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -1181,6 +1267,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 46
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 46
         }
       ]
     },
@@ -1197,17 +1288,12 @@
       "parserVersion": "2026-08-27",
       "trustTier": "S0",
       "ownerOrContact": "涩谷 PARCO",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
       "lastSuccessAt": "2026-11-30T03:22:55.084Z",
       "lastItemCount": 0,
       "lastError": "渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable",
-      "failureStreak": 13,
+      "failureStreak": 14,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 7
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": false,
@@ -1270,6 +1356,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": false,
           "count": 0
         }
@@ -1288,17 +1379,12 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "株式会社SCRAP",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 9,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 9
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -1361,6 +1447,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 9
         }
@@ -1379,17 +1470,12 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "株式会社SCRAP",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 15,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 12
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -1452,6 +1538,11 @@
         },
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 15
         }
@@ -1470,17 +1561,12 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "株式会社SCRAP",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 15,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 14
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -1545,6 +1631,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 15
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 15
         }
       ]
     },
@@ -1561,14 +1652,19 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S1",
       "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 1
         }
@@ -1587,14 +1683,19 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S1",
       "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 1
         }
@@ -1613,14 +1714,19 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S1",
       "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
         {
           "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
           "count": 1
         }
@@ -1639,8 +1745,8 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S1",
       "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
@@ -1649,6 +1755,193 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 1
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "CoRich舞台芸術！::https://stage.corich.jp/stage?type=now&page=1",
+      "name": "CoRich舞台芸術！",
+      "sourceFamily": "local_media",
+      "baseUrl": "https://stage.corich.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S2",
+      "ownerOrContact": "株式会社CoRich",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
+      "lastItemCount": 279,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-09-15T07:26:04.954Z",
+          "ok": true,
+          "count": 346
+        },
+        {
+          "at": "2026-09-23T09:27:55.888Z",
+          "ok": true,
+          "count": 389
+        },
+        {
+          "at": "2026-10-12T09:13:42.933Z",
+          "ok": true,
+          "count": 384
+        },
+        {
+          "at": "2026-10-13T03:01:17.773Z",
+          "ok": true,
+          "count": 350
+        },
+        {
+          "at": "2026-11-15T13:37:08.543Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-11-15T14:22:29.501Z",
+          "ok": true,
+          "count": 381
+        },
+        {
+          "at": "2026-11-29T05:00:07.023Z",
+          "ok": true,
+          "count": 361
+        },
+        {
+          "at": "2026-12-01T05:00:06.839Z",
+          "ok": true,
+          "count": 321
+        },
+        {
+          "at": "2026-12-02T05:00:06.114Z",
+          "ok": true,
+          "count": 318
+        },
+        {
+          "at": "2026-12-03T05:00:06.361Z",
+          "ok": true,
+          "count": 323
+        },
+        {
+          "at": "2026-12-04T05:00:07.233Z",
+          "ok": true,
+          "count": 318
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 294
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 294
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 279
+        }
+      ]
+    },
+    {
+      "id": "スポーツエントリー::https://www.sportsentry.ne.jp/events/tokyo?order=opendate&page=1",
+      "name": "スポーツエントリー",
+      "sourceFamily": "sports_entry",
+      "baseUrl": "https://www.sportsentry.ne.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S1",
+      "ownerOrContact": "株式会社スポーツエントリー",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
+      "lastItemCount": 385,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-09-15T07:26:04.954Z",
+          "ok": true,
+          "count": 387
+        },
+        {
+          "at": "2026-09-23T09:27:55.888Z",
+          "ok": true,
+          "count": 387
+        },
+        {
+          "at": "2026-10-12T09:13:42.933Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-10-13T03:01:17.773Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-11-15T13:37:08.543Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-11-15T14:22:29.501Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-11-29T05:00:07.023Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-01T05:00:06.839Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-02T05:00:06.114Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-03T05:00:06.361Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-04T05:00:07.233Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 385
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 385
         }
       ]
     },
@@ -1665,8 +1958,8 @@
       "parserVersion": "2026-09-02",
       "trustTier": "S0",
       "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 58,
       "lastError": null,
       "failureStreak": 0,
@@ -1735,6 +2028,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 58
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 58
         }
       ]
     },
@@ -1751,8 +2049,8 @@
       "parserVersion": "2026-09-02",
       "trustTier": "S0",
       "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 54,
       "lastError": null,
       "failureStreak": 0,
@@ -1821,6 +2119,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 54
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 54
         }
       ]
     },
@@ -1837,8 +2140,8 @@
       "parserVersion": "2026-09-02",
       "trustTier": "S0",
       "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 55,
       "lastError": null,
       "failureStreak": 0,
@@ -1907,6 +2210,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 55
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 55
         }
       ]
     },
@@ -1923,8 +2231,8 @@
       "parserVersion": "2026-09-02",
       "trustTier": "S0",
       "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 43,
       "lastError": null,
       "failureStreak": 0,
@@ -1993,6 +2301,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 43
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 43
         }
       ]
     },
@@ -2009,17 +2322,12 @@
       "parserVersion": "2026-09-02",
       "trustTier": "S2",
       "ownerOrContact": "https://entabe.jp/pages/9（著作権・引用方針；商用转载需事前联系）",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 47,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 45
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -2084,6 +2392,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 47
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 47
         }
       ]
     },
@@ -2100,17 +2413,12 @@
       "parserVersion": "2026-09-02",
       "trustTier": "S2",
       "ownerOrContact": "ネルキ・リオ（個人運営）",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
-      "lastItemCount": 486,
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
+      "lastItemCount": 484,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-11-30T03:22:55.084Z",
-          "ok": true,
-          "count": 459
-        },
         {
           "at": "2026-12-01T05:00:06.839Z",
           "ok": true,
@@ -2175,6 +2483,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 486
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 484
         }
       ]
     },
@@ -2191,8 +2504,8 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "东京都立产业贸易中心",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 149,
       "lastError": null,
       "failureStreak": 0,
@@ -2261,6 +2574,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 149
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 149
         }
       ]
     },
@@ -2277,8 +2595,8 @@
       "parserVersion": "2026-08-28",
       "trustTier": "S0",
       "ownerOrContact": "东京都立产业贸易中心",
-      "lastRunAt": "2026-12-07T03:24:04.783Z",
-      "lastSuccessAt": "2026-12-07T03:24:04.783Z",
+      "lastRunAt": "2026-12-07T05:00:05.543Z",
+      "lastSuccessAt": "2026-12-07T05:00:05.543Z",
       "lastItemCount": 260,
       "lastError": null,
       "failureStreak": 0,
@@ -2347,279 +2665,11 @@
           "at": "2026-12-07T03:24:04.783Z",
           "ok": true,
           "count": 260
-        }
-      ]
-    },
-    {
-      "id": "JR-Cross::https://www.jr-cross.co.jp/info/xml/newslist_2026.xml",
-      "name": "JR-Cross",
-      "sourceFamily": "shop_lifecycle",
-      "baseUrl": "https://www.jr-cross.co.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-09-07",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-07",
-      "trustTier": "S0",
-      "ownerOrContact": "株式会社JR東日本クロスステーション",
-      "lastRunAt": "2026-12-06T05:00:05.829Z",
-      "lastSuccessAt": "2026-12-06T05:00:05.829Z",
-      "lastItemCount": 6,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
+        },
         {
-          "at": "2026-09-11T22:11:16.257Z",
+          "at": "2026-12-07T05:00:05.543Z",
           "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-09-15T07:26:04.954Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-09-23T09:27:55.888Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-10-12T09:13:42.933Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-10-13T03:01:17.773Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-11-15T13:37:08.543Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-11-15T14:22:29.501Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-11-29T05:00:07.023Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-01T05:00:06.839Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-02T05:00:06.114Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-03T05:00:06.361Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-04T05:00:07.233Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 6
-        }
-      ]
-    },
-    {
-      "id": "CoRich舞台芸術！::https://stage.corich.jp/stage?type=now&page=1",
-      "name": "CoRich舞台芸術！",
-      "sourceFamily": "local_media",
-      "baseUrl": "https://stage.corich.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S2",
-      "ownerOrContact": "株式会社CoRich",
-      "lastRunAt": "2026-12-06T05:00:05.829Z",
-      "lastSuccessAt": "2026-12-06T05:00:05.829Z",
-      "lastItemCount": 294,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-09-11T22:11:16.257Z",
-          "ok": true,
-          "count": 366
-        },
-        {
-          "at": "2026-09-15T07:26:04.954Z",
-          "ok": true,
-          "count": 346
-        },
-        {
-          "at": "2026-09-23T09:27:55.888Z",
-          "ok": true,
-          "count": 389
-        },
-        {
-          "at": "2026-10-12T09:13:42.933Z",
-          "ok": true,
-          "count": 384
-        },
-        {
-          "at": "2026-10-13T03:01:17.773Z",
-          "ok": true,
-          "count": 350
-        },
-        {
-          "at": "2026-11-15T13:37:08.543Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-11-15T14:22:29.501Z",
-          "ok": true,
-          "count": 381
-        },
-        {
-          "at": "2026-11-29T05:00:07.023Z",
-          "ok": true,
-          "count": 361
-        },
-        {
-          "at": "2026-12-01T05:00:06.839Z",
-          "ok": true,
-          "count": 321
-        },
-        {
-          "at": "2026-12-02T05:00:06.114Z",
-          "ok": true,
-          "count": 318
-        },
-        {
-          "at": "2026-12-03T05:00:06.361Z",
-          "ok": true,
-          "count": 323
-        },
-        {
-          "at": "2026-12-04T05:00:07.233Z",
-          "ok": true,
-          "count": 318
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 294
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 294
-        }
-      ]
-    },
-    {
-      "id": "スポーツエントリー::https://www.sportsentry.ne.jp/events/tokyo?order=opendate&page=1",
-      "name": "スポーツエントリー",
-      "sourceFamily": "sports_entry",
-      "baseUrl": "https://www.sportsentry.ne.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S1",
-      "ownerOrContact": "株式会社スポーツエントリー",
-      "lastRunAt": "2026-12-06T05:00:05.829Z",
-      "lastSuccessAt": "2026-12-06T05:00:05.829Z",
-      "lastItemCount": 385,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-09-11T22:11:16.257Z",
-          "ok": true,
-          "count": 387
-        },
-        {
-          "at": "2026-09-15T07:26:04.954Z",
-          "ok": true,
-          "count": 387
-        },
-        {
-          "at": "2026-09-23T09:27:55.888Z",
-          "ok": true,
-          "count": 387
-        },
-        {
-          "at": "2026-10-12T09:13:42.933Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-10-13T03:01:17.773Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-11-15T13:37:08.543Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-11-15T14:22:29.501Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-11-29T05:00:07.023Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-12-01T05:00:06.839Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-12-02T05:00:06.114Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-12-03T05:00:06.361Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-12-04T05:00:07.233Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 385
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 385
+          "count": 260
         }
       ]
     }
@@ -2644,14 +2694,14 @@
       "name": "渋谷PARCO",
       "code": "fetch_failed_repeatedly",
       "level": "critical",
-      "detail": "连续 13 次抓取失败：渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable"
+      "detail": "连续 14 次抓取失败：渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable"
     },
     {
       "id": "渋谷PARCO::https://shibuya.parco.jp/event/",
       "name": "渋谷PARCO",
       "code": "stale",
       "level": "warning",
-      "detail": "距上次成功已 7.0 天，超过预期窗口 7 天"
+      "detail": "距上次成功已 7.1 天，超过预期窗口 7 天"
     },
     {
       "id": "YOSHIMOTO ROPPONGI THEATER::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=roppongi&venue=01&date_from=20261207&date_to=20270205",
