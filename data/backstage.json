@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-08T14:01:09+09:00",
+  "updatedAt": "2026-12-08T16:39:46+09:00",
   "summary": {
-    "total": 6599,
-    "pending": 6118,
+    "total": 6600,
+    "pending": 6119,
     "published": 138,
     "rejected": 343,
     "byType": [
@@ -84,7 +84,7 @@
       {
         "objectType": "place",
         "state": "pending",
-        "n": 385
+        "n": 386
       },
       {
         "objectType": "place",
@@ -189,17 +189,17 @@
         "n": 38
       },
       {
+        "source": "シブヤ経済新聞",
+        "state": "pending",
+        "n": 34
+      },
+      {
         "source": "CoRich舞台芸術！",
         "state": "published",
         "n": 33
       },
       {
         "source": "おうめオープンファクトリー2025",
-        "state": "pending",
-        "n": 33
-      },
-      {
-        "source": "シブヤ経済新聞",
         "state": "pending",
         "n": 33
       },
@@ -8789,8 +8789,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62410/chain-don-udon-shinsaku-2026-12",
           "source": "えん食べ",
           "category": "丼もの",
@@ -9444,8 +9444,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://entabe.jp/62375/marugame-kimetsu-collab-2026",
           "source": "えん食べ",
           "category": "うどん",
@@ -10963,8 +10963,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62266/2026-dec09-yakiniku-kingu-hokkaido-fair-ishiyaki-kanimeshi-anrakutei-matsusakagyu-watami-matome",
           "source": "えん食べ",
           "category": "焼肉",
@@ -32431,8 +32431,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62359/hamasushi-chutoro-fugu-matsuri-2026",
           "source": "えん食べ",
           "category": "回転寿司",
@@ -32455,8 +32455,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://entabe.jp/62379/starbucks-egift-send1-get1",
           "source": "えん食べ",
           "category": "カフェ",
@@ -32615,8 +32615,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62399/gusto-half-price-coupon-festival",
           "source": "えん食べ",
           "category": "ファミレス",
@@ -32663,8 +32663,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62435/bamiyan-hangaku-coupon-1203",
           "source": "えん食べ",
           "category": "ファミレス",
@@ -33656,8 +33656,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://entabe.jp/62474/pizza-italian-otoku-matome-2026-12",
           "source": "えん食べ",
           "category": "ピザ",
@@ -45423,6 +45423,32 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-03T21:32:23.422Z"
+        },
+        {
+          "id": "aac07c8d0e41",
+          "startDate": "2026-12-19",
+          "title": "渋谷に競走馬「フォーエバーヤング」限定店 ラストランに合わせ",
+          "titleZh": "渋谷に競走馬「フォーエバーヤング」限定店 ラストランに合わせ",
+          "place": "渋谷区宇田川町",
+          "time": "报道所述变动日",
+          "price": "不适用",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.shibukei.com/headline/20340/",
+          "source": "シブヤ経済新聞",
+          "category": "買う",
+          "why": "老地方正在变成新玩法，具有明确的限时发现感",
+          "changeType": "discovery",
+          "attribution": "シブヤ経済新聞",
+          "objectType": "place",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-08T07:39:45.944Z"
         }
       ]
     },
@@ -45535,8 +45561,8 @@
         {
           "id": "80bf473d3673",
           "startDate": "2026-12-09",
-          "title": "「渋谷 スナック横丁」開業へ 空き地にトレーラー4店、若者らに夜の交流を",
-          "titleZh": "「渋谷 スナック横丁」開業へ 空き地にトレーラー4店、若者らに夜の交流を",
+          "title": "「渋谷 スナック横丁」開業へ 空き地にトレーラー4店、若者らに夜の交流...",
+          "titleZh": "「渋谷 スナック横丁」開業へ 空き地にトレーラー4店、若者らに夜の交流...",
           "place": "渋谷区渋谷2",
           "time": "报道所述变动日",
           "price": "不适用",
