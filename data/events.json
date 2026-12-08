@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T14:00:40+09:00",
-  "updatedAtLabel": "今日 14:00",
+  "updatedAt": "2026-12-08T14:01:09+09:00",
+  "updatedAtLabel": "今日 14:01",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -65,7 +65,7 @@
     {
       "name": "東京都歴史文化財団",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "name": "東京都歴史文化財団 · 体験100",
@@ -116,7 +116,7 @@
     {
       "name": "CoRich舞台芸術！",
       "ok": true,
-      "count": 279
+      "count": 286
     },
     {
       "name": "スポーツエントリー",
@@ -126,12 +126,12 @@
     {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 58
+      "count": 60
     },
     {
       "name": "阿佐ヶ谷ロフトA",
       "ok": true,
-      "count": 54
+      "count": 57
     },
     {
       "name": "LOFT9 Shibuya",
@@ -141,12 +141,12 @@
     {
       "name": "Rock Cafe Loft",
       "ok": true,
-      "count": 43
+      "count": 46
     },
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 47
+      "count": 39
     },
     {
       "name": "東京ミニシアター上映時間",
@@ -375,8 +375,8 @@
       "time": "2026/9/5 (土) − 2026/12/13 (日)",
       "price": "一般 ￥2000",
       "vibe": "艺术现场",
-      "color": "#3d66f5",
-      "symbol": "◒",
+      "color": "#6c59c8",
+      "symbol": "♪",
       "sourceUrl": "https://www.mot-art-museum.jp/exhibitions/Constellation/",
       "source": "東京都歴史文化財団",
       "attribution": "東京都現代美術館",
