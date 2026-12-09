@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T14:01:17+09:00",
-  "updatedAtLabel": "今日 14:01",
+  "updatedAt": "2026-12-09T15:43:14+09:00",
+  "updatedAtLabel": "今日 15:43",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -16,11 +16,6 @@
       "name": "東京都公園協会 · 特別体験",
       "ok": true,
       "count": 1
-    },
-    {
-      "name": "JR-Cross",
-      "ok": true,
-      "count": 6
     },
     {
       "name": "My TOKYO",
@@ -86,7 +81,7 @@
     {
       "name": "リアル脱出ゲーム吉祥寺店",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "name": "東京ミステリーサーカス",
@@ -112,16 +107,6 @@
       "name": "ルミネtheよしもと",
       "ok": true,
       "count": 1
-    },
-    {
-      "name": "CoRich舞台芸術！",
-      "ok": true,
-      "count": 292
-    },
-    {
-      "name": "スポーツエントリー",
-      "ok": true,
-      "count": 385
     },
     {
       "name": "新宿ロフトプラスワン",
@@ -162,6 +147,21 @@
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
       "count": 260
+    },
+    {
+      "name": "JR-Cross",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "CoRich舞台芸術！",
+      "ok": true,
+      "count": 292
+    },
+    {
+      "name": "スポーツエントリー",
+      "ok": true,
+      "count": 385
     }
   ],
   "events": [
