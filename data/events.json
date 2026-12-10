@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T14:01:21+09:00",
-  "updatedAtLabel": "今日 14:01",
+  "updatedAt": "2026-12-10T19:21:51+09:00",
+  "updatedAtLabel": "今日 19:21",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -16,11 +16,6 @@
       "name": "東京都公園協会 · 特別体験",
       "ok": true,
       "count": 1
-    },
-    {
-      "name": "JR-Cross",
-      "ok": true,
-      "count": 6
     },
     {
       "name": "My TOKYO",
@@ -114,19 +109,9 @@
       "count": 1
     },
     {
-      "name": "CoRich舞台芸術！",
-      "ok": true,
-      "count": 292
-    },
-    {
-      "name": "スポーツエントリー",
-      "ok": true,
-      "count": 385
-    },
-    {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 61
+      "count": 64
     },
     {
       "name": "阿佐ヶ谷ロフトA",
@@ -136,17 +121,17 @@
     {
       "name": "LOFT9 Shibuya",
       "ok": true,
-      "count": 57
+      "count": 59
     },
     {
       "name": "Rock Cafe Loft",
       "ok": true,
-      "count": 47
+      "count": 48
     },
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 39
+      "count": 40
     },
     {
       "name": "東京ミニシアター上映時間",
@@ -162,6 +147,21 @@
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
       "count": 262
+    },
+    {
+      "name": "JR-Cross",
+      "ok": true,
+      "count": 6
+    },
+    {
+      "name": "CoRich舞台芸術！",
+      "ok": true,
+      "count": 292
+    },
+    {
+      "name": "スポーツエントリー",
+      "ok": true,
+      "count": 385
     }
   ],
   "events": [
