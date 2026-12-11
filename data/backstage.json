@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-11T14:00:47+09:00",
+  "updatedAt": "2026-12-11T20:33:39+09:00",
   "summary": {
-    "total": 6792,
-    "pending": 6308,
+    "total": 6806,
+    "pending": 6322,
     "published": 138,
     "rejected": 346,
     "byType": [
@@ -24,7 +24,7 @@
       {
         "objectType": "closing",
         "state": "pending",
-        "n": 16
+        "n": 17
       },
       {
         "objectType": "closing",
@@ -34,7 +34,7 @@
       {
         "objectType": "event",
         "state": "pending",
-        "n": 5224
+        "n": 5236
       },
       {
         "objectType": "event",
@@ -74,7 +74,7 @@
       {
         "objectType": "opening",
         "state": "pending",
-        "n": 42
+        "n": 43
       },
       {
         "objectType": "opening",
@@ -116,7 +116,7 @@
       {
         "source": "えん食べ",
         "state": "pending",
-        "n": 303
+        "n": 306
       },
       {
         "source": "My TOKYO",
@@ -126,12 +126,12 @@
       {
         "source": "新宿ロフトプラスワン",
         "state": "pending",
-        "n": 188
+        "n": 191
       },
       {
         "source": "阿佐ヶ谷ロフトA",
         "state": "pending",
-        "n": 188
+        "n": 190
       },
       {
         "source": "Tokyo Big Sight",
@@ -141,12 +141,12 @@
       {
         "source": "Rock Cafe Loft",
         "state": "pending",
-        "n": 174
+        "n": 175
       },
       {
         "source": "LOFT9 Shibuya",
         "state": "pending",
-        "n": 171
+        "n": 172
       },
       {
         "source": "モノマチ2026",
@@ -171,7 +171,7 @@
       {
         "source": "東京都立産業貿易センター 浜松町館",
         "state": "pending",
-        "n": 53
+        "n": 54
       },
       {
         "source": "東京都歴史文化財団 · 体験100",
@@ -184,14 +184,14 @@
         "n": 42
       },
       {
+        "source": "シブヤ経済新聞",
+        "state": "pending",
+        "n": 39
+      },
+      {
         "source": "早稲田大学",
         "state": "pending",
         "n": 38
-      },
-      {
-        "source": "シブヤ経済新聞",
-        "state": "pending",
-        "n": 37
       },
       {
         "source": "CoRich舞台芸術！",
@@ -224,17 +224,17 @@
         "n": 21
       },
       {
+        "source": "東京ミステリーサーカス",
+        "state": "pending",
+        "n": 19
+      },
+      {
         "source": "CoRich舞台芸術！",
         "state": "rejected",
         "n": 18
       },
       {
         "source": "リアル脱出ゲーム吉祥寺店",
-        "state": "pending",
-        "n": 18
-      },
-      {
-        "source": "東京ミステリーサーカス",
         "state": "pending",
         "n": 18
       },
@@ -7885,6 +7885,29 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
+        },
+        {
+          "id": "520352d429ef",
+          "startDate": "2026-12-11",
+          "title": "【すき家】12/11〜最新クーポンが熱い！Suki（スキ）シェイク アサイー・バナナ30円引き！などお得すぎるクーポンまとめ",
+          "titleZh": "【すき家】12/11〜最新クーポンが熱い！Suki（スキ）シェイク アサイー・バナナ30円引き！などお得すぎるクーポンまとめ",
+          "place": "すき家 都内店舗",
+          "time": "营业时间内",
+          "price": "详见记事",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://entabe.jp/62542/sukiya-suki-shake-acai-banana-coupon-1211",
+          "source": "えん食べ",
+          "category": "牛丼",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
         },
         {
           "id": "5632bcd1c92d",
@@ -20154,8 +20177,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62469/gyoza-no-ohsho-sogyosai-2026",
           "source": "えん食べ",
           "category": "餃子",
@@ -21409,8 +21432,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/events/z0105_00033.html",
           "source": "東京大学",
           "audience": "本郷地区",
@@ -22708,6 +22731,31 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
+          "id": "c1e3aebadbd0",
+          "startDate": "2026-12-31",
+          "title": "歌舞伎町のリハビリラジオ",
+          "titleZh": "歌舞伎町のリハビリラジオ",
+          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
+          "time": "OPEN 21:30 / START 22:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/rockcafe/370816",
+          "source": "Rock Cafe Loft",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "signal:theater"
+          ],
+          "signals": [
+            "signal:theater"
+          ],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
+        },
+        {
           "id": "c5c2e8ca9ff2",
           "startDate": "2026-12-31",
           "title": "大槻ケンヂ・オーケンのほほん学校 〜大晦日だよオーケンが2026をなんとなく振り返る夜皆さん良いお年を！",
@@ -23840,6 +23888,29 @@
           "firstSeenAt": "2026-12-07T05:00:05.543Z"
         },
         {
+          "id": "ddcad5fce867",
+          "startDate": "2027-01-07",
+          "title": "カンナギマロ新年会2027 メェ〜いっぱい喋らせて♡",
+          "titleZh": "カンナギマロ新年会2027 メェ〜いっぱい喋らせて♡",
+          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
+          "time": "OPEN 18:00 / START 19:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370981",
+          "source": "新宿ロフトプラスワン",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
+        },
+        {
           "id": "e50644ed925c",
           "startDate": "2027-01-07",
           "endDate": "2027-01-11",
@@ -23989,8 +24060,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369415",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -24377,8 +24448,8 @@
           "time": "OPEN 23:59 / START 1:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370613",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -24716,8 +24787,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369919",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -24785,8 +24856,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370788",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -24808,8 +24879,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370454",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -24897,6 +24968,29 @@
           "firstSeenAt": "2026-12-01T05:00:06.839Z"
         },
         {
+          "id": "b869f3968497",
+          "startDate": "2027-01-10",
+          "title": "「銀幕カルチャーセンター大新年会 2026年ベスト振り返りスペシャル～映画もドラマも人生も～」",
+          "titleZh": "「銀幕カルチャーセンター大新年会 2026年ベスト振り返りスペシャル～映画もドラマも人生も～」",
+          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
+          "time": "OPEN 11:45 / START 12:30",
+          "price": "详见活动页",
+          "vibe": "艺术现场",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370911",
+          "source": "阿佐ヶ谷ロフトA",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
+        },
+        {
           "id": "c02a6b269202",
           "startDate": "2027-01-10",
           "title": "第37回 豊洲ぐるり公園マラソン",
@@ -24928,8 +25022,8 @@
           "time": "OPEN 10:30 / START 11:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369796",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -24994,6 +25088,33 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-01T05:00:06.839Z"
+        },
+        {
+          "id": "d3cea546586a",
+          "startDate": "2027-01-10",
+          "title": "第66回東京スピフェスin浜松町",
+          "titleZh": "第66回東京スピフェスin浜松町",
+          "place": "东京都立产业贸易中心 滨松町馆 · ２階",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event/40635",
+          "source": "東京都立産業貿易センター 浜松町館",
+          "category": "イベント",
+          "audience": "公開",
+          "attribution": "直氣堂",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street"
+          ],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
         },
         {
           "id": "dfa08082afc0",
@@ -25170,8 +25291,8 @@
           "time": "OPEN 18:45 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/368599",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25220,8 +25341,8 @@
           "time": "OPEN 11:15 / START 12:15",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369210",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25339,8 +25460,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370263",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25385,8 +25506,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370854",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25457,8 +25578,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370435",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -25531,8 +25652,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/367597",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25544,6 +25665,29 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-01T05:00:06.839Z"
+        },
+        {
+          "id": "034bf009f9ca",
+          "startDate": "2027-01-16",
+          "title": "令和８年アニソン大賞",
+          "titleZh": "令和８年アニソン大賞",
+          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
+          "time": "OPEN 17:30 / START 18:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370947",
+          "source": "新宿ロフトプラスワン",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
         },
         {
           "id": "03f31f0dd4b1",
@@ -25765,8 +25909,8 @@
           "time": "OPEN 12:30 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370503",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25811,8 +25955,8 @@
           "time": "OPEN 11:00 / START 12:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/368861",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25905,8 +26049,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369821",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25951,8 +26095,8 @@
           "time": "OPEN 18:30 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370510",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -25974,8 +26118,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370805",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -26037,6 +26181,29 @@
           "firstSeenAt": "2026-12-02T17:25:59.168Z"
         },
         {
+          "id": "e6286711e293",
+          "startDate": "2027-01-21",
+          "title": "戸田真琴のナナメ語り Vol.7(特集・山田太一①)",
+          "titleZh": "戸田真琴のナナメ語り Vol.7(特集・山田太一①)",
+          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
+          "time": "OPEN 19:00 / START 19:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/371003",
+          "source": "阿佐ヶ谷ロフトA",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
+        },
+        {
           "id": "5eb49f2d7735",
           "startDate": "2027-01-22",
           "title": "サキサマーナイトクラブ〜はっぴーにゅーいにゃー！〜",
@@ -26045,8 +26212,8 @@
           "time": "OPEN 20:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370537",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -26189,8 +26356,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/365576",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26212,8 +26379,8 @@
           "time": "OPEN 17:30 / START 18:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370314",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -26545,8 +26712,8 @@
           "time": "OPEN 11:00 / START 12:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370790",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26618,8 +26785,8 @@
           "time": "OPEN 12:00 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369871",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -26737,8 +26904,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370426",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26754,6 +26921,29 @@
           "firstSeenAt": "2026-12-03T21:31:45.066Z"
         },
         {
+          "id": "ba1a7cb32c23",
+          "startDate": "2027-01-28",
+          "title": "「能町みね子×大島育宙 言葉尻とらえ祭3」",
+          "titleZh": "「能町みね子×大島育宙 言葉尻とらえ祭3」",
+          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
+          "time": "OPEN 18:30 / START 19:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/371024",
+          "source": "新宿ロフトプラスワン",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
+        },
+        {
           "id": "1a5a0f038ec3",
           "startDate": "2027-01-29",
           "title": "レイザーラモンvsエル・カブキvs高校ズ ６メンザイマンマッチ ～明日からまた漫才して生きるぞ!～",
@@ -26762,8 +26952,8 @@
           "time": "OPEN 18:30 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/367710",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26812,8 +27002,8 @@
           "time": "OPEN 18:30 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370148",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -26908,8 +27098,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/367376",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -26954,8 +27144,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/366466",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -26977,8 +27167,8 @@
           "time": "OPEN 12:00 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/369836",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27000,8 +27190,8 @@
           "time": "OPEN 12:00 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370964",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -27187,8 +27377,8 @@
           "time": "OPEN 11:30 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/370568",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -27226,6 +27416,29 @@
           "firstSeenAt": "2026-09-02T12:01:01.557Z"
         },
         {
+          "id": "c4eda1a171b1",
+          "startDate": "2027-01-31",
+          "title": "ありまよとアオヤギの給料日ラジオ 26年よかったものSP",
+          "titleZh": "ありまよとアオヤギの給料日ラジオ 26年よかったものSP",
+          "place": "LOFT9 Shibuya（渋谷区円山町）",
+          "time": "OPEN 11:30 / START 12:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.loft-prj.co.jp/schedule/loft9/371043",
+          "source": "LOFT9 Shibuya",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
+        },
+        {
           "id": "cff5cf046c25",
           "startDate": "2027-01-31",
           "title": "関根ささら Birthday Party 2027",
@@ -27234,8 +27447,8 @@
           "time": "OPEN 17:30 / START 18:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/370843",
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
@@ -27399,6 +27612,31 @@
             "signal:escape_room"
           ],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
+        },
+        {
+          "id": "ab72f92ac76a",
+          "startDate": "2027-02-05",
+          "title": "リアル脱出ゲーム×マジック『色のない部屋からの脱出』",
+          "titleZh": "リアル脱出ゲーム×マジック『色のない部屋からの脱出』",
+          "place": "東京ミステリーサーカス",
+          "time": "限时35分 · 最大6名 · 全程约約60分",
+          "price": "1人3,500円〜",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://mysterycircus.jp/s/irononaiheya/",
+          "source": "東京ミステリーサーカス",
+          "category": "脱出ゲーム・謎解き",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "signal:escape_room"
+          ],
+          "signals": [
+            "signal:escape_room"
+          ],
+          "firstSeenAt": "2026-12-11T11:32:56.956Z"
         },
         {
           "id": "02ac8b7d8e1b",
@@ -31754,8 +31992,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://entabe.jp/62379/starbucks-egift-send1-get1",
           "source": "えん食べ",
           "category": "カフェ",
@@ -31834,8 +32072,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62399/gusto-half-price-coupon-festival",
           "source": "えん食べ",
           "category": "ファミレス",
@@ -31858,8 +32096,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62437/jonathan-hangaku-coupon-1203",
           "source": "えん食べ",
           "category": "ファミレス",
@@ -31882,8 +32120,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62435/bamiyan-hangaku-coupon-1203",
           "source": "えん食べ",
           "category": "ファミレス",
@@ -32705,8 +32943,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62474/pizza-italian-otoku-matome-2026-12",
           "source": "えん食べ",
           "category": "ピザ",
@@ -35619,8 +35857,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "好好聊天",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/events/z0104_02322.html",
           "source": "東京大学",
           "audience": "オンライン",
@@ -46113,6 +46351,32 @@
           "firstSeenAt": "2026-12-04T05:00:07.233Z"
         },
         {
+          "id": "f1f2ec124ae0",
+          "startDate": "2026-12-11",
+          "title": "渋谷に油そば店「兎円」 脱サラ開業、松戸のラーメン店「兎に角」監修",
+          "titleZh": "渋谷に油そば店「兎円」 脱サラ開業、松戸のラーメン店「兎に角」監修",
+          "place": "渋谷区道玄坂2",
+          "time": "报道发布日",
+          "price": "不适用",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.shibukei.com/headline/20353/",
+          "source": "シブヤ経済新聞",
+          "category": "食べる",
+          "why": "东京新出现的店铺形态，适合和朋友一起尝鲜",
+          "changeType": "opening",
+          "attribution": "シブヤ経済新聞",
+          "objectType": "opening",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:33:38.973Z"
+        },
+        {
           "id": "ed9bee12a8ce",
           "startDate": "2026-12-18",
           "title": "新宿三丁目に「Alpen TOKYO」 エリア2店舗目、4分野に絞り出店",
@@ -46144,6 +46408,32 @@
       "objectType": "closing",
       "label": "即将消失",
       "items": [
+        {
+          "id": "dcfd5294b563",
+          "startDate": "2026-12-11",
+          "title": "シブ経・2026年PVランキング 「街の記憶」刻む老舗閉店などランクイン",
+          "titleZh": "シブ経・2026年PVランキング 「街の記憶」刻む老舗閉店などランクイン",
+          "place": "渋谷区代々木5",
+          "time": "报道发布日",
+          "price": "不适用",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.shibukei.com/headline/20350/",
+          "source": "シブヤ経済新聞",
+          "category": "学ぶ・知る",
+          "why": "即将消失的城市记忆，适合在关门前专程去一次",
+          "changeType": "closing",
+          "attribution": "シブヤ経済新聞",
+          "objectType": "closing",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-11T11:33:38.973Z"
+        },
         {
           "id": "823080a80e3a",
           "startDate": "2026-12-13",

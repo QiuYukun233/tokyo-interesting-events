@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:00:06.934Z",
+  "updatedAt": "2026-12-11T11:32:56.956Z",
   "entries": [
     {
       "id": "産総研・臨海副都心センター::https://www.aist.go.jp/aist_j/information/research_bases/waterfront/news/exhibition2026.html",
@@ -14,17 +14,12 @@
       "parserVersion": "2026-09-07",
       "trustTier": "S0",
       "ownerOrContact": "国立研究開発法人産業技術総合研究所",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-05T03:38:07.388Z",
           "ok": true,
@@ -87,6 +82,11 @@
         },
         {
           "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
           "ok": true,
           "count": 1
         }
@@ -105,17 +105,12 @@
       "parserVersion": "2026-09-07",
       "trustTier": "S0",
       "ownerOrContact": "国立研究開発法人科学技術振興機構",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-05T03:38:07.388Z",
           "ok": true,
@@ -178,6 +173,11 @@
         },
         {
           "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
           "ok": true,
           "count": 1
         }
@@ -196,17 +196,12 @@
       "parserVersion": "2026-09-07",
       "trustTier": "S0",
       "ownerOrContact": "公益財団法人東京都公園協会",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
       "lastItemCount": 1,
       "lastError": null,
       "failureStreak": 0,
       "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 1
-        },
         {
           "at": "2026-12-05T03:38:07.388Z",
           "ok": true,
@@ -271,6 +266,2137 @@
           "at": "2026-12-11T05:00:06.934Z",
           "ok": true,
           "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "My TOKYO::https://www.my.metro.tokyo.lg.jp/event/?sort=near-end",
+      "name": "My TOKYO",
+      "sourceFamily": "government",
+      "baseUrl": "https://www.my.metro.tokyo.lg.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S1",
+      "ownerOrContact": "东京都",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 20,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 20
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "id": "Tokyo Big Sight::https://www.opendata.metro.tokyo.lg.jp/tokyobigsight/tokyobigsighteventinformation.csv",
+      "name": "Tokyo Big Sight",
+      "sourceFamily": "exhibition_hall",
+      "baseUrl": "https://www.opendata.metro.tokyo.lg.jp",
+      "accessMethod": "csv",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 30,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "东京国际展示场（東京都开放数据）",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 93,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 93
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 93
+        }
+      ]
+    },
+    {
+      "id": "東京大学::https://www.u-tokyo.ac.jp/ja/",
+      "name": "東京大学",
+      "sourceFamily": "university",
+      "baseUrl": "https://www.u-tokyo.ac.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "东京大学",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 6,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 6
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "東京都美術館::https://www.tobikan.jp/exhibition/",
+      "name": "東京都美術館",
+      "sourceFamily": "museum",
+      "baseUrl": "https://www.tobikan.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "东京都美术馆",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 5,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 5
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 5
+        }
+      ]
+    },
+    {
+      "id": "東京藝術大学大学美術館::https://museum.geidai.ac.jp/exhibit/main/",
+      "name": "東京藝術大学大学美術館",
+      "sourceFamily": "museum",
+      "baseUrl": "https://museum.geidai.ac.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 30,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "东京艺术大学",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 0,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "東京藝術大学大学美術館::https://museum.geidai.ac.jp/exhibit/chinretsukan/",
+      "name": "東京藝術大学大学美術館",
+      "sourceFamily": "museum",
+      "baseUrl": "https://museum.geidai.ac.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 30,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "东京艺术大学",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 0,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "東京藝術大学大学美術館::https://museum.geidai.ac.jp/exhibit/masaki/",
+      "name": "東京藝術大学大学美術館",
+      "sourceFamily": "museum",
+      "baseUrl": "https://museum.geidai.ac.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 30,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "东京艺术大学",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 0,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "早稲田大学::https://www.waseda.jp/top/event/list",
+      "name": "早稲田大学",
+      "sourceFamily": "university",
+      "baseUrl": "https://www.waseda.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": true,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "早稻田大学",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 15,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 15
+        }
+      ]
+    },
+    {
+      "id": "東京都歴史文化財団::https://www.rekibun.or.jp/wp-json/wp/v2/benefits?per_page=100",
+      "name": "東京都歴史文化財団",
+      "sourceFamily": "museum_operator",
+      "baseUrl": "https://www.rekibun.or.jp",
+      "accessMethod": "json",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 30,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "公益财团法人东京都历史文化财团",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 8,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 8
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 8
+        }
+      ]
+    },
+    {
+      "id": "東京都歴史文化財団 · 体験100::https://www.rekibun.or.jp/hands_on_events/",
+      "name": "東京都歴史文化財団 · 体験100",
+      "sourceFamily": "hands_on",
+      "baseUrl": "https://www.rekibun.or.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "公益财团法人东京都历史文化财团",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 44,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 50
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 44
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 44
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 44
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 44
+        }
+      ]
+    },
+    {
+      "id": "渋谷PARCO::https://shibuya.parco.jp/event/",
+      "name": "渋谷PARCO",
+      "sourceFamily": "commercial_venue",
+      "baseUrl": "https://shibuya.parco.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-27",
+      "trustTier": "S0",
+      "ownerOrContact": "涩谷 PARCO",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-11-30T03:22:55.084Z",
+      "lastItemCount": 0,
+      "lastError": "渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable",
+      "failureStreak": 22,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": false,
+          "count": 0
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": false,
+          "count": 0
+        }
+      ]
+    },
+    {
+      "id": "リアル脱出ゲーム池袋店::https://www.scrapmagazine.com/ikebukuro/",
+      "name": "リアル脱出ゲーム池袋店",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://www.scrapmagazine.com",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "株式会社SCRAP",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 9,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 9
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 9
+        }
+      ]
+    },
+    {
+      "id": "リアル脱出ゲーム吉祥寺店::https://www.scrapmagazine.com/nazobldg_kichijoji/",
+      "name": "リアル脱出ゲーム吉祥寺店",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://www.scrapmagazine.com",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "株式会社SCRAP",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 18,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 14
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 18
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 18
+        }
+      ]
+    },
+    {
+      "id": "東京ミステリーサーカス::https://mysterycircus.jp/events/",
+      "name": "東京ミステリーサーカス",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://mysterycircus.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "株式会社SCRAP",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 16,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 15
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 16
+        }
+      ]
+    },
+    {
+      "id": "YOSHIMOTO ROPPONGI THEATER::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=roppongi&venue=01&date_from=20261211&date_to=20270209",
+      "name": "YOSHIMOTO ROPPONGI THEATER",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://feed-api.yoshimoto.co.jp",
+      "accessMethod": "json",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": true,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S1",
+      "ownerOrContact": "吉本興業株式会社",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 1,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "渋谷よしもと漫才劇場::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=shibuya_manzaigekijyo&venue=01&date_from=20261211&date_to=20270209",
+      "name": "渋谷よしもと漫才劇場",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://feed-api.yoshimoto.co.jp",
+      "accessMethod": "json",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": true,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S1",
+      "ownerOrContact": "吉本興業株式会社",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 1,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "神保町よしもと漫才劇場::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=jimbocho_manzaigekijyo&venue=01&date_from=20261211&date_to=20270209",
+      "name": "神保町よしもと漫才劇場",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://feed-api.yoshimoto.co.jp",
+      "accessMethod": "json",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": true,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S1",
+      "ownerOrContact": "吉本興業株式会社",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 1,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "ルミネtheよしもと::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=lumine&venue=01&date_from=20261211&date_to=20270209",
+      "name": "ルミネtheよしもと",
+      "sourceFamily": "entertainment",
+      "baseUrl": "https://feed-api.yoshimoto.co.jp",
+      "accessMethod": "json",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": true,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S1",
+      "ownerOrContact": "吉本興業株式会社",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 1,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 1
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id": "新宿ロフトプラスワン::https://www.loft-prj.co.jp/schedule/plusone/schedule?scheduleyear=2026&schedulemonth=12",
+      "name": "新宿ロフトプラスワン",
+      "sourceFamily": "talk_live",
+      "baseUrl": "https://www.loft-prj.co.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S0",
+      "ownerOrContact": "有限会社ロフトプロジェクト",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 69,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 56
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 56
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 58
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 58
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 60
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 60
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 61
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 61
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 61
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 64
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 66
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 69
+        }
+      ]
+    },
+    {
+      "id": "阿佐ヶ谷ロフトA::https://www.loft-prj.co.jp/schedule/lofta/schedule?scheduleyear=2026&schedulemonth=12",
+      "name": "阿佐ヶ谷ロフトA",
+      "sourceFamily": "talk_live",
+      "baseUrl": "https://www.loft-prj.co.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S0",
+      "ownerOrContact": "有限会社ロフトプロジェクト",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 62,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 52
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 52
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 53
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 53
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 54
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 54
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 59
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 59
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 60
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 62
+        }
+      ]
+    },
+    {
+      "id": "LOFT9 Shibuya::https://www.loft-prj.co.jp/schedule/loft9/schedule?scheduleyear=2026&schedulemonth=12",
+      "name": "LOFT9 Shibuya",
+      "sourceFamily": "talk_live",
+      "baseUrl": "https://www.loft-prj.co.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S0",
+      "ownerOrContact": "有限会社ロフトプロジェクト",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 60,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 55
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 56
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 56
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 57
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 59
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 59
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 60
+        }
+      ]
+    },
+    {
+      "id": "Rock Cafe Loft::https://www.loft-prj.co.jp/schedule/rockcafe/schedule?scheduleyear=2026&schedulemonth=12",
+      "name": "Rock Cafe Loft",
+      "sourceFamily": "talk_live",
+      "baseUrl": "https://www.loft-prj.co.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 7,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S0",
+      "ownerOrContact": "有限会社ロフトプロジェクト",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 52,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 38
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 39
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 39
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 39
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 43
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 43
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 46
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 47
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 48
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 51
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 52
+        }
+      ]
+    },
+    {
+      "id": "えん食べ::https://entabe.jp/news/gourmet",
+      "name": "えん食べ",
+      "sourceFamily": "gourmet_news",
+      "baseUrl": "https://entabe.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 2,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S2",
+      "ownerOrContact": "https://entabe.jp/pages/9（著作権・引用方針；商用转载需事前联系）",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 41,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 45
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 45
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 44
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 44
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 47
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 47
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 39
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 38
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 35
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 35
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 39
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 40
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 40
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 41
+        }
+      ]
+    },
+    {
+      "id": "東京ミニシアター上映時間::https://cinematokyo.com/data/showtimes.json",
+      "name": "東京ミニシアター上映時間",
+      "sourceFamily": "mini_theater",
+      "baseUrl": "https://cinematokyo.com",
+      "accessMethod": "json",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 3,
+      "robotsAndTermsCheckedAt": "2026-09-02",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-09-02",
+      "trustTier": "S2",
+      "ownerOrContact": "ネルキ・リオ（個人運営）",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 534,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 505
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 506
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 506
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 486
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 486
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 484
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 484
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 484
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 543
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 543
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 533
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 533
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 534
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 534
+        }
+      ]
+    },
+    {
+      "id": "東京都立産業貿易センター 台東館::https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2026&month=12",
+      "name": "東京都立産業貿易センター 台東館",
+      "sourceFamily": "exhibition_hall",
+      "baseUrl": "https://www.sanbo.metro.tokyo.lg.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "东京都立产业贸易中心",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 149,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 149
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 149
+        }
+      ]
+    },
+    {
+      "id": "東京都立産業貿易センター 浜松町館::https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event?year=2026&month=12",
+      "name": "東京都立産業貿易センター 浜松町館",
+      "sourceFamily": "exhibition_hall",
+      "baseUrl": "https://www.sanbo.metro.tokyo.lg.jp",
+      "accessMethod": "html",
+      "crawlFrequency": "daily",
+      "expectedUpdateWindowDays": 14,
+      "robotsAndTermsCheckedAt": "2026-08-28",
+      "robotsUnavailable": false,
+      "parserVersion": "2026-08-28",
+      "trustTier": "S0",
+      "ownerOrContact": "东京都立产业贸易中心",
+      "lastRunAt": "2026-12-11T11:32:56.956Z",
+      "lastSuccessAt": "2026-12-11T11:32:56.956Z",
+      "lastItemCount": 262,
+      "lastError": null,
+      "failureStreak": 0,
+      "history": [
+        {
+          "at": "2026-12-05T03:38:07.388Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-05T05:00:06.399Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-06T03:12:22.015Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-06T05:00:05.829Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-07T03:24:04.783Z",
+          "ok": true,
+          "count": 260
+        },
+        {
+          "at": "2026-12-07T05:00:05.543Z",
+          "ok": true,
+          "count": 260
+        },
+        {
+          "at": "2026-12-08T05:00:05.669Z",
+          "ok": true,
+          "count": 260
+        },
+        {
+          "at": "2026-12-08T07:39:15.089Z",
+          "ok": true,
+          "count": 260
+        },
+        {
+          "at": "2026-12-09T05:00:06.999Z",
+          "ok": true,
+          "count": 260
+        },
+        {
+          "at": "2026-12-09T06:42:40.240Z",
+          "ok": true,
+          "count": 260
+        },
+        {
+          "at": "2026-12-10T05:00:06.430Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-10T10:21:18.874Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-11T05:00:06.934Z",
+          "ok": true,
+          "count": 262
+        },
+        {
+          "at": "2026-12-11T11:32:56.956Z",
+          "ok": true,
+          "count": 262
         }
       ]
     },
@@ -362,1384 +2488,6 @@
           "at": "2026-12-11T05:00:06.934Z",
           "ok": true,
           "count": 6
-        }
-      ]
-    },
-    {
-      "id": "My TOKYO::https://www.my.metro.tokyo.lg.jp/event/?sort=near-end",
-      "name": "My TOKYO",
-      "sourceFamily": "government",
-      "baseUrl": "https://www.my.metro.tokyo.lg.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S1",
-      "ownerOrContact": "东京都",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 20,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 20
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 20
-        }
-      ]
-    },
-    {
-      "id": "Tokyo Big Sight::https://www.opendata.metro.tokyo.lg.jp/tokyobigsight/tokyobigsighteventinformation.csv",
-      "name": "Tokyo Big Sight",
-      "sourceFamily": "exhibition_hall",
-      "baseUrl": "https://www.opendata.metro.tokyo.lg.jp",
-      "accessMethod": "csv",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 30,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "东京国际展示场（東京都开放数据）",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 93,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 93
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 93
-        }
-      ]
-    },
-    {
-      "id": "東京大学::https://www.u-tokyo.ac.jp/ja/",
-      "name": "東京大学",
-      "sourceFamily": "university",
-      "baseUrl": "https://www.u-tokyo.ac.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "东京大学",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 6,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 6
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 6
-        }
-      ]
-    },
-    {
-      "id": "東京都美術館::https://www.tobikan.jp/exhibition/",
-      "name": "東京都美術館",
-      "sourceFamily": "museum",
-      "baseUrl": "https://www.tobikan.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "东京都美术馆",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 5,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 5
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 5
-        }
-      ]
-    },
-    {
-      "id": "東京藝術大学大学美術館::https://museum.geidai.ac.jp/exhibit/main/",
-      "name": "東京藝術大学大学美術館",
-      "sourceFamily": "museum",
-      "baseUrl": "https://museum.geidai.ac.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 30,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "东京艺术大学",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 0,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 0
-        }
-      ]
-    },
-    {
-      "id": "東京藝術大学大学美術館::https://museum.geidai.ac.jp/exhibit/chinretsukan/",
-      "name": "東京藝術大学大学美術館",
-      "sourceFamily": "museum",
-      "baseUrl": "https://museum.geidai.ac.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 30,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "东京艺术大学",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 0,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 1
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 1
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 1
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 1
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 1
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 0
-        }
-      ]
-    },
-    {
-      "id": "東京藝術大学大学美術館::https://museum.geidai.ac.jp/exhibit/masaki/",
-      "name": "東京藝術大学大学美術館",
-      "sourceFamily": "museum",
-      "baseUrl": "https://museum.geidai.ac.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 30,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "东京艺术大学",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 0,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 0
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 0
-        }
-      ]
-    },
-    {
-      "id": "早稲田大学::https://www.waseda.jp/top/event/list",
-      "name": "早稲田大学",
-      "sourceFamily": "university",
-      "baseUrl": "https://www.waseda.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": true,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "早稻田大学",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 15,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 15
-        }
-      ]
-    },
-    {
-      "id": "東京都歴史文化財団::https://www.rekibun.or.jp/wp-json/wp/v2/benefits?per_page=100",
-      "name": "東京都歴史文化財団",
-      "sourceFamily": "museum_operator",
-      "baseUrl": "https://www.rekibun.or.jp",
-      "accessMethod": "json",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 30,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "公益财团法人东京都历史文化财团",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 8,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 8
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 8
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 8
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 8
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 8
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 8
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 8
-        }
-      ]
-    },
-    {
-      "id": "東京都歴史文化財団 · 体験100::https://www.rekibun.or.jp/hands_on_events/",
-      "name": "東京都歴史文化財団 · 体験100",
-      "sourceFamily": "hands_on",
-      "baseUrl": "https://www.rekibun.or.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "公益财团法人东京都历史文化财团",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 44,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 51
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 50
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 44
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 44
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 44
-        }
-      ]
-    },
-    {
-      "id": "渋谷PARCO::https://shibuya.parco.jp/event/",
-      "name": "渋谷PARCO",
-      "sourceFamily": "commercial_venue",
-      "baseUrl": "https://shibuya.parco.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-27",
-      "trustTier": "S0",
-      "ownerOrContact": "涩谷 PARCO",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-11-30T03:22:55.084Z",
-      "lastItemCount": 0,
-      "lastError": "渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable",
-      "failureStreak": 21,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": false,
-          "count": 0
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": false,
-          "count": 0
-        }
-      ]
-    },
-    {
-      "id": "リアル脱出ゲーム池袋店::https://www.scrapmagazine.com/ikebukuro/",
-      "name": "リアル脱出ゲーム池袋店",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://www.scrapmagazine.com",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "株式会社SCRAP",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 9,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 9
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 9
-        }
-      ]
-    },
-    {
-      "id": "リアル脱出ゲーム吉祥寺店::https://www.scrapmagazine.com/nazobldg_kichijoji/",
-      "name": "リアル脱出ゲーム吉祥寺店",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://www.scrapmagazine.com",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "株式会社SCRAP",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 18,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 14
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 18
-        }
-      ]
-    },
-    {
-      "id": "東京ミステリーサーカス::https://mysterycircus.jp/events/",
-      "name": "東京ミステリーサーカス",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://mysterycircus.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "株式会社SCRAP",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 15,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 15
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 15
-        }
-      ]
-    },
-    {
-      "id": "YOSHIMOTO ROPPONGI THEATER::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=roppongi&venue=01&date_from=20261211&date_to=20270209",
-      "name": "YOSHIMOTO ROPPONGI THEATER",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://feed-api.yoshimoto.co.jp",
-      "accessMethod": "json",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": true,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S1",
-      "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 1,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "渋谷よしもと漫才劇場::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=shibuya_manzaigekijyo&venue=01&date_from=20261211&date_to=20270209",
-      "name": "渋谷よしもと漫才劇場",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://feed-api.yoshimoto.co.jp",
-      "accessMethod": "json",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": true,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S1",
-      "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 1,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "神保町よしもと漫才劇場::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=jimbocho_manzaigekijyo&venue=01&date_from=20261211&date_to=20270209",
-      "name": "神保町よしもと漫才劇場",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://feed-api.yoshimoto.co.jp",
-      "accessMethod": "json",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": true,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S1",
-      "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 1,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id": "ルミネtheよしもと::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=lumine&venue=01&date_from=20261211&date_to=20270209",
-      "name": "ルミネtheよしもと",
-      "sourceFamily": "entertainment",
-      "baseUrl": "https://feed-api.yoshimoto.co.jp",
-      "accessMethod": "json",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": true,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S1",
-      "ownerOrContact": "吉本興業株式会社",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 1,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 1
         }
       ]
     },
@@ -1924,734 +2672,6 @@
           "count": 385
         }
       ]
-    },
-    {
-      "id": "新宿ロフトプラスワン::https://www.loft-prj.co.jp/schedule/plusone/schedule?scheduleyear=2026&schedulemonth=12",
-      "name": "新宿ロフトプラスワン",
-      "sourceFamily": "talk_live",
-      "baseUrl": "https://www.loft-prj.co.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S0",
-      "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 66,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 53
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 56
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 56
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 58
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 58
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 60
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 60
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 61
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 61
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 61
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 64
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 66
-        }
-      ]
-    },
-    {
-      "id": "阿佐ヶ谷ロフトA::https://www.loft-prj.co.jp/schedule/lofta/schedule?scheduleyear=2026&schedulemonth=12",
-      "name": "阿佐ヶ谷ロフトA",
-      "sourceFamily": "talk_live",
-      "baseUrl": "https://www.loft-prj.co.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S0",
-      "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 60,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 52
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 52
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 52
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 53
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 53
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 54
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 54
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 59
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 59
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 60
-        }
-      ]
-    },
-    {
-      "id": "LOFT9 Shibuya::https://www.loft-prj.co.jp/schedule/loft9/schedule?scheduleyear=2026&schedulemonth=12",
-      "name": "LOFT9 Shibuya",
-      "sourceFamily": "talk_live",
-      "baseUrl": "https://www.loft-prj.co.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S0",
-      "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 59,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 54
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 55
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 56
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 56
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 57
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 59
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 59
-        }
-      ]
-    },
-    {
-      "id": "Rock Cafe Loft::https://www.loft-prj.co.jp/schedule/rockcafe/schedule?scheduleyear=2026&schedulemonth=12",
-      "name": "Rock Cafe Loft",
-      "sourceFamily": "talk_live",
-      "baseUrl": "https://www.loft-prj.co.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 7,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S0",
-      "ownerOrContact": "有限会社ロフトプロジェクト",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 51,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 37
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 38
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 39
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 39
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 39
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 43
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 43
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 46
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 47
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 48
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 51
-        }
-      ]
-    },
-    {
-      "id": "えん食べ::https://entabe.jp/news/gourmet",
-      "name": "えん食べ",
-      "sourceFamily": "gourmet_news",
-      "baseUrl": "https://entabe.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 2,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S2",
-      "ownerOrContact": "https://entabe.jp/pages/9（著作権・引用方針；商用转载需事前联系）",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 40,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 47
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 45
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 45
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 44
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 44
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 47
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 47
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 39
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 38
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 35
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 35
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 39
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 40
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 40
-        }
-      ]
-    },
-    {
-      "id": "東京ミニシアター上映時間::https://cinematokyo.com/data/showtimes.json",
-      "name": "東京ミニシアター上映時間",
-      "sourceFamily": "mini_theater",
-      "baseUrl": "https://cinematokyo.com",
-      "accessMethod": "json",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 3,
-      "robotsAndTermsCheckedAt": "2026-09-02",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-09-02",
-      "trustTier": "S2",
-      "ownerOrContact": "ネルキ・リオ（個人運営）",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 534,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 497
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 505
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 506
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 506
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 486
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 486
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 484
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 484
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 484
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 543
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 543
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 533
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 533
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 534
-        }
-      ]
-    },
-    {
-      "id": "東京都立産業貿易センター 台東館::https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2026&month=12",
-      "name": "東京都立産業貿易センター 台東館",
-      "sourceFamily": "exhibition_hall",
-      "baseUrl": "https://www.sanbo.metro.tokyo.lg.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "东京都立产业贸易中心",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 149,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 149
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 149
-        }
-      ]
-    },
-    {
-      "id": "東京都立産業貿易センター 浜松町館::https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event?year=2026&month=12",
-      "name": "東京都立産業貿易センター 浜松町館",
-      "sourceFamily": "exhibition_hall",
-      "baseUrl": "https://www.sanbo.metro.tokyo.lg.jp",
-      "accessMethod": "html",
-      "crawlFrequency": "daily",
-      "expectedUpdateWindowDays": 14,
-      "robotsAndTermsCheckedAt": "2026-08-28",
-      "robotsUnavailable": false,
-      "parserVersion": "2026-08-28",
-      "trustTier": "S0",
-      "ownerOrContact": "东京都立产业贸易中心",
-      "lastRunAt": "2026-12-11T05:00:06.934Z",
-      "lastSuccessAt": "2026-12-11T05:00:06.934Z",
-      "lastItemCount": 262,
-      "lastError": null,
-      "failureStreak": 0,
-      "history": [
-        {
-          "at": "2026-12-04T11:02:15.282Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-05T03:38:07.388Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-05T05:00:06.399Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-06T03:12:22.015Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-06T05:00:05.829Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-07T03:24:04.783Z",
-          "ok": true,
-          "count": 260
-        },
-        {
-          "at": "2026-12-07T05:00:05.543Z",
-          "ok": true,
-          "count": 260
-        },
-        {
-          "at": "2026-12-08T05:00:05.669Z",
-          "ok": true,
-          "count": 260
-        },
-        {
-          "at": "2026-12-08T07:39:15.089Z",
-          "ok": true,
-          "count": 260
-        },
-        {
-          "at": "2026-12-09T05:00:06.999Z",
-          "ok": true,
-          "count": 260
-        },
-        {
-          "at": "2026-12-09T06:42:40.240Z",
-          "ok": true,
-          "count": 260
-        },
-        {
-          "at": "2026-12-10T05:00:06.430Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-10T10:21:18.874Z",
-          "ok": true,
-          "count": 262
-        },
-        {
-          "at": "2026-12-11T05:00:06.934Z",
-          "ok": true,
-          "count": 262
-        }
-      ]
     }
   ],
   "alerts": [
@@ -2667,14 +2687,14 @@
       "name": "渋谷PARCO",
       "code": "fetch_failed_repeatedly",
       "level": "critical",
-      "detail": "连续 21 次抓取失败：渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable"
+      "detail": "连续 22 次抓取失败：渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable"
     },
     {
       "id": "渋谷PARCO::https://shibuya.parco.jp/event/",
       "name": "渋谷PARCO",
       "code": "stale",
       "level": "warning",
-      "detail": "距上次成功已 11.1 天，超过预期窗口 7 天"
+      "detail": "距上次成功已 11.3 天，超过预期窗口 7 天"
     },
     {
       "id": "YOSHIMOTO ROPPONGI THEATER::https://feed-api.yoshimoto.co.jp/fany/theater/v1?theater=roppongi&venue=01&date_from=20261211&date_to=20270209",
