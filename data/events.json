@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-13T18:39:38+09:00",
-  "updatedAtLabel": "今日 18:39",
+  "updatedAt": "2026-12-14T01:30:33+09:00",
+  "updatedAtLabel": "今日 01:30",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -65,13 +65,7 @@
     {
       "name": "東京都歴史文化財団 · 体験100",
       "ok": true,
-      "count": 40
-    },
-    {
-      "name": "渋谷PARCO",
-      "ok": false,
-      "count": 0,
-      "error": "渋谷PARCO robots.txt returned 503; refusing to crawl until it is readable"
+      "count": 35
     },
     {
       "name": "リアル脱出ゲーム池袋店",
@@ -111,7 +105,7 @@
     {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 69
+      "count": 71
     },
     {
       "name": "阿佐ヶ谷ロフトA",
@@ -121,7 +115,7 @@
     {
       "name": "LOFT9 Shibuya",
       "ok": true,
-      "count": 62
+      "count": 63
     },
     {
       "name": "Rock Cafe Loft",
@@ -131,12 +125,12 @@
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 32
+      "count": 31
     },
     {
       "name": "東京ミニシアター上映時間",
       "ok": true,
-      "count": 453
+      "count": 456
     },
     {
       "name": "東京都立産業貿易センター 台東館",
@@ -492,8 +486,8 @@
       "time": "2027/03/07",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#ef5b3f",
-      "symbol": "✦",
+      "color": "#6c59c8",
+      "symbol": "♪",
       "sourceUrl": "https://www.geigeki.jp/performance/theater414/",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "ワークショップ",
@@ -509,8 +503,8 @@
       "time": "2027/03/13",
       "price": "详见活动页",
       "vibe": "奇妙体验",
-      "color": "#d6a72d",
-      "symbol": "●",
+      "color": "#3d66f5",
+      "symbol": "◒",
       "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
       "source": "東京都歴史文化財団 · 体験100",
       "category": "見学・ツアー",
