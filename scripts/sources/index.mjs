@@ -5,7 +5,7 @@ import { parseUTokyoEvents, UTOKYO_EVENTS_URL } from './utokyo-events.mjs';
 import { parseTokyoMetropolitanArtMuseum, TOKYO_METROPOLITAN_ART_MUSEUM_URL } from './tokyo-metropolitan-art-museum.mjs';
 import { parseGeidaiMuseum } from './geidai-museum.mjs';
 import { parseWasedaEvents, WASEDA_EVENTS_URL } from './waseda-events.mjs';
-import { parseShibuyaParcoEvents, SHIBUYA_PARCO_EVENTS_URL } from './shibuya-parco-events.mjs';
+import { parseShibuyaParcoEvents } from './shibuya-parco-events.mjs';
 import { mapRecord as mapRekibun, parseRekibunHandsOn, REKIBUN_BENEFITS_URL, REKIBUN_HANDS_ON_URLS } from './rekibun.mjs';
 import { CORICH_URLS, parseCorich } from './corich.mjs';
 import { parseScrap } from './scrap.mjs';
@@ -152,13 +152,19 @@ export const SOURCES = [
     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-28', ownerOrContact: '公益财团法人东京都历史文化财团',
     parse: parseRekibunHandsOn,
   },
-  {
-    name: '渋谷PARCO', sourceFamily: 'commercial_venue', trustTier: 'S0',
-    url: SHIBUYA_PARCO_EVENTS_URL, origin: 'https://shibuya.parco.jp',
-    accessMethod: 'html', crawlFrequency: 'daily', expectedUpdateWindowDays: 7,
-    robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-27', ownerOrContact: '涩谷 PARCO',
-    parse: parseShibuyaParcoEvents,
-  },
+  // 渋谷PARCO — paused 2026-12-13. Since 2026-12-01 its robots.txt answers 503
+  // from both GitHub's runners and the Japan machine, so the pipeline (rightly)
+  // refuses to crawl and the streak turned check-sources red every day. The
+  // adapter and its test stay; to restore, put this entry back (and re-import
+  // SHIBUYA_PARCO_EVENTS_URL from ./shibuya-parco-events.mjs) once
+  // https://shibuya.parco.jp/robots.txt is readable again:
+  //   {
+  //     name: '渋谷PARCO', sourceFamily: 'commercial_venue', trustTier: 'S0',
+  //     url: SHIBUYA_PARCO_EVENTS_URL, origin: 'https://shibuya.parco.jp',
+  //     accessMethod: 'html', crawlFrequency: 'daily', expectedUpdateWindowDays: 7,
+  //     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-27', ownerOrContact: '涩谷 PARCO',
+  //     parse: parseShibuyaParcoEvents,
+  //   },
   {
     // リアル脱出ゲーム池袋店 — SCRAP's own store page doubles as its event list; escape
     // rooms run as rotating limited-run "games", not dated one-off events.
