@@ -120,6 +120,8 @@ npm run export-site    → data/events.json（只含 published）+ data/backstag
    **三个来源挡 GitHub IP**（CoRich、スポーツエントリー、JR-Cross，`japanOnly`）：CI 跳过，
    由 `scripts/local-daily.ps1`（Windows 计划任务，日本本机）每天跑全量管线并提交；
    它也顺带打 tag、push-cloud（读 `.env.local`），补上 GitHub 没配 secrets 的那两步。
+   **渋谷PARCO 已暂停**（2026-12-13）：它的 robots.txt 自 12-01 起对所有来路都返回 503，
+   12-02 起 CI 天天标红。注册项注释在 `scripts/sources/index.mjs`，恢复方法见 `docs/来源清单.md`。
 3. **打 tag 已真实跑过一轮**（2026-09-01，deepseek-chat 走 Anthropic 兼容端点）：874 条全部入 tags 表。
    新抓的候选再跑 `npm run tag-candidates` 即可增量补打。
    DeepSeek 的端点与 key 放在仓库 `.env.local`（gitignored，`tag-candidates.mjs` 自己加载），
