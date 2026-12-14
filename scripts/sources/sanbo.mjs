@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio';
-import { createEventCandidate } from '../lib/event-utils.mjs';
+import { createEventCandidate, stableEventId } from '../lib/event-utils.mjs';
 
 /**
  * 東京都立産業貿易センター 台東館 / 浜松町館 — the venue's own event calendar.
@@ -102,6 +102,14 @@ export function parseSanbo(html, source) {
     if (!candidate) return;
     events.push({
       ...candidate,
+      // Most rows have no detail page, so they share the month URL — and an id
+      // derived from the URL alone made every such row in a hall-month the
+      // SAME candidate: each crawl the last row overwrote the others, and a
+      // decision made about one event silently applied to whichever event
+      // held the slot next (2026-08-28 to 12-14; 鳥フェス never reached the
+      // pool, 原画市 inherited an invite-only rejection). Without a URL of its
+      // own, a row is identified by what it is and when.
+      ...(href ? {} : { id: stableEventId(source.name, null, `${title}|${startDate}`) }),
       ...(category ? { category } : {}),
       ...(admission ? { audience: admission } : {}),
       ...(organiser ? { attribution: organiser } : {}),

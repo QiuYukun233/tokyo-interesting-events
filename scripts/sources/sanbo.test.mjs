@@ -107,3 +107,30 @@ test('the window rolls over a year boundary', () => {
 test('both halls are registered with distinct keys', () => {
   assert.deepEqual(SANBO_HALLS.map((hall) => hall.key), ['taito', 'hamamatsucho']);
 });
+
+test('rows without a detail page each get their own id, though they share the month URL', () => {
+  // The regression: an id hashed from the shared month URL made every such
+  // row one candidate, so a crawl kept only the last and decisions bled.
+  const events = parseSanbo(page(
+    row({ title: 'アクアリウムバス', date: '2027/01/10', detailId: '' }),
+    row({ title: '鳥フェス浅草2027', date: '2027/01/16 〜 2027/01/17', detailId: '' }),
+    row({ title: 'Discover New Items 2027', status: '招待', date: '2027/01/29', detailId: '' }),
+  ), source);
+  assert.equal(events.length, 3);
+  assert.equal(new Set(events.map((event) => event.id)).size, 3);
+  assert.ok(events.every((event) => event.sourceUrl === source.url));
+});
+
+test('a link-less row keeps its id across crawls, and a recurring show differs by date', () => {
+  const once = parseSanbo(page(row({ title: 'ZINEフェス東京', date: '2026/12/05', detailId: '' })), source);
+  const again = parseSanbo(page(row({ title: 'アクアリウムバス', detailId: '' }), row({ title: 'ZINEフェス東京', date: '2026/12/05', detailId: '' })), source);
+  const february = parseSanbo(page(row({ title: 'ZINEフェス東京', date: '2027/02/06', detailId: '' })), source);
+  assert.equal(once[0].id, again[1].id);
+  assert.notEqual(once[0].id, february[0].id);
+});
+
+test('a row with a detail page is still identified by that page', () => {
+  const [a] = parseSanbo(page(row({ title: 'ローデンツ', detailId: '40455' })), source);
+  const [b] = parseSanbo(page(row({ title: 'ローデンツ（名称変更）', detailId: '40455' })), source);
+  assert.equal(a.id, b.id);
+});
