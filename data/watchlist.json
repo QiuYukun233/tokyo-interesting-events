@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-14",
+  "entries": [
+    {
+      "id": "zenless-zone-zero",
+      "kind": "game",
+      "names": { "ja": "ゼンレスゾーンゼロ", "en": "Zenless Zone Zero", "zh": "绝区零" },
+      "aliases": ["ゼンゼロ", "絶区零", "ZenlessZoneZero"],
+      "weakAliases": ["ZZZ"],
+      "related": ["HoYoverse", "ボンプ", "新エリー都"]
+    },
+    {
+      "id": "arknights",
+      "kind": "game",
+      "names": { "ja": "アークナイツ", "en": "Arknights", "zh": "明日方舟" },
+      "aliases": ["アクナイ", "アークナイツ：エンドフィールド", "Arknights: Endfield", "明日方舟：终末地"],
+      "weakAliases": ["エンドフィールド", "Endfield"],
+      "related": ["Yostar", "Hypergryph", "GRYPHLINE", "ロドス"]
+    },
+    {
+      "id": "uketsu",
+      "kind": "creator",
+      "names": { "ja": "雨穴", "en": "Uketsu", "zh": "雨穴" },
+      "aliases": ["変な家", "変な絵", "変な地図", "雨穴の変な世界展"],
+      "weakAliases": [],
+      "related": ["オモコロ"]
+    },
+    {
+      "id": "junji-ito",
+      "kind": "creator",
+      "names": { "ja": "伊藤潤二", "en": "Junji Ito", "zh": "伊藤润二" },
+      "aliases": ["伊藤潤二展", "伊藤潤二『マニアック』", "Junji Ito Maniac"],
+      "weakAliases": ["富江", "うずまき", "双一", "誘惑展"],
+      "related": ["首吊り気球", "クリムゾン"]
+    },
+    {
+      "id": "ghost-in-the-shell",
+      "kind": "franchise",
+      "names": { "ja": "攻殻機動隊", "en": "Ghost in the Shell", "zh": "攻壳机动队" },
+      "aliases": ["GHOST IN THE SHELL", "攻殻機動隊展", "STAND ALONE COMPLEX", "攻殻機動隊 SAC_2045"],
+      "weakAliases": ["攻殻", "S.A.C.", "タチコマ", "草薙素子", "イノセンス"],
+      "related": ["士郎正宗", "Production I.G", "サイエンスSARU"]
+    },
+    {
+      "id": "cyberpunk-2077",
+      "kind": "game",
+      "names": { "ja": "サイバーパンク2077", "en": "Cyberpunk 2077", "zh": "赛博朋克2077" },
+      "aliases": ["サイバーパンク 2077", "サイバーパンク: エッジランナーズ", "サイバーパンク エッジランナーズ", "Cyberpunk: Edgerunners", "赛博朋克：边缘行者"],
+      "weakAliases": ["エッジランナーズ", "Edgerunners", "ナイトシティ"],
+      "related": ["CD PROJEKT RED", "TRIGGER"]
+    }
+  ]
+}
