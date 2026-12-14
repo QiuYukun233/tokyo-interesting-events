@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T05:13:12+09:00",
+  "updatedAt": "2026-12-15T05:14:00+09:00",
   "summary": {
-    "total": 7318,
-    "pending": 6689,
+    "total": 7320,
+    "pending": 6691,
     "published": 138,
     "rejected": 491,
     "byType": [
@@ -34,7 +34,7 @@
       {
         "objectType": "event",
         "state": "pending",
-        "n": 5552
+        "n": 5554
       },
       {
         "objectType": "event",
@@ -229,6 +229,11 @@
         "n": 21
       },
       {
+        "source": "マダミスマニア",
+        "state": "pending",
+        "n": 19
+      },
+      {
         "source": "東京ミステリーサーカス",
         "state": "pending",
         "n": 19
@@ -256,11 +261,6 @@
       {
         "source": "Tokyo Big Sight",
         "state": "published",
-        "n": 17
-      },
-      {
-        "source": "マダミスマニア",
-        "state": "pending",
         "n": 17
       },
       {
@@ -1212,443 +1212,6 @@
             "signal:escape_room"
           ],
           "firstSeenAt": "2026-08-28T07:27:01.439Z"
-        },
-        {
-          "id": "0a159fdc2b1f",
-          "startDate": "2026-08-30",
-          "title": "マーダーミステリー専門店 ジョイマダ",
-          "titleZh": "マーダーミステリー専門店 ジョイマダ",
-          "place": "東京都新宿区舟町5-6 佐野ビル2階",
-          "time": "平日：13:00-23:00土日：9:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://mdms.jp/shops/joymada",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "0c01301af587",
-          "startDate": "2026-08-30",
-          "title": "Rabbithole(ラビットホール) 水道橋店",
-          "titleZh": "Rabbithole(ラビットホール) 水道橋店",
-          "place": "東京都千代田区神田三崎町2-21-10 渡辺ビル3F",
-          "time": "9:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://rabbithole.jp/access/suidobashi",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "16fd47794ca5",
-          "startDate": "2026-08-30",
-          "title": "ロストプロダクト ヨヨギジンチ",
-          "titleZh": "ロストプロダクト ヨヨギジンチ",
-          "place": "東京都渋谷区代々木1-42-2 藤ビル402号室",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.lostproduct.jp/yoyogi/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:residential_room",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "1aefe91ef5ab",
-          "startDate": "2026-08-30",
-          "title": "ロストプロダクト シンジュクジンチ",
-          "titleZh": "ロストプロダクト シンジュクジンチ",
-          "place": "東京都新宿区新宿５丁目11-13 博雅ビル４階",
-          "time": "平日：13:00-22:00土日：9:00-22:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.lostproduct.jp/shinjyuku/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "2fbf8696430b",
-          "startDate": "2026-08-30",
-          "title": "DEAR SPIELE(ディアシュピール)",
-          "titleZh": "DEAR SPIELE(ディアシュピール)",
-          "place": "東京都中野区東中野4-9-1 第一元太ビル4-A",
-          "time": "13:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.dear-spiele.com/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "441b6b8c369e",
-          "startDate": "2026-08-30",
-          "title": "mystery mansion dots",
-          "titleZh": "mystery mansion dots",
-          "place": "東京都三鷹市下連雀3-23-7 エトワール三鷹第一 B2号室",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://mysterydots.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "47307e922f19",
-          "startDate": "2026-08-30",
-          "title": "Rabbithole(ラビットホール) 池袋店",
-          "titleZh": "Rabbithole(ラビットホール) 池袋店",
-          "place": "東京都豊島区西池袋1-32-8 青木ビル8F",
-          "time": "9:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://rabbithole.jp/access/ikebukuro",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "74610fc1a4f0",
-          "startDate": "2026-08-30",
-          "title": "TRPGカフェ モノドラコ",
-          "titleZh": "TRPGカフェ モノドラコ",
-          "place": "東京都台東区東上野2-15-11 ニュー佐藤ビル2F",
-          "time": "11:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.monodraco.com/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "825f022b57de",
-          "startDate": "2026-08-30",
-          "title": "ロストプロダクト ギョエンジンチ",
-          "titleZh": "ロストプロダクト ギョエンジンチ",
-          "place": "東京都東京新宿1丁目15 柳生ビル2階/4階",
-          "time": "平日：18:00-23:00土日：10:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.lostproduct.jp/gekiteki/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "87ee3239c45f",
-          "startDate": "2026-08-30",
-          "title": "マダミスHOUSE",
-          "titleZh": "マダミスHOUSE",
-          "place": "東京都渋谷区桜丘町16-8アトラス桜丘4F",
-          "time": "13:00～22:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://werewolf-house.com/murder-mystery/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "8dc530d77a80",
-          "startDate": "2026-08-30",
-          "title": "探偵キャンプ",
-          "titleZh": "探偵キャンプ",
-          "place": "東京都中央区銀座1丁目14-14 銀座中公ビル4階",
-          "time": "土日祝 13:30〜23:00 / 水木金 19:00〜23:00※最終入店時間は21時となります",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://tanteicamp.experiful.jp",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "99ea073e768b",
-          "startDate": "2026-08-30",
-          "title": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
-          "titleZh": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
-          "place": "東京都 新宿区大久保1-11-1 オオモリビル5F",
-          "time": "19:00 ～ 23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://r.goope.jp/kmc1215/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "a7919c7f5cc3",
-          "startDate": "2026-08-30",
-          "title": "これからミステリー 中野店",
-          "titleZh": "これからミステリー 中野店",
-          "place": "東京都中野区中野3-34-19 エンタメビル2.3階",
-          "time": "12:00-5:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://fno-mystery.co.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "adf3e1bac87d",
-          "startDate": "2026-08-30",
-          "title": "ふくぶくろ",
-          "titleZh": "ふくぶくろ",
-          "place": "東京都豊島区南池袋3-18-40 SHIMAビル 1-B",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "http://gold-grace.jp/index.html",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "bbd889cca95d",
-          "startDate": "2026-08-30",
-          "title": "トリックスター",
-          "titleZh": "トリックスター",
-          "place": "東京都豊島区北大塚2-6-10 壁田ビル4階6号室",
-          "time": "平日13:00〜23:00 / 土日・祝日10:00〜23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://d-mystery.jp/trickster",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "d19f35de236c",
-          "startDate": "2026-08-30",
-          "title": "Queen’ｓWaltz(クインズワルツ) 大塚店",
-          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大塚店",
-          "place": "東京都豊島区北大塚2-9-8吉田ビル2F",
-          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://queenswaltz.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "e1b81aa72246",
-          "startDate": "2026-08-30",
-          "title": "花花世界",
-          "titleZh": "花花世界",
-          "place": "東京都台東区東上野5-7 上原ビル4階",
-          "time": "9:00～23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://hanahana-sekai.hp.peraichi.com/home/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "38d9f6592a03",
@@ -8850,6 +8413,58 @@
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
         },
         {
+          "id": "0a159fdc2b1f",
+          "startDate": "2026-12-15",
+          "title": "マーダーミステリー専門店 ジョイマダ",
+          "titleZh": "マーダーミステリー専門店 ジョイマダ",
+          "place": "東京都新宿区舟町5-6 佐野ビル2階",
+          "time": "平日：13:00-23:00土日：9:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://mdms.jp/shops/joymada",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "0c01301af587",
+          "startDate": "2026-12-15",
+          "title": "Rabbithole(ラビットホール) 水道橋店",
+          "titleZh": "Rabbithole(ラビットホール) 水道橋店",
+          "place": "東京都千代田区神田三崎町2-21-10 渡辺ビル3F",
+          "time": "9:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://rabbithole.jp/access/suidobashi",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "1043ecb84192",
           "startDate": "2026-12-15",
           "title": "【公演内容変更】怪談恋慕「狭間の怪」→ 三好一平 急遽単独公演【絶対口外禁止】",
@@ -8873,6 +8488,109 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
+          "id": "16fd47794ca5",
+          "startDate": "2026-12-15",
+          "title": "ロストプロダクト ヨヨギジンチ",
+          "titleZh": "ロストプロダクト ヨヨギジンチ",
+          "place": "東京都渋谷区代々木1-42-2 藤ビル402号室",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.lostproduct.jp/yoyogi/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:residential_room",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "1aefe91ef5ab",
+          "startDate": "2026-12-15",
+          "title": "ロストプロダクト シンジュクジンチ",
+          "titleZh": "ロストプロダクト シンジュクジンチ",
+          "place": "東京都新宿区新宿５丁目11-13 博雅ビル４階",
+          "time": "平日：13:00-22:00土日：9:00-22:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.lostproduct.jp/shinjyuku/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "21df649c3980",
+          "startDate": "2026-12-15",
+          "title": "Queen’ｓWaltz(クインズワルツ) 高田馬場店",
+          "titleZh": "Queen’ｓWaltz(クインズワルツ) 高田馬場店",
+          "place": "東京都新宿区高田馬場1-33-1エスティビル4F",
+          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://queenswaltz.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-14T20:13:44.838Z"
+        },
+        {
+          "id": "2fbf8696430b",
+          "startDate": "2026-12-15",
+          "title": "DEAR SPIELE(ディアシュピール)",
+          "titleZh": "DEAR SPIELE(ディアシュピール)",
+          "place": "東京都中野区東中野4-9-1 第一元太ビル4-A",
+          "time": "13:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.dear-spiele.com/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "38eead977847",
           "startDate": "2026-12-15",
           "title": "サンタに内緒♡こもじと祝祭",
@@ -8894,6 +8612,55 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-18T03:41:41.101Z"
+        },
+        {
+          "id": "441b6b8c369e",
+          "startDate": "2026-12-15",
+          "title": "mystery mansion dots",
+          "titleZh": "mystery mansion dots",
+          "place": "東京都三鷹市下連雀3-23-7 エトワール三鷹第一 B2号室",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://mysterydots.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "47307e922f19",
+          "startDate": "2026-12-15",
+          "title": "Rabbithole(ラビットホール) 池袋店",
+          "titleZh": "Rabbithole(ラビットホール) 池袋店",
+          "place": "東京都豊島区西池袋1-32-8 青木ビル8F",
+          "time": "9:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://rabbithole.jp/access/ikebukuro",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "49650343def1",
@@ -9093,6 +8860,32 @@
           "firstSeenAt": "2026-12-09T05:00:06.999Z"
         },
         {
+          "id": "74610fc1a4f0",
+          "startDate": "2026-12-15",
+          "title": "TRPGカフェ モノドラコ",
+          "titleZh": "TRPGカフェ モノドラコ",
+          "place": "東京都台東区東上野2-15-11 ニュー佐藤ビル2F",
+          "time": "11:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.monodraco.com/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "747abdf9d6bb",
           "startDate": "2026-12-15",
           "title": "TOKYOではじめよう、スポーツボランティア。 ～「好き」を力に、スポーツを支えよう～",
@@ -9266,6 +9059,32 @@
           "firstSeenAt": "2026-12-07T05:00:05.543Z"
         },
         {
+          "id": "825f022b57de",
+          "startDate": "2026-12-15",
+          "title": "ロストプロダクト ギョエンジンチ",
+          "titleZh": "ロストプロダクト ギョエンジンチ",
+          "place": "東京都東京新宿1丁目15 柳生ビル2階/4階",
+          "time": "平日：18:00-23:00土日：10:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.lostproduct.jp/gekiteki/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "87c8b9c73a8a",
           "startDate": "2026-12-15",
           "title": "雨に謳い 風に描く",
@@ -9287,6 +9106,31 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
+        },
+        {
+          "id": "87ee3239c45f",
+          "startDate": "2026-12-15",
+          "title": "マダミスHOUSE 渋谷店",
+          "titleZh": "マダミスHOUSE 渋谷店",
+          "place": "東京都渋谷区桜丘町16-8アトラス桜丘4F",
+          "time": "13:00～22:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://werewolf-house.com/murder-mystery/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "8934e7bbb81b",
@@ -9339,6 +9183,32 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-03T05:00:06.361Z"
+        },
+        {
+          "id": "8dc530d77a80",
+          "startDate": "2026-12-15",
+          "title": "探偵キャンプ",
+          "titleZh": "探偵キャンプ",
+          "place": "東京都中央区銀座1丁目14-14 銀座中公ビル4階",
+          "time": "土日祝 13:30〜23:00 / 水木金 19:00〜23:00※最終入店時間は21時となります",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://tanteicamp.experiful.jp",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "8ec94facb434",
@@ -9507,6 +9377,33 @@
           "firstSeenAt": "2026-11-27T04:12:58.404Z"
         },
         {
+          "id": "99ea073e768b",
+          "startDate": "2026-12-15",
+          "title": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
+          "titleZh": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
+          "place": "東京都 新宿区大久保1-11-1 オオモリビル5F",
+          "time": "19:00 ～ 23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://r.goope.jp/kmc1215/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "signal:theater"
+          ],
+          "signals": [
+            "signal:theater",
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "a41329f8902f",
           "startDate": "2026-12-15",
           "endDate": "2026-12-17",
@@ -9529,6 +9426,57 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-12T05:00:05.935Z"
+        },
+        {
+          "id": "a7919c7f5cc3",
+          "startDate": "2026-12-15",
+          "title": "これからミステリー 中野店",
+          "titleZh": "これからミステリー 中野店",
+          "place": "東京都中野区中野3-34-19 エンタメビル2.3階",
+          "time": "12:00-5:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://fno-mystery.co.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "adf3e1bac87d",
+          "startDate": "2026-12-15",
+          "title": "ふくぶくろ",
+          "titleZh": "ふくぶくろ",
+          "place": "東京都豊島区南池袋3-18-40 SHIMAビル 1-B",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "http://gold-grace.jp/index.html",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "ae5c5cd6e4b9",
@@ -9653,6 +9601,58 @@
           "firstSeenAt": "2026-12-14T12:38:56.985Z"
         },
         {
+          "id": "bb3117313f09",
+          "startDate": "2026-12-15",
+          "title": "Queen’ｓWaltz(クインズワルツ) 大塚店",
+          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大塚店",
+          "place": "東京都豊島区北大塚2-9-8吉田ビル2F",
+          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://queenswaltz.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-14T20:13:44.838Z"
+        },
+        {
+          "id": "bbd889cca95d",
+          "startDate": "2026-12-15",
+          "title": "トリックスター",
+          "titleZh": "トリックスター",
+          "place": "東京都豊島区北大塚2-6-10 壁田ビル4階6号室",
+          "time": "平日13:00〜23:00 / 土日・祝日10:00〜23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://d-mystery.jp/trickster",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "c782588cb1a7",
           "startDate": "2026-12-15",
           "title": "「THE都市伝説トークLIVE～第二百十二夜～」",
@@ -9722,6 +9722,31 @@
           "firstSeenAt": "2026-12-04T05:00:07.233Z"
         },
         {
+          "id": "d944bf25fd44",
+          "startDate": "2026-12-15",
+          "title": "Queen’ｓWaltz(クインズワルツ) 大久保店",
+          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大久保店",
+          "place": "東京都新宿区百人町2-23-7 櫻井ビル202",
+          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://queenswaltz.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-14T20:13:44.838Z"
+        },
+        {
           "id": "dbcffa0f622b",
           "startDate": "2026-12-15",
           "endDate": "2026-12-17",
@@ -9772,6 +9797,32 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
+        },
+        {
+          "id": "e1b81aa72246",
+          "startDate": "2026-12-15",
+          "title": "花花世界",
+          "titleZh": "花花世界",
+          "place": "東京都台東区東上野5-7 上原ビル4階",
+          "time": "9:00～23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://hanahana-sekai.hp.peraichi.com/home/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "e876dbc8c24e",
