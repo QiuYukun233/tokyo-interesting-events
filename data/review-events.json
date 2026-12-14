@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T21:38:56+09:00",
+  "updatedAt": "2026-12-15T05:10:27+09:00",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -28,7 +28,7 @@
     {
       "name": "Tokyo Big Sight",
       "ok": true,
-      "count": 93,
+      "count": 72,
       "pages": 1
     },
     {
@@ -76,7 +76,7 @@
     {
       "name": "東京都歴史文化財団 · 体験100",
       "ok": true,
-      "count": 35,
+      "count": 30,
       "pages": 12
     },
     {
@@ -94,7 +94,7 @@
     {
       "name": "東京ミステリーサーカス",
       "ok": true,
-      "count": 16,
+      "count": 15,
       "pages": 1
     },
     {
@@ -800,7 +800,6 @@
         "sourceFamily": "exhibition_hall",
         "id": "e08a958bb0dc",
         "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
         "title": "第13回CareTEX東京26【冬】（東京ケアウィーク’26内）",
         "titleZh": "第13回CareTEX東京26【冬】（東京ケアウィーク’26内）",
         "place": "东京Big Sight · 東1-3",
@@ -813,7 +812,8 @@
         "sourceUrl": "https://caretex.jp/",
         "source": "Tokyo Big Sight",
         "audience": "商談",
-        "description": "介護業界 日本最大級の商談展に用品・設備やケアフードなどが集結！"
+        "description": "介護業界 日本最大級の商談展に用品・設備やケアフードなどが集結！ 併催：ケアフード展（CareTEX東京26内）、障害福祉サービス展（CareTEX東京26内）",
+        "endDate": "2026-12-18"
       },
       "decision": "review",
       "reasons": [
@@ -892,58 +892,6 @@
         "source": "Tokyo Big Sight",
         "audience": "商談",
         "description": "健康施術業界 日本最大級の商談展に、接骨・鍼灸等 施術所を支援する商品が集結！"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "e08a958bb0dc",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
-        "title": "ケアフード展（CareTEX東京26内）",
-        "titleZh": "ケアフード展（CareTEX東京26内）",
-        "place": "东京Big Sight · 東1-3",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://caretex.jp/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "配食サービス、介護食・治療食・栄養調整食、厨房機器など介護の「食」が集結！"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "e08a958bb0dc",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
-        "title": "障害福祉サービス展（CareTEX東京26内）",
-        "titleZh": "障害福祉サービス展（CareTEX東京26内）",
-        "place": "东京Big Sight · 東1-3",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
-        "mates": 0,
-        "sourceUrl": "https://caretex.jp/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "システム・用品・療育支援機器など障害福祉事業所に向けた商品・サービスが出展！"
       },
       "decision": "review",
       "reasons": [
@@ -1034,7 +982,6 @@
         "sourceFamily": "exhibition_hall",
         "id": "1c61eca10320",
         "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
         "title": "CONVERTECH",
         "titleZh": "CONVERTECH",
         "place": "东京Big Sight · 西2・4",
@@ -1047,85 +994,8 @@
         "sourceUrl": "https://www.mfg.cj-exhibition.com/",
         "source": "Tokyo Big Sight",
         "audience": "商談",
-        "description": "“塗る・貼る・切る” 【コンバーティング技術をコアとした加工機械・装置】の展示会"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "1c61eca10320",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
-        "title": "新機能性材料展",
-        "titleZh": "新機能性材料展",
-        "place": "东京Big Sight · 西3・4",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.mfg.cj-exhibition.com/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "【機能性マテリアルの総合展】フィルムや樹脂、コーティング剤から不織布等まで網羅"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "1c61eca10320",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
-        "title": "グリーンマテリアル",
-        "titleZh": "グリーンマテリアル",
-        "place": "东京Big Sight · 西3",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "艺术现场",
-        "color": "#ef5b3f",
-        "symbol": "✦",
-        "mates": 0,
-        "sourceUrl": "https://www.mfg.cj-exhibition.com/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "バイオプラスチック等、環境配慮材料を中心とした【環境とものづくり】を考える展示会"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "1c61eca10320",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
-        "title": "3DECOtech",
-        "titleZh": "3DECOtech",
-        "place": "东京Big Sight · 西4",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://www.mfg.cj-exhibition.com/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "意匠性と機能性で新たな価値を生む【加飾技術】の専門展：加飾フィルム、加工技術等"
+        "description": "“塗る・貼る・切る” 【コンバーティング技術をコアとした加工機械・装置】の展示会 併催：新機能性材料展、グリーンマテリアル、3DECOtech",
+        "endDate": "2026-12-18"
       },
       "decision": "review",
       "reasons": [
@@ -1164,7 +1034,6 @@
         "sourceFamily": "exhibition_hall",
         "id": "9907333d64bd",
         "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
         "title": "ENEX2027 第51回地球環境とエネルギーの調和展",
         "titleZh": "ENEX2027 第51回地球環境とエネルギーの調和展",
         "place": "东京Big Sight · 西1-4、南1-4",
@@ -1177,33 +1046,8 @@
         "sourceUrl": "https://www.low-cf.jp",
         "source": "Tokyo Big Sight",
         "audience": "商談",
-        "description": "革新的な省エネルギー、 脱炭素技術の総合展"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "9907333d64bd",
-        "startDate": "2026-12-16",
-        "endDate": "2026-12-18",
-        "title": "第21回再生可能エネルギー世界展示会＆フォーラム",
-        "titleZh": "第21回再生可能エネルギー世界展示会＆フォーラム",
-        "place": "东京Big Sight · 西1-4、南1-4",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "艺术现场",
-        "color": "#ef5b3f",
-        "symbol": "✦",
-        "mates": 0,
-        "sourceUrl": "https://www.low-cf.jp",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "持続可能な社会を目指す 再生可能エネルギー展"
+        "description": "革新的な省エネルギー、 脱炭素技術の総合展 併催：第21回再生可能エネルギー世界展示会＆フォーラム",
+        "endDate": "2026-12-18"
       },
       "decision": "review",
       "reasons": [
@@ -1684,7 +1528,6 @@
         "sourceFamily": "exhibition_hall",
         "id": "ffbedb76ad85",
         "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
         "title": "第103回東京インターナショナル・ギフト・ショー春2027",
         "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027",
         "place": "东京Big Sight · 東1-8、西1-4",
@@ -1697,7 +1540,8 @@
         "sourceUrl": "https://www.giftshow.co.jp/tigs/",
         "source": "Tokyo Big Sight",
         "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
+        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市 併催：第103東京インターナショナル・ギフト・ショー春2027 ヤングファッション&キッズスタッフフェア、第103回東京インターナショナル・ギフト・ショー春2027 ベビー＆キッズフェア、第103回東京インターナショナル・ギフト・ショー春2027 ステーショナリー＆ペーパーグッズフェア、第103回東京インターナショナル・ギフト・ショー春2027 アニメ・コミック＆キャラクターライセンスフェア、第103回東京インターナショナル・ギフト・ショー春2027 生活雑貨フェア ほか9件",
+        "endDate": "2027-02-26"
       },
       "decision": "review",
       "reasons": [
@@ -1786,373 +1630,8 @@
     {
       "activity": {
         "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103東京インターナショナル・ギフト・ショー春2027 ヤングファッション&キッズスタッフフェア",
-        "titleZh": "第103東京インターナショナル・ギフト・ショー春2027 ヤングファッション&キッズスタッフフェア",
-        "place": "东京Big Sight · 東1-3",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 ベビー＆キッズフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 ベビー＆キッズフェア",
-        "place": "东京Big Sight · 東2",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 ステーショナリー＆ペーパーグッズフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 ステーショナリー＆ペーパーグッズフェア",
-        "place": "东京Big Sight · 東1・2",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-24",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 アニメ・コミック＆キャラクターライセンスフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 アニメ・コミック＆キャラクターライセンスフェア",
-        "place": "东京Big Sight · 東2",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 生活雑貨フェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 生活雑貨フェア",
-        "place": "东京Big Sight · 東6・7",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 おしゃれ雑貨＆レザーグッズフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 おしゃれ雑貨＆レザーグッズフェア",
-        "place": "东京Big Sight · 東5・6",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 ビューティー＆コスメティックフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 ビューティー＆コスメティックフェア",
-        "place": "东京Big Sight · 東5",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 アパレルファッションフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 アパレルファッションフェア",
-        "place": "东京Big Sight · 東5",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 ファッションアクセサリーフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 ファッションアクセサリーフェア",
-        "place": "东京Big Sight · 東5",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 ホームファニシング＆デコラティブフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 ホームファニシング＆デコラティブフェア",
-        "place": "东京Big Sight · 東4・5、西3",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 フラワー・グリーン＆ガーデングッズフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 フラワー・グリーン＆ガーデングッズフェア",
-        "place": "东京Big Sight · 東4",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 香りの商品フェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 香りの商品フェア",
-        "place": "东京Big Sight · 東4",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 Ethical Styleフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 Ethical Styleフェア",
-        "place": "东京Big Sight · 東4",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "ffbedb76ad85",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "第103回東京インターナショナル・ギフト・ショー春2027 インポートギフトフェア",
-        "titleZh": "第103回東京インターナショナル・ギフト・ショー春2027 インポートギフトフェア",
-        "place": "东京Big Sight · 東3・7・8",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "日本最大のパーソナルギフトと生活雑貨の国際見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "exhibition_hall",
         "id": "71539d008c10",
         "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
         "title": "東京インターナショナル・ギフト・ショー春2027 第21回LIFEXDESIGN アクティブデザイン＆クラフトフェア",
         "titleZh": "東京インターナショナル・ギフト・ショー春2027 第21回LIFEXDESIGN アクティブデザイン＆クラフトフェア",
         "place": "东京Big Sight · 西1",
@@ -2165,7 +1644,8 @@
         "sourceUrl": "https://www.giftshow.co.jp/tigs/life17/",
         "source": "Tokyo Big Sight",
         "audience": "商談",
-        "description": "暮らし方から住まいをデザインする、リノベーションのための見本市"
+        "description": "暮らし方から住まいをデザインする、リノベーションのための見本市 併催：東京インターナショナル・ギフト・ショー春2027 第21回LIFEXDESIGN リノベーションゾーン",
+        "endDate": "2027-02-26"
       },
       "decision": "review",
       "reasons": [
@@ -2201,58 +1681,6 @@
     },
     {
       "activity": {
-        "sourceFamily": "exhibition_hall",
-        "id": "71539d008c10",
-        "startDate": "2027-02-24",
-        "endDate": "2027-02-26",
-        "title": "東京インターナショナル・ギフト・ショー春2027 第21回LIFEXDESIGN リノベーションゾーン",
-        "titleZh": "東京インターナショナル・ギフト・ショー春2027 第21回LIFEXDESIGN リノベーションゾーン",
-        "place": "东京Big Sight · 西2",
-        "time": "详见活动页",
-        "price": "無料 (要登録)",
-        "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
-        "mates": 0,
-        "sourceUrl": "https://www.giftshow.co.jp/tigs/life17/",
-        "source": "Tokyo Big Sight",
-        "audience": "商談",
-        "description": "暮らし方から住まいをデザインする、リノベーションのための見本市"
-      },
-      "decision": "review",
-      "reasons": [
-        "review:trade_only_admission"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "government",
-        "id": "c90a006923e0",
-        "startDate": "2026-10-01",
-        "title": "「チャレンジ省資源宣言」プレゼントキャンペーンを実施します",
-        "titleZh": "「チャレンジ省資源宣言」プレゼントキャンペーンを実施します",
-        "place": "オンライン",
-        "time": "2026年10月01日～2026年12月14日",
-        "price": "详见活动页",
-        "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/021-20260930-268983370",
-        "source": "My TOKYO"
-      },
-      "eligible": true,
-      "decision": "review",
-      "publishable": false,
-      "publicExperience": false,
-      "reasons": [
-        "review:no_public_experience_signal"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
         "sourceFamily": "government",
         "id": "0af747f457ec",
         "startDate": "2026-10-08",
@@ -2262,8 +1690,8 @@
         "time": "2026年10月08日～2026年12月15日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/021-20261008-270477585",
         "source": "My TOKYO"
@@ -2288,8 +1716,8 @@
         "time": "2026年12月17日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
+        "color": "#d6a72d",
+        "symbol": "●",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261105-276563457",
         "source": "My TOKYO"
@@ -2314,8 +1742,8 @@
         "time": "2026年11月04日～2026年12月17日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
+        "color": "#6c59c8",
+        "symbol": "♪",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/003-20261028-274865095",
         "source": "My TOKYO"
@@ -2340,8 +1768,8 @@
         "time": "2026年12月17日",
         "price": "详见活动页",
         "vibe": "好好聊天",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/003-20261104-276206219",
         "source": "My TOKYO"
@@ -2366,8 +1794,8 @@
         "time": "2026年11月19日～2026年12月18日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
+        "color": "#d6a72d",
+        "symbol": "●",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/003-20261120-280312463",
         "source": "My TOKYO"
@@ -2392,8 +1820,8 @@
         "time": "2026年10月20日～2026年12月18日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
+        "color": "#6c59c8",
+        "symbol": "♪",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/029-20261014-271525268",
         "source": "My TOKYO"
@@ -2418,8 +1846,8 @@
         "time": "2026年11月08日～2026年12月18日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/029-20261020-272897153",
         "source": "My TOKYO"
@@ -2444,8 +1872,8 @@
         "time": "2026年12月18日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
+        "color": "#ef5b3f",
+        "symbol": "✦",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/029-20261030-275346924",
         "source": "My TOKYO"
@@ -2470,8 +1898,8 @@
         "time": "2026年11月18日～2026年12月18日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
+        "color": "#d6a72d",
+        "symbol": "●",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/115-20260911-267069601",
         "source": "My TOKYO"
@@ -2496,8 +1924,8 @@
         "time": "2026年12月19日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
+        "color": "#6c59c8",
+        "symbol": "♪",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261121-280571205",
         "source": "My TOKYO"
@@ -2522,8 +1950,8 @@
         "time": "2026年12月19日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261130-282968089",
         "source": "My TOKYO"
@@ -2548,8 +1976,8 @@
         "time": "2026年12月19日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#d6a72d",
-        "symbol": "●",
+        "color": "#ef5b3f",
+        "symbol": "✦",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/003-20261110-277883420",
         "source": "My TOKYO"
@@ -2576,8 +2004,8 @@
         "time": "2026年12月19日～2026年12月20日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#6c59c8",
-        "symbol": "♪",
+        "color": "#d6a72d",
+        "symbol": "●",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20260925-268177014",
         "source": "My TOKYO"
@@ -2602,8 +2030,8 @@
         "time": "2026年12月20日",
         "price": "详见活动页",
         "vibe": "艺术现场",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261117-279606610",
         "source": "My TOKYO"
@@ -2628,10 +2056,36 @@
         "time": "2026年12月19日～2026年12月20日",
         "price": "详见活动页",
         "vibe": "奇妙体验",
+        "color": "#d6a72d",
+        "symbol": "●",
+        "mates": 0,
+        "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261202-283568906",
+        "source": "My TOKYO"
+      },
+      "eligible": true,
+      "decision": "review",
+      "publishable": false,
+      "publicExperience": false,
+      "reasons": [
+        "review:no_public_experience_signal"
+      ],
+      "signals": []
+    },
+    {
+      "activity": {
+        "sourceFamily": "government",
+        "id": "d372b31a97b2",
+        "startDate": "2026-12-20",
+        "title": "『12/20(日) HIBIYA PARK TERRACE』＆chocolamie（ショコラミ）ステージ出演のお知らせ",
+        "titleZh": "『12/20(日) HIBIYA PARK TERRACE』＆chocolamie（ショコラミ）ステージ出演のお知らせ",
+        "place": "日比谷公園",
+        "time": "2026年12月20日",
+        "price": "详见活动页",
+        "vibe": "艺术现场",
         "color": "#6c59c8",
         "symbol": "♪",
         "mates": 0,
-        "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261202-283568906",
+        "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261212-286043314",
         "source": "My TOKYO"
       },
       "eligible": true,
@@ -3242,16 +2696,17 @@
         "title": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「いき」のプログラム",
         "titleZh": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「いき」のプログラム",
         "place": "東京都江戸東京博物館",
-        "time": "2026/12/16",
+        "time": "2026/12/16、2026/12/17",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12827/",
         "source": "東京都歴史文化財団 · 体験100",
         "attribution": "東京都江戸東京博物館",
-        "category": "こども"
+        "category": "こども",
+        "endDate": "2026-12-17"
       },
       "eligible": true,
       "decision": "review",
@@ -3330,7 +2785,7 @@
         "title": "東京芸術劇場 劇場ツアー ［2026年12月］",
         "titleZh": "東京芸術劇場 劇場ツアー ［2026年12月］",
         "place": "東京芸術劇場",
-        "time": "2026/12/20",
+        "time": "2026/12/20、2026/12/22、2026/12/26",
         "price": "详见活动页",
         "vibe": "艺术现场",
         "color": "#3d66f5",
@@ -3339,7 +2794,8 @@
         "sourceUrl": "https://www.geigeki.jp/performance/gt2026-12/",
         "source": "東京都歴史文化財団 · 体験100",
         "attribution": "東京芸術劇場",
-        "category": "見学・ツアー"
+        "category": "見学・ツアー",
+        "endDate": "2026-12-26"
       },
       "eligible": true,
       "decision": "review",
@@ -3361,8 +2817,8 @@
         "time": "2026/12/22",
         "price": "详见活动页",
         "vibe": "好好聊天",
-        "color": "#6c59c8",
-        "symbol": "♪",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12109/",
         "source": "東京都歴史文化財団 · 体験100",
@@ -3383,34 +2839,6 @@
     {
       "activity": {
         "sourceFamily": "hands_on",
-        "id": "f8e37f5e9094",
-        "startDate": "2026-12-26",
-        "title": "東京芸術劇場 劇場ツアー ［2026年12月］",
-        "titleZh": "東京芸術劇場 劇場ツアー ［2026年12月］",
-        "place": "東京芸術劇場",
-        "time": "2026/12/26",
-        "price": "详见活动页",
-        "vibe": "艺术现场",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.geigeki.jp/performance/gt2026-12/",
-        "source": "東京都歴史文化財団 · 体験100",
-        "attribution": "東京芸術劇場",
-        "category": "見学・ツアー"
-      },
-      "eligible": true,
-      "decision": "review",
-      "publishable": false,
-      "publicExperience": false,
-      "reasons": [
-        "review:no_public_experience_signal"
-      ],
-      "signals": []
-    },
-    {
-      "activity": {
-        "sourceFamily": "hands_on",
         "id": "18dcfe3ba1c5",
         "startDate": "2027-01-09",
         "title": "[Part 2] オープニング・トーク OPEN SITE 11",
@@ -3419,8 +2847,8 @@
         "time": "2027/01/09",
         "price": "详见活动页",
         "vibe": "好好聊天",
-        "color": "#3d66f5",
-        "symbol": "◒",
+        "color": "#6c59c8",
+        "symbol": "♪",
         "mates": 0,
         "sourceUrl": "https://www.tokyoartsandspace.jp/archive/event/2027/20270109-7625.html",
         "source": "東京都歴史文化財団 · 体験100",
@@ -3474,16 +2902,17 @@
         "title": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「間」のプログラム",
         "titleZh": "探究プログラム「ゴッドハンズ江戸」（TOKYOカルチャーデビュー企画） 「間」のプログラム",
         "place": "東京都江戸東京博物館",
-        "time": "2027/01/20",
+        "time": "2027/01/20、2027/01/27",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#ef5b3f",
-        "symbol": "✦",
+        "color": "#3d66f5",
+        "symbol": "◒",
         "mates": 0,
         "sourceUrl": "https://www.edo-tokyo-museum.or.jp/education/event/12831/",
         "source": "東京都歴史文化財団 · 体験100",
         "attribution": "東京都江戸東京博物館",
-        "category": "こども"
+        "category": "こども",
+        "endDate": "2027-01-27"
       },
       "eligible": true,
       "decision": "review",
@@ -3504,46 +2933,17 @@
         "title": "とびラーによる建築ツアー",
         "titleZh": "とびラーによる建築ツアー",
         "place": "東京都美術館",
-        "time": "2027/01/23",
+        "time": "2027/01/23、2027/03/13",
         "price": "详见活动页",
         "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
+        "color": "#6c59c8",
+        "symbol": "♪",
         "mates": 0,
         "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
         "source": "東京都歴史文化財団 · 体験100",
         "attribution": "東京都美術館",
-        "category": "見学・ツアー"
-      },
-      "eligible": true,
-      "decision": "review",
-      "publishable": false,
-      "publicExperience": false,
-      "reasons": [
-        "review:no_public_experience_signal"
-      ],
-      "signals": [
-        "signal:in_building"
-      ]
-    },
-    {
-      "activity": {
-        "sourceFamily": "hands_on",
-        "id": "a0fb586229c3",
-        "startDate": "2027-03-13",
-        "title": "とびラーによる建築ツアー",
-        "titleZh": "とびラーによる建築ツアー",
-        "place": "東京都美術館",
-        "time": "2027/03/13",
-        "price": "详见活动页",
-        "vibe": "奇妙体验",
-        "color": "#3d66f5",
-        "symbol": "◒",
-        "mates": 0,
-        "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
-        "source": "東京都歴史文化財団 · 体験100",
-        "attribution": "東京都美術館",
-        "category": "見学・ツアー"
+        "category": "見学・ツアー",
+        "endDate": "2027-03-13"
       },
       "eligible": true,
       "decision": "review",

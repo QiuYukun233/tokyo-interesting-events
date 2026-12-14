@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T21:44:02+09:00",
-  "updatedAtLabel": "今日 21:44",
+  "updatedAt": "2026-12-15T05:13:12+09:00",
+  "updatedAtLabel": "今日 05:13",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -25,7 +25,7 @@
     {
       "name": "Tokyo Big Sight",
       "ok": true,
-      "count": 93
+      "count": 72
     },
     {
       "name": "東京大学",
@@ -65,7 +65,7 @@
     {
       "name": "東京都歴史文化財団 · 体験100",
       "ok": true,
-      "count": 35
+      "count": 30
     },
     {
       "name": "リアル脱出ゲーム池袋店",
@@ -80,7 +80,7 @@
     {
       "name": "東京ミステリーサーカス",
       "ok": true,
-      "count": 16
+      "count": 15
     },
     {
       "name": "YOSHIMOTO ROPPONGI THEATER",
@@ -445,6 +445,42 @@
       "objectType": "activity"
     },
     {
+      "id": "a52c8fb0678a",
+      "startDate": "2026-12-20",
+      "endDate": "2027-03-07",
+      "title": "「Tokyo Custom Drum Set」ワークショップ参加者募集",
+      "titleZh": "「Tokyo Custom Drum Set」ワークショップ参加者募集",
+      "place": "東京芸術劇場",
+      "time": "2026/12/20、2027/03/07",
+      "price": "详见活动页",
+      "vibe": "奇妙体验",
+      "color": "#d6a72d",
+      "symbol": "●",
+      "sourceUrl": "https://www.geigeki.jp/performance/theater414/",
+      "source": "東京都歴史文化財団 · 体験100",
+      "category": "ワークショップ",
+      "attribution": "東京芸術劇場",
+      "objectType": "activity"
+    },
+    {
+      "id": "a0fb586229c3",
+      "startDate": "2027-01-23",
+      "endDate": "2027-03-13",
+      "title": "とびラーによる建築ツアー",
+      "titleZh": "とびラーによる建築ツアー",
+      "place": "東京都美術館",
+      "time": "2027/01/23、2027/03/13",
+      "price": "详见活动页",
+      "vibe": "奇妙体验",
+      "color": "#6c59c8",
+      "symbol": "♪",
+      "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
+      "source": "東京都歴史文化財団 · 体験100",
+      "category": "見学・ツアー",
+      "attribution": "東京都美術館",
+      "objectType": "activity"
+    },
+    {
       "id": "682b31a2884f",
       "startDate": "2027-02-03",
       "title": "【吉祥寺店】リアル脱出ゲーム『監獄アルバトロスからの脱出』（リバイバル）",
@@ -459,40 +495,6 @@
       "source": "リアル脱出ゲーム吉祥寺店",
       "category": "脱出ゲーム・謎解き",
       "objectType": "event"
-    },
-    {
-      "id": "a52c8fb0678a",
-      "startDate": "2027-03-07",
-      "title": "「Tokyo Custom Drum Set」ワークショップ参加者募集",
-      "titleZh": "「Tokyo Custom Drum Set」ワークショップ参加者募集",
-      "place": "東京芸術劇場",
-      "time": "2027/03/07",
-      "price": "详见活动页",
-      "vibe": "奇妙体验",
-      "color": "#6c59c8",
-      "symbol": "♪",
-      "sourceUrl": "https://www.geigeki.jp/performance/theater414/",
-      "source": "東京都歴史文化財団 · 体験100",
-      "category": "ワークショップ",
-      "attribution": "東京芸術劇場",
-      "objectType": "activity"
-    },
-    {
-      "id": "a0fb586229c3",
-      "startDate": "2027-03-13",
-      "title": "とびラーによる建築ツアー",
-      "titleZh": "とびラーによる建築ツアー",
-      "place": "東京都美術館",
-      "time": "2027/03/13",
-      "price": "详见活动页",
-      "vibe": "奇妙体验",
-      "color": "#3d66f5",
-      "symbol": "◒",
-      "sourceUrl": "https://www.tobikan.jp/learn/architecturaltour.html",
-      "source": "東京都歴史文化財団 · 体験100",
-      "category": "見学・ツアー",
-      "attribution": "東京都美術館",
-      "objectType": "activity"
     },
     {
       "id": "4d996b1dd606",
