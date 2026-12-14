@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio';
-import { createEventCandidate } from '../lib/event-utils.mjs';
+import { createEventCandidate, stableEventId } from '../lib/event-utils.mjs';
 
 /**
  * マダミスマニア (mdms-mania.com) — Tokyo murder-mystery (マーダーミステリー)
@@ -49,7 +49,20 @@ export function parseMdmsMania(html, source) {
     if (name) pendingName = name;
   });
 
-  const tokyoShops = shops.filter((shop) => shop['住所'].startsWith('東京都'));
+  // The article repeats a shop when it appears both as a heading and inside
+  // its chain's accordion; one address is one shop.
+  const seenAddresses = new Set();
+  const tokyoShops = shops.filter((shop) => {
+    if (!shop['住所'].startsWith('東京都') || seenAddresses.has(shop['住所'])) return false;
+    seenAddresses.add(shop['住所']);
+    return true;
+  });
+  // A chain's branches often link to the chain's one site. The id is hashed
+  // from the link, so those branches were a single candidate and all but the
+  // last were lost. A shop that does not have a link of its own is identified
+  // by its address instead; shops with their own link keep their ids.
+  const linkCount = new Map();
+  for (const shop of tokyoShops) if (shop.url) linkCount.set(shop.url, (linkCount.get(shop.url) || 0) + 1);
 
   return tokyoShops.map((shop, index) => {
     const candidate = createEventCandidate({
@@ -63,6 +76,13 @@ export function parseMdmsMania(html, source) {
       text: `${shop.name} ${shop['アクセス'] || ''}`,
       visualIndex: index,
     });
-    return candidate && { ...candidate, ongoing: true, category: 'マーダーミステリー' };
+    if (!candidate) return null;
+    const ownLink = shop.url && linkCount.get(shop.url) === 1;
+    return {
+      ...candidate,
+      ...(ownLink ? {} : { id: stableEventId(source.name, null, `${shop.name}|${shop['住所']}`) }),
+      ongoing: true,
+      category: 'マーダーミステリー',
+    };
   }).filter(Boolean);
 }

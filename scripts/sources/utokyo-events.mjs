@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio';
-import { createEventCandidate, dateFrom } from '../lib/event-utils.mjs';
+import { createEventCandidate, dateFrom, stableEventId } from '../lib/event-utils.mjs';
 
 export const UTOKYO_EVENTS_URL = 'https://www.u-tokyo.ac.jp/ja/';
 
@@ -35,7 +35,15 @@ export function parseUTokyoEvents(html, source = { name: '東京大学', origin:
       text: `${description} ${audience}`,
       visualIndex: index,
     });
-    if (candidate) events.push({ ...candidate, audience, description });
+    if (!candidate) return;
+    events.push({
+      ...candidate,
+      // Without a link of its own the card falls back to the listing URL,
+      // which every such card shares — identify it by what it is instead.
+      ...(href ? {} : { id: stableEventId(source.name, null, `${title}|${startDate}`) }),
+      audience,
+      description,
+    });
   });
   return events;
 }

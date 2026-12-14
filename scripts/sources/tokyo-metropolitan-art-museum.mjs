@@ -1,5 +1,5 @@
 import * as cheerio from 'cheerio';
-import { createEventCandidate } from '../lib/event-utils.mjs';
+import { createEventCandidate, stableEventId } from '../lib/event-utils.mjs';
 
 export const TOKYO_METROPOLITAN_ART_MUSEUM_URL = 'https://www.tobikan.jp/exhibition/';
 
@@ -48,7 +48,15 @@ export function parseTokyoMetropolitanArtMuseum(html, source) {
         place: '东京都美术馆 · 上野', time: period, price: '详见活动页',
         text: category, visualIndex: events.length + index,
       });
-      if (candidate) events.push({ ...candidate, category, description: category || undefined });
+      if (!candidate) return;
+      events.push({
+        ...candidate,
+        // Without a link of its own the row falls back to the listing URL,
+        // which every such row shares — identify it by what it is instead.
+        ...(href ? {} : { id: stableEventId(source.name, null, `${title}|${startDate}`) }),
+        category,
+        description: category || undefined,
+      });
     });
   });
   return events;
