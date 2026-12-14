@@ -130,7 +130,10 @@ export function parseRekibunHandsOn(html, source) {
       .map(([, year, month, day]) => `${year}-${month.padStart(2, '0')}-${day.padStart(2, '0')}`);
     if (!sourceUrl || !title || !dates.length) return;
 
-    const key = `${sourceUrl}:${title}`;
+    // Only an exact repeat is dropped. The same programme on another day is a
+    // row worth keeping: the registry's `aggregate` folds those sessions into
+    // one candidate, and dropping them here lost every date but the first.
+    const key = `${sourceUrl}:${title}:${period}`;
     if (seen.has(key)) return;
     seen.add(key);
 

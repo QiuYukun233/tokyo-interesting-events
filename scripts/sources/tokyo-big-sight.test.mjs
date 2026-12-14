@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { isoDate, mapBigSightRow, normalizeAudience } from './tokyo-big-sight.mjs';
+import { aggregateCoLocated, isoDate, mapBigSightRow, normalizeAudience } from './tokyo-big-sight.mjs';
 
 const source = { name: 'Tokyo Big Sight' };
 
@@ -70,4 +70,41 @@ test('ids are stable across runs and distinct between events', () => {
   const first = mapBigSightRow(row, source);
   assert.equal(first.id, mapBigSightRow(row, source).id);
   assert.notEqual(first.id, mapBigSightRow({ ...row, '展示会名': '別の展示会', URL: 'https://other.example/' }, source).id);
+});
+
+const giftShow = (overrides) => mapBigSightRow({ ...row, '展示会名': '東京ギフト・ショー春2027', '会期(開始)': '2027/2/24', '会期(終了)': '2027/2/26', '来場対象者': '商談', 'URL': 'https://www.giftshow.example/tigs/', ...overrides }, source);
+
+test('rows without an organiser URL get ids of their own instead of sharing the venue calendar', () => {
+  const first = mapBigSightRow({ ...row, 'URL': '' }, source);
+  const second = mapBigSightRow({ ...row, '展示会名': '別の展示会', 'URL': '' }, source);
+  assert.equal(first.sourceUrl, second.sourceUrl);
+  assert.notEqual(first.id, second.id);
+  assert.equal(first.id, mapBigSightRow({ ...row, 'URL': '' }, source).id);
+});
+
+test('co-located shows sharing the organiser site fold into the first row, naming the rest', () => {
+  const events = aggregateCoLocated([
+    giftShow(),
+    giftShow({ '展示会名': '東京ギフト・ショー春2027 ベビー＆キッズ', '会期(終了)': '2027/2/27', '来場対象者': '商談・一般' }),
+    giftShow({ '展示会名': '東京ギフト・ショー春2027 生活雑貨' }),
+    mapBigSightRow(row, source),
+  ]);
+  assert.equal(events.length, 2);
+  const [show, other] = events;
+  assert.equal(show.title, '東京ギフト・ショー春2027');
+  assert.equal(show.endDate, '2027-02-27');
+  assert.equal(show.audience, '商談・一般');
+  assert.match(show.description, /併催：東京ギフト・ショー春2027 ベビー＆キッズ、東京ギフト・ショー春2027 生活雑貨$/);
+  assert.equal(other.title, 'Maker Faire Tokyo 2026');
+});
+
+test('a long list of co-located shows is cut off with a count', () => {
+  const rows = Array.from({ length: 8 }, (_, index) => giftShow(index ? { '展示会名': `分展${index}` } : {}));
+  const [show] = aggregateCoLocated(rows);
+  assert.match(show.description, /分展5 ほか2件$/);
+});
+
+test('the same show listed twice is not described as co-located with itself', () => {
+  const [show] = aggregateCoLocated([giftShow(), giftShow()]);
+  assert.ok(!/併催/.test(show.description));
 });

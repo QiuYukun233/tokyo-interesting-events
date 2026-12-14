@@ -14,3 +14,11 @@ test('keeps only current/upcoming cards and inherits the omitted end-date year',
   assert.equal(event.description, '企画展無料');
   assert.equal(event.sourceUrl, 'https://www.tobikan.jp/exhibition/2026_views.html');
 });
+
+test('cards without a link fall back to the listing URL but keep ids of their own', () => {
+  const card = (title) => `<a class="exhibition-item"><p class="-title">${title}</p><p class="-period">2026年7月23日(木)～10月7日(水)</p></a>`;
+  const events = parseTokyoMetropolitanArtMuseum(`<section><h2 class="section-header-title">開催中の展覧会</h2>${card('甲展')}${card('乙展')}</section>`, source);
+  assert.equal(events.length, 2);
+  assert.ok(events.every((event) => event.sourceUrl === source.url));
+  assert.notEqual(events[0].id, events[1].id);
+});

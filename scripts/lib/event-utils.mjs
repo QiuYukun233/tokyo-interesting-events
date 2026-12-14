@@ -25,6 +25,55 @@ export function createEventCandidate({ sourceName, sourceUrl, title, startDate, 
   return { id: stableEventId(sourceName, sourceUrl, title), startDate, ...(endDate ? { endDate } : {}), title, titleZh: title, place, time, price, vibe: vibeFor(`${title} ${text}`), color: COLORS[visualIndex % COLORS.length], symbol: SYMBOLS[visualIndex % SYMBOLS.length], mates: 0, sourceUrl, source: sourceName };
 }
 
+/**
+ * Rows that share a candidate id, in first-appearance order.
+ *
+ * An id is hashed from the source URL, so rows that link to the same page are
+ * the same candidate as far as the pool is concerned: upserted one after the
+ * other, the last silently overwrites the rest (産業貿易センター lost 373 of
+ * 387 bookings this way, see docs/来源清单.md). A source whose rows can share
+ * a link has to say what those rows are — one outing (fold them) or several
+ * (give each its own id) — and this is the grouping both answers start from.
+ */
+export function groupById(events = []) {
+  const groups = new Map();
+  for (const event of events) {
+    if (!groups.has(event.id)) groups.set(event.id, []);
+    groups.get(event.id).push(event);
+  }
+  return [...groups.values()];
+}
+
+const lastDay = (event) => event.endDate || event.startDate;
+
+/**
+ * Fold rows that share an id into one candidate spanning all of them: several
+ * dated sessions of one programme, or a run and its special performances,
+ * listed as separate rows that link to the same page.
+ *
+ * The earliest row is the base (ties: listing order), the span runs from the
+ * earliest start to the latest end, and `ongoing` survives if any row had it.
+ * Distinct `time` texts are kept side by side while there are few of them,
+ * because for dated sessions the time text is where the actual days are.
+ * Usable directly as a registry `aggregate`.
+ */
+export function mergeSameId(events = []) {
+  return groupById(events).map((group) => {
+    if (group.length === 1) return group[0];
+    const base = group.reduce((first, event) => (event.startDate < first.startDate ? event : first));
+    const end = group.map(lastDay).reduce((latest, day) => (day > latest ? day : latest));
+    const times = [...new Set(group.map((event) => event.time).filter(Boolean))];
+    const rest = { ...base };
+    delete rest.endDate;
+    return {
+      ...rest,
+      ...(end !== base.startDate ? { endDate: end } : {}),
+      ...(times.length > 1 && times.length <= 4 ? { time: times.join('、') } : {}),
+      ...(group.some((event) => event.ongoing) ? { ongoing: true } : {}),
+    };
+  });
+}
+
 export function hasEventKeyword(text = '') {
   return EVENT_KEYWORDS.some((word) => text.includes(word));
 }

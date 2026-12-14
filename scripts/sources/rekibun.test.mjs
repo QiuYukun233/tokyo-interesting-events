@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { REKIBUN_HANDS_ON_URLS, mapRekibunPost, parseExhibitionPeriod, parseRekibunHandsOn, priceFor } from './rekibun.mjs';
+import { mergeSameId } from '../lib/event-utils.mjs';
 
 const source = { name: '東京都歴史文化財団' };
 
@@ -114,4 +115,14 @@ test('the page list covers the full horizon and starts at the unpaged URL', () =
   assert.equal(REKIBUN_HANDS_ON_URLS[0], 'https://www.rekibun.or.jp/hands_on_events/');
   assert.equal(REKIBUN_HANDS_ON_URLS[1], 'https://www.rekibun.or.jp/hands_on_events/page/2/');
   assert.equal(new Set(REKIBUN_HANDS_ON_URLS).size, REKIBUN_HANDS_ON_URLS.length);
+});
+
+test('sessions of one programme on different days are kept, and fold into one candidate', () => {
+  const session = (date) => `<li><a href="https://www.geigeki.example/tour/"><span class="place">東京芸術劇場</span><span class="date">${date}</span><span class="txt">劇場ツアー</span><span class="genre107">ツアー</span></a></li>`;
+  const events = parseRekibunHandsOn(`<ul class="list1">${session('2026/12/20')}${session('2026/12/26')}${session('2026/12/26')}</ul>`, source);
+  assert.equal(events.length, 2, 'only the exact repeat is dropped');
+  const [tour] = mergeSameId(events);
+  assert.equal(tour.startDate, '2026-12-20');
+  assert.equal(tour.endDate, '2026-12-26');
+  assert.equal(tour.time, '2026/12/20、2026/12/26');
 });

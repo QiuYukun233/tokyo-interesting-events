@@ -62,3 +62,35 @@ test('reads accordion-branch shops the same way as top-level shops', () => {
 test('returns no candidates when the fixture has no shop tables', () => {
   assert.deepEqual(parseMdmsMania('<html><body><p>no shops here</p></body></html>', source), []);
 });
+
+const shop = (name, address, url) => `<h4 class="swell-block-accordion__label">${name}</h4>
+<figure class="wp-block-table"><table><tbody>
+<tr><th>住所</th><td>${address}</td></tr>
+<tr><th>営業時間</th><td>12:00-22:00</td></tr>
+<tr><th>公式サイト</th><td><a href="${url}">${name}</a></td></tr>
+</tbody></table></figure>`;
+
+test("a chain's branches that share one site are separate candidates", () => {
+  // The regression: the id was hashed from the link alone, so three branches
+  // were one candidate and the pool kept only the last.
+  const html = `<html><body>${shop('クインズワルツ 大久保店', '東京都新宿区百人町1-1', 'https://queenswaltz.example/')}
+    ${shop('クインズワルツ 高田馬場店', '東京都新宿区高田馬場2-2', 'https://queenswaltz.example/')}
+    ${shop('クインズワルツ 大塚店', '東京都豊島区南大塚3-3', 'https://queenswaltz.example/')}</body></html>`;
+  const shops = parseMdmsMania(html, source);
+  assert.equal(shops.length, 3);
+  assert.equal(new Set(shops.map((item) => item.id)).size, 3);
+  assert.deepEqual(parseMdmsMania(html, source).map((item) => item.id), shops.map((item) => item.id));
+});
+
+test('a shop with a site of its own keeps the id derived from that site', () => {
+  const alone = parseMdmsMania(`<html><body>${shop('単独店', '東京都港区1-1', 'https://alone.example/')}</body></html>`, source);
+  const beside = parseMdmsMania(`<html><body>${shop('単独店', '東京都港区1-1', 'https://alone.example/')}
+    ${shop('チェーン A店', '東京都港区2-2', 'https://chain.example/')}${shop('チェーン B店', '東京都港区3-3', 'https://chain.example/')}</body></html>`, source);
+  assert.equal(alone[0].id, beside[0].id);
+});
+
+test('a shop the article lists twice at one address is one candidate', () => {
+  const html = `<html><body>${shop('ラビットホール 池袋店', '東京都豊島区東池袋1-1', 'https://rabbithole.example/ikebukuro')}
+    ${shop('ラビットホール 池袋店', '東京都豊島区東池袋1-1', 'https://rabbithole.example/ikebukuro')}</body></html>`;
+  assert.equal(parseMdmsMania(html, source).length, 1);
+});

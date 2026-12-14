@@ -1,6 +1,6 @@
 import { parseMyTokyo } from './my-tokyo.mjs';
 import { parseRss } from './rss.mjs';
-import { mapRecord as mapTokyoBigSight, TOKYO_BIG_SIGHT_URL } from './tokyo-big-sight.mjs';
+import { aggregateCoLocated, mapRecord as mapTokyoBigSight, TOKYO_BIG_SIGHT_URL } from './tokyo-big-sight.mjs';
 import { parseUTokyoEvents, UTOKYO_EVENTS_URL } from './utokyo-events.mjs';
 import { parseTokyoMetropolitanArtMuseum, TOKYO_METROPOLITAN_ART_MUSEUM_URL } from './tokyo-metropolitan-art-museum.mjs';
 import { parseGeidaiMuseum } from './geidai-museum.mjs';
@@ -9,6 +9,7 @@ import { parseShibuyaParcoEvents } from './shibuya-parco-events.mjs';
 import { mapRecord as mapRekibun, parseRekibunHandsOn, REKIBUN_BENEFITS_URL, REKIBUN_HANDS_ON_URLS } from './rekibun.mjs';
 import { CORICH_URLS, parseCorich } from './corich.mjs';
 import { parseScrap } from './scrap.mjs';
+import { mergeSameId } from '../lib/event-utils.mjs';
 import { aggregateTheatre, mapRecord as mapYoshimoto, yoshimotoUrl } from './yoshimoto.mjs';
 import { SANBO_HALLS, SANBO_ORIGIN, parseSanbo, sanboUrls } from './sanbo.mjs';
 import { SPORTSENTRY_ORIGIN, SPORTSENTRY_URLS, parseSportsentry } from './sportsentry.mjs';
@@ -82,7 +83,7 @@ export const SOURCES = [
     url: TOKYO_BIG_SIGHT_URL, origin: 'https://www.opendata.metro.tokyo.lg.jp',
     accessMethod: 'csv', crawlFrequency: 'daily', expectedUpdateWindowDays: 30,
     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-28', ownerOrContact: '东京国际展示场（東京都开放数据）',
-    map: mapTokyoBigSight,
+    map: mapTokyoBigSight, aggregate: aggregateCoLocated,
   },
   {
     name: '東京大学', sourceFamily: 'university', trustTier: 'S0',
@@ -150,7 +151,8 @@ export const SOURCES = [
     url: REKIBUN_HANDS_ON_URLS[0], urls: REKIBUN_HANDS_ON_URLS, origin: 'https://www.rekibun.or.jp',
     accessMethod: 'html', crawlFrequency: 'daily', expectedUpdateWindowDays: 14,
     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-28', ownerOrContact: '公益财团法人东京都历史文化财团',
-    parse: parseRekibunHandsOn,
+    // One programme's dated sessions are separate rows linking to one page.
+    parse: parseRekibunHandsOn, aggregate: mergeSameId,
   },
   // 渋谷PARCO — paused 2026-12-13. Since 2026-12-01 its robots.txt answers 503
   // from both GitHub's runners and the Japan machine, so the pipeline (rightly)
@@ -172,7 +174,7 @@ export const SOURCES = [
     url: 'https://www.scrapmagazine.com/ikebukuro/', origin: 'https://www.scrapmagazine.com',
     accessMethod: 'html', crawlFrequency: 'daily', expectedUpdateWindowDays: 14,
     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-28', ownerOrContact: '株式会社SCRAP',
-    family: 'shop', parse: parseScrap,
+    family: 'shop', parse: parseScrap, aggregate: mergeSameId,
   },
   {
     // リアル脱出ゲーム吉祥寺店 — SCRAP's own store page doubles as its event list; escape
@@ -181,7 +183,7 @@ export const SOURCES = [
     url: 'https://www.scrapmagazine.com/nazobldg_kichijoji/', origin: 'https://www.scrapmagazine.com',
     accessMethod: 'html', crawlFrequency: 'daily', expectedUpdateWindowDays: 14,
     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-28', ownerOrContact: '株式会社SCRAP',
-    family: 'shop', parse: parseScrap,
+    family: 'shop', parse: parseScrap, aggregate: mergeSameId,
   },
   {
     // 東京ミステリーサーカス — SCRAP's own store page doubles as its event list; escape
@@ -190,7 +192,7 @@ export const SOURCES = [
     url: 'https://mysterycircus.jp/events/', origin: 'https://mysterycircus.jp',
     accessMethod: 'html', crawlFrequency: 'daily', expectedUpdateWindowDays: 14,
     robotsAndTermsCheckedAt: '2026-08-28', parserVersion: '2026-08-28', ownerOrContact: '株式会社SCRAP',
-    family: 'tmc', parse: parseScrap,
+    family: 'tmc', parse: parseScrap, aggregate: mergeSameId,
   },
   {
     // YOSHIMOTO ROPPONGI THEATER — the venue page's own async schedule feed, called at the same
