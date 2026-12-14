@@ -31,6 +31,13 @@ jobs:
         run: npm run update-events
       - name: Collect shop openings and closings
         run: npm run collect-shop-changes
+      # Watchlist-filtered press releases (scripts/sources/prtimes.mjs). A
+      # third-party wire is not allowed to stop the rest of the pipeline: if it
+      # blocks the runner or changes its markup, this step fails and the run
+      # carries on (the step shows the failure; the job stays green).
+      - name: Collect watchlisted press releases
+        continue-on-error: true
+        run: npm run collect-prtimes
       # Crawling only fills the pool. Rules may then rule on what is factually
       # ineligible; everything else waits in the back office for a person.
       - run: npm run apply-gate

@@ -25,6 +25,7 @@ npm run export-site          # 池子 → data/events.json（已发布）+ backs
 npm run check-sources        # 读注册表报来源健康；有严重告警则退出码非 0
 npm run collect-shop-changes # 单独跑开闭店采集
 npm run collect-infra-tourism # 国交省インフラツーリズム门户 → 东京 4 个常设见学项目（place 型，按月手动跑）
+npm run collect-prtimes      # PR TIMES 新闻稿，按 data/watchlist.json 关注名单过滤（--dry-run 只看不写；每日任务里是非致命步骤）
 npm run tag-candidates       # 廉价模型批量打 tag（--dry-run 预览 / --retag 整批重打）
 npm run push-cloud           # 候选+分数单向上行 Turso（--dry-run 只报数量）
 npm run dev                  # 本地站点

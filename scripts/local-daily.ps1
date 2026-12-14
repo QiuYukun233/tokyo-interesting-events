@@ -53,6 +53,11 @@ try {
   Step 'test' { npm test }
   Step 'update-events (all sources, incl. Japan-only)' { npm run update-events }
   Step 'collect-shop-changes' { npm run collect-shop-changes }
+  # Watchlist-filtered press releases. Non-fatal: a third-party wire must not
+  # stop the rest of the run.
+  Write-Host '== collect-prtimes'
+  npm run collect-prtimes
+  if ($LASTEXITCODE -ne 0) { Write-Warning "collect-prtimes failed (exit $LASTEXITCODE); continuing" }
   Step 'apply-gate' { npm run apply-gate }
   if (Test-Path (Join-Path $WorkDir '.env.local')) { Step 'tag-candidates' { npm run tag-candidates } }
   Step 'export-site' { npm run export-site }
