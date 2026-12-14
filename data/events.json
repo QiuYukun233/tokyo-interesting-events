@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T16:45:52+09:00",
-  "updatedAtLabel": "今日 16:45",
+  "updatedAt": "2026-12-14T19:01:57+09:00",
+  "updatedAtLabel": "今日 19:01",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -105,7 +105,7 @@
     {
       "name": "新宿ロフトプラスワン",
       "ok": true,
-      "count": 71
+      "count": 73
     },
     {
       "name": "阿佐ヶ谷ロフトA",
@@ -115,7 +115,7 @@
     {
       "name": "LOFT9 Shibuya",
       "ok": true,
-      "count": 64
+      "count": 65
     },
     {
       "name": "Rock Cafe Loft",
@@ -140,7 +140,7 @@
     {
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
-      "count": 262
+      "count": 261
     },
     {
       "name": "JR-Cross",
