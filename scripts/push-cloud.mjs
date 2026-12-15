@@ -1,3 +1,4 @@
+import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { createClient } from '@libsql/client';
 import { openPool, listCandidates } from '../lib/pool-db.mjs';
@@ -19,7 +20,8 @@ import { ensureCloudSchema, upsertCloudCandidates, deleteCloudCandidates } from 
 const dryRun = process.argv.includes('--dry-run');
 
 const pool = openPool(fileURLToPath(new URL('../data/pool.db', import.meta.url)));
-const { pushRows, deleteIds } = splitForCloud(listCandidates(pool));
+const watchlist = JSON.parse(await readFile(new URL('../data/watchlist.json', import.meta.url), 'utf8'));
+const { pushRows, deleteIds } = splitForCloud(listCandidates(pool), { watchlist });
 console.log(`${pushRows.length} candidates to push, ${deleteIds.length} hard-excluded to delete`);
 if (dryRun) process.exit(0);
 
