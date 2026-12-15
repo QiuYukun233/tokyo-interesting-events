@@ -25,6 +25,7 @@ npm run export-site          # 池子 → data/events.json（已发布）+ backs
 npm run check-sources        # 读注册表报来源健康；有严重告警则退出码非 0
 npm run collect-shop-changes # 单独跑开闭店采集
 npm run collect-infra-tourism # 国交省インフラツーリズム门户 → 东京 4 个常设见学项目（place 型，按月手动跑）
+npm run collect-mdms-mania   # マダミスマニア 东京剧本杀店（place 型；每日任务里是非致命步骤）
 npm run collect-prtimes      # PR TIMES 新闻稿，按 data/watchlist.json 关注名单过滤（--dry-run 只看不写；每日任务里是非致命步骤）
 npm run tag-candidates       # 廉价模型批量打 tag（--dry-run 预览 / --retag 整批重打）
 npm run push-cloud           # 候选+分数单向上行 Turso（--dry-run 只报数量）
@@ -146,7 +147,8 @@ npm run export-site    → data/events.json（只含 published）+ data/backstag
    CoRich舞台芸術！已上线（386 条候选，全部待判），不按类型过滤——演剧、音乐剧、
    落语、能楽、2.5次元舞台混着来，长尾是刻意的。マダミスマニア（mdms-mania.com）
    已接（`scripts/collect-mdms-mania.mjs`，21 家东京剧本杀店当作 `place` 候选，
-   一家店一个候选，非每日抓取——这是手写文章不是事件流，门店变化按月计不按天计）。
+   一家店一个候选；手写文章不是事件流，但 2026-12-15 起也进每日任务，
+   非致命步骤，一天一页）。
    HotPepper（餐厅）需要先注册官方 API key（外部账号动作，尚未做）；映画.com
    （电影）与 Craftie（手作工坊）明确被利用规约挡住，不接；餐厅定期菜单和拼豆
    没有找到可规模化入口。见 `docs/信息获取管道设计.md` 第二轮、`docs/信息卡片设计参考.md`。

@@ -58,6 +58,9 @@ try {
   Write-Host '== collect-prtimes'
   npm run collect-prtimes
   if ($LASTEXITCODE -ne 0) { Write-Warning "collect-prtimes failed (exit $LASTEXITCODE); continuing" }
+  Write-Host '== collect-mdms-mania'
+  npm run collect-mdms-mania
+  if ($LASTEXITCODE -ne 0) { Write-Warning "collect-mdms-mania failed (exit $LASTEXITCODE); continuing" }
   Step 'apply-gate' { npm run apply-gate }
   if (Test-Path (Join-Path $WorkDir '.env.local')) { Step 'tag-candidates' { npm run tag-candidates } }
   Step 'export-site' { npm run export-site }
