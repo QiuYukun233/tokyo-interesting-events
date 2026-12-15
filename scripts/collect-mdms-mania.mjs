@@ -10,8 +10,10 @@ import { parseMdmsMania } from './sources/mdms-mania.mjs';
  *
  *   node scripts/collect-mdms-mania.mjs
  *
- * Occasional rather than daily: this is a hand-written directory article,
- * not a dated event feed — new shops open on the order of months, not hours.
+ * A hand-written directory article, not a dated event feed — shops open on
+ * the order of months. It runs in the daily job all the same (one page, as a
+ * non-fatal step) because run by hand it was simply never run: between
+ * 2026-08-30 and 2026-12-15 nobody did.
  */
 const USER_AGENT = 'TokyoInterestingEvents/0.6 (+contact via repository)';
 const POOL = new URL('../data/pool.db', import.meta.url);
