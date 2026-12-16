@@ -10,7 +10,7 @@ type View = {
     startDate: string; endDate: string | null; sourceUrl: string | null; tags: string[];
   };
   replyCount: number;
-  me: { name: string; vote: Vote } | null;
+  me: { name: string; vote: Vote; reason?: string | null } | null;
   revealed: boolean;
   inviterVote?: Vote | null;
   match?: Match;
@@ -43,6 +43,8 @@ export default function InviteClient({ code }: { code: string }) {
   const [error, setError] = useState<string | null>(null);
   const [name, setName] = useState('');
   const [busy, setBusy] = useState(false);
+  const [reason, setReason] = useState('');
+  const [saved, setSaved] = useState(false);
 
   const load = useCallback(async () => {
     setError(null);
@@ -50,7 +52,9 @@ export default function InviteClient({ code }: { code: string }) {
       const response = await fetch(`/api/invites/${encodeURIComponent(code)}?responder=${responderId()}`);
       if (response.status === 404) { setMissing(true); return; }
       if (!response.ok) throw new Error(String(response.status));
-      setView(await response.json());
+      const data: View = await response.json();
+      setView(data);
+      setReason(data.me?.reason ?? '');
     } catch {
       setError('加载失败，稍后再试');
     }
@@ -64,15 +68,17 @@ export default function InviteClient({ code }: { code: string }) {
     if (!trimmed) { setError('先填个昵称，让朋友知道是你'); return; }
     setBusy(true);
     setError(null);
+    setSaved(false);
     try {
       const response = await fetch(`/api/invites/${encodeURIComponent(code)}`, {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ responderId: responderId(), name: trimmed, vote: choice }),
+        body: JSON.stringify({ responderId: responderId(), name: trimmed, vote: choice, reason: reason.trim() }),
       });
       const data = await response.json();
       if (!response.ok) throw new Error(data.error ?? String(response.status));
       store('invite_name', trimmed);
       setView(data);
+      setSaved(true);
     } catch (e) {
       setError(e instanceof Error && e.message === 'this invite is full' ? '这个链接回复的人已经满了' : '没投上，再试一次');
     } finally {
@@ -90,6 +96,16 @@ export default function InviteClient({ code }: { code: string }) {
   }
 
   const { item } = view;
+  // Optional, and for the inviter's eyes only — say so, since the votes
+  // themselves ARE shown to everyone holding the link.
+  const reasonBox = (
+    <div className="mt-3">
+      <input className="w-full rounded border p-2 text-sm" value={reason} maxLength={80}
+        onChange={(e) => { setReason(e.target.value); setSaved(false); }}
+        placeholder="一句话：为什么想去 / 不想去（可不填）" />
+      <p className="mt-1 text-xs text-gray-500">这句话只有邀请你的人看得到，其他朋友看不到。</p>
+    </div>
+  );
   const buttons = (
     <div className="mt-4 grid grid-cols-3 gap-2">
       {(['no', 'ok', 'want'] as Vote[]).map((v) => (
@@ -130,13 +146,16 @@ export default function InviteClient({ code }: { code: string }) {
               <li key={i} className={r.isMe ? 'font-bold' : ''}>{r.name}{r.isMe ? '（你）' : ''}：{VOTE_LABEL[r.vote]}</li>
             ))}
           </ul>
-          <p className="mt-4 text-xs text-gray-500">改主意了？点一下就能改。</p>
+          <p className="mt-4 text-xs text-gray-500">改主意了，或想补一句理由？改完再点一下你的选择。</p>
+          {reasonBox}
           {buttons}
+          {saved ? <p className="mt-2 text-xs text-gray-500">记下了。</p> : null}
         </section>
       ) : (
         <section className="mt-4 rounded-lg border p-6">
           <input className="w-full rounded border p-2" value={name} maxLength={20}
             onChange={(e) => setName(e.target.value)} placeholder="你的昵称" />
+          {reasonBox}
           {buttons}
           <p className="mt-3 text-xs text-gray-500">
             {view.replyCount ? `已有 ${view.replyCount} 人回复。` : ''}投完才能看到大家的选择。

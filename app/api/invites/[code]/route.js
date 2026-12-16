@@ -23,7 +23,7 @@ export async function POST(request, { params }) {
   const client = cloudClient();
   try {
     return Response.json(await replyToInvite(client, code, {
-      responderId: body.responderId, name: body.name, vote: body.vote,
+      responderId: body.responderId, name: body.name, vote: body.vote, reason: body.reason,
     }));
   } catch (error) {
     return errorResponse(error);

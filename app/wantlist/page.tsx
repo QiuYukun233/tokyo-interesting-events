@@ -11,8 +11,13 @@ type WantItem = {
   price: string | null; startDate: string; endDate: string | null;
   sourceUrl: string | null; tags: string[]; votedAt: string | null;
   ended: boolean; visit: Visit | null;
-  invite: { code: string; replies: { name: string; vote: 'want' | 'ok' | 'no' }[] } | null;
+  invite: { code: string; replies: { name: string; vote: 'want' | 'ok' | 'no'; reason?: string | null }[] } | null;
 };
+type Friend = {
+  name: string; count: number; wantTags: [string, number][]; noTags: [string, number][];
+  reasons: { title: string; vote: 'want' | 'ok' | 'no'; text: string }[];
+};
+const tagList = (tags: [string, number][]) => tags.map(([tag, n]) => (n > 1 ? `${tag}×${n}` : tag)).join('、');
 
 const VOTE_LABEL = { want: '想去', ok: '可以', no: '不想去' } as const;
 
@@ -40,6 +45,7 @@ function daysUntil(date: string): number {
 
 export default function WantlistPage() {
   const [items, setItems] = useState<WantItem[] | null>(null);
+  const [friends, setFriends] = useState<Friend[]>([]);
   const [denied, setDenied] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [shareMsg, setShareMsg] = useState<Record<string, string>>({});
@@ -55,8 +61,9 @@ export default function WantlistPage() {
       const response = await fetch('/api/wantlist');
       if (response.status === 401) { setDenied(true); return; }
       if (!response.ok) throw new Error(String(response.status));
-      const data = (await response.json()) as { items: WantItem[] };
+      const data = (await response.json()) as { items: WantItem[]; friends?: Friend[] };
       setItems(data.items);
+      setFriends(data.friends ?? []);
     } catch {
       setError('加载失败，稍后再试');
     }
@@ -203,9 +210,11 @@ ${url}`);
               </p>
               {shareMsg[item.id] ? <p className="mt-1 text-xs text-gray-500">{shareMsg[item.id]}</p> : null}
               {item.invite?.replies.length ? (
-                <p className="mt-1 text-sm">
-                  {item.invite.replies.map((r) => `${r.name} ${VOTE_LABEL[r.vote]}`).join(' · ')}
-                </p>
+                <ul className="mt-1 text-sm">
+                  {item.invite.replies.map((r, i) => (
+                    <li key={i}>{r.name} {VOTE_LABEL[r.vote]}{r.reason ? `：「${r.reason}」` : ''}</li>
+                  ))}
+                </ul>
               ) : item.invite ? <p className="mt-1 text-xs text-gray-500">链接已发出，还没人回</p> : null}
             </li>
           );
@@ -225,6 +234,23 @@ ${url}`);
                   <button className="ml-2 underline" onClick={() => setEditing(editing === item.id ? null : item.id)}>改</button>
                 </p>
                 {editing === item.id ? followUp(item) : null}
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
+      {friends.length ? (
+        <section className="mt-8">
+          <h2 className="mb-2 text-sm font-bold">朋友的口味（只有你看得到）</h2>
+          <ul className="space-y-2">
+            {friends.map((f) => (
+              <li key={f.name} className="rounded-lg border p-3 text-sm">
+                <p className="font-bold">{f.name}<span className="ml-2 font-normal text-gray-500">回过 {f.count} 次</span></p>
+                {f.wantTags.length ? <p className="mt-1">想去的：{tagList(f.wantTags)}</p> : null}
+                {f.noTags.length ? <p className="mt-1 text-gray-500">不想去的：{tagList(f.noTags)}</p> : null}
+                {f.reasons.map((r, i) => (
+                  <p key={i} className="mt-1 text-xs text-gray-500">{r.title} · {VOTE_LABEL[r.vote]}：「{r.text}」</p>
+                ))}
               </li>
             ))}
           </ul>
