@@ -28,6 +28,7 @@ function whyText(why: Why): string | null {
   switch (why.code) {
     case 'watchlist': return `你关注「${why.name}」`;
     case 'mention': return `简介里提到「${why.name}」`;
+    case 'annual': return `年度日历上的：${why.name}`;
     case 'closing': return why.days === undefined ? '要关了' : why.days === 0 ? '今天关' : `${why.days} 天后关`;
     case 'soon': {
       const when = why.days === 0 ? '今天' : why.days === 1 ? '明天' : `${why.days} 天后`;
@@ -158,6 +159,7 @@ export default function QueuePage() {
           <button className={`rounded border px-2 text-sm ${subs.length ? 'border-black font-bold' : ''}`}
             onClick={() => setShowSubs((v) => !v)}>订阅{subs.length ? `(${subs.length})` : ''}</button>
           <a className="rounded border px-2 py-1 text-sm" href="/wantlist">想去清单</a>
+          <a className="rounded border px-2 py-1 text-sm" href="/calendar">日历</a>
         </div>
       </header>
 

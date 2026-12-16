@@ -1,0 +1,667 @@
+{
+  "entries": [
+    {
+      "id": "setagaya-boroichi",
+      "name": "世田谷ボロ市",
+      "kind": "traditional",
+      "match": [
+        "ボロ市"
+      ],
+      "url": "https://www.city.setagaya.lg.jp/02072/10108.html",
+      "venue": "世田谷区世田谷1丁目 ボロ市通り",
+      "months": [
+        12,
+        1
+      ],
+      "note": "1578 年起的旧货市，9:00–20:00，一天约 20 万人",
+      "rule": [
+        {
+          "month": 12,
+          "days": [
+            15,
+            16
+          ]
+        },
+        {
+          "month": 1,
+          "days": [
+            15,
+            16
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "dezomeshiki",
+      "name": "東京消防出初式",
+      "kind": "traditional",
+      "match": [
+        "出初式"
+      ],
+      "url": "https://www.tfd.metro.tokyo.lg.jp/kouhyou/kts/kts_63/kts09.html",
+      "venue": "東京臨海広域防災公園（有明）／展示在有明ガーデン",
+      "months": [
+        1
+      ],
+      "note": "2027 年会场从 Big Sight 改到有明；仪式席位需事先抽选（已截止），展示会场自由入场",
+      "dates": [
+        {
+          "start": "2027-01-06",
+          "end": "2027-01-06",
+          "source": "https://www.tfd.metro.tokyo.lg.jp/kouhyou/kts/kts_63/kts09.html"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "hagoita-ichi",
+      "name": "浅草寺 歳の市（羽子板市）",
+      "kind": "traditional",
+      "match": [
+        "羽子板市"
+      ],
+      "url": "https://www.senso-ji.jp/annual_event/",
+      "venue": "浅草寺境内",
+      "months": [
+        12
+      ],
+      "note": "年末的羽子板市",
+      "rule": [
+        {
+          "month": 12,
+          "days": [
+            17,
+            18,
+            19
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "tori-no-ichi",
+      "name": "酉の市（浅草 鷲神社）",
+      "kind": "traditional",
+      "match": [
+        "酉の市"
+      ],
+      "url": "https://www.otorisama.or.jp/kotoshi.html",
+      "venue": "鷲神社（台東区千束）",
+      "months": [
+        11
+      ],
+      "note": "11 月的酉日，全天 24 小时；2027 年有三の酉",
+      "dates": [
+        {
+          "start": "2027-11-02",
+          "end": "2027-11-02",
+          "source": "https://www.otorisama.or.jp/kotoshi.html"
+        },
+        {
+          "start": "2027-11-14",
+          "end": "2027-11-14",
+          "source": "https://www.otorisama.or.jp/kotoshi.html"
+        },
+        {
+          "start": "2027-11-26",
+          "end": "2027-11-26",
+          "source": "https://www.otorisama.or.jp/kotoshi.html"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "iriya-asagao",
+      "name": "入谷朝顔まつり",
+      "kind": "traditional",
+      "match": [
+        "入谷朝顔まつり",
+        "朝顔まつり",
+        "朝顔市"
+      ],
+      "url": "https://www.asagao-maturi.com/",
+      "venue": "入谷鬼子母神与言問通り",
+      "months": [
+        7
+      ],
+      "note": "牵牛花商约 30 家、摊位近 100，每年约 10 万人",
+      "rule": [
+        {
+          "month": 7,
+          "days": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "hozuki-ichi",
+      "name": "浅草寺 ほおずき市（四万六千日）",
+      "kind": "traditional",
+      "match": [
+        "四万六千日",
+        "浅草寺ほおずき市",
+        "浅草ほおずき市"
+      ],
+      "url": "https://www.senso-ji.jp/annual_event/",
+      "venue": "浅草寺境内",
+      "months": [
+        7
+      ],
+      "note": "四万六千日的酸浆市",
+      "rule": [
+        {
+          "month": 7,
+          "days": [
+            9,
+            10
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "jindaiji-daruma",
+      "name": "深大寺 だるま市",
+      "kind": "traditional",
+      "match": [
+        "深大寺だるま市",
+        "厄除元三大師大祭"
+      ],
+      "url": "https://www.jindaiji.or.jp/event/darumaichi.php",
+      "venue": "深大寺境内（調布市）",
+      "months": [
+        3
+      ],
+      "note": "达摩店等 300 余家，10 万余人；两天 13:45 有练行列",
+      "rule": [
+        {
+          "month": 3,
+          "days": [
+            3,
+            4
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "kameido-usokae",
+      "name": "亀戸天神社 うそ替え神事",
+      "kind": "traditional",
+      "match": [
+        "うそ替え"
+      ],
+      "url": "https://www.city.koto.lg.jp/kuse/koho/houdou/r07/r0801/r080115usokae.html",
+      "venue": "亀戸天神社（江東区）",
+      "months": [
+        1
+      ],
+      "note": "木雕的鷽约 3 万只，发完即止（链接是江东区的页面，神社官网打不开）",
+      "rule": [
+        {
+          "month": 1,
+          "days": [
+            24,
+            25
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "mitama-matsuri",
+      "name": "靖国神社 みたままつり",
+      "kind": "traditional",
+      "match": [
+        "みたままつり"
+      ],
+      "url": "https://www.yasukuni.or.jp/schedule/saiji.html",
+      "venue": "靖国神社（九段北）",
+      "months": [
+        7
+      ],
+      "note": "献灯 3 万盏",
+      "rule": [
+        {
+          "month": 7,
+          "days": [
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "ikegami-oeshiki",
+      "name": "池上本門寺 お会式",
+      "kind": "traditional",
+      "match": [
+        "池上本門寺お会式",
+        "本門寺お会式"
+      ],
+      "url": "https://honmonji.jp/outline/gyoji.html",
+      "venue": "池上本門寺（大田区）",
+      "months": [
+        10
+      ],
+      "note": "看点只在 12 日晚 18 点起的万灯练行列，约 30 万人",
+      "rule": [
+        {
+          "month": 10,
+          "days": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "kishimojin-oeshiki",
+      "name": "雑司ヶ谷 鬼子母神 御会式",
+      "kind": "traditional",
+      "match": [
+        "鬼子母神御会式"
+      ],
+      "url": "https://www.homyoji.or.jp/kishimojin/information/info-380/",
+      "venue": "雑司ヶ谷鬼子母神堂，18 日从池袋东口出发",
+      "months": [
+        10
+      ],
+      "note": "万灯练供养。2026 年是 10/16–18，官网没写每年固定，所以不排日期",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "bettara-ichi",
+      "name": "日本橋 べったら市",
+      "kind": "traditional",
+      "match": [
+        "べったら市"
+      ],
+      "url": "https://www.gotokyo.org/jp/kanko/chuo/event/ebisube.html",
+      "venue": "宝田恵比寿神社周边（日本橋）",
+      "months": [
+        10
+      ],
+      "note": "摊位约 400–500。2026 年是 10/19–20；没找到主办方官网，链接是 GO TOKYO",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "kurayami-matsuri",
+      "name": "大國魂神社 くらやみ祭",
+      "kind": "traditional",
+      "match": [
+        "くらやみ祭"
+      ],
+      "url": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php",
+      "venue": "大國魂神社（府中市）",
+      "months": [
+        4,
+        5
+      ],
+      "note": "最值得看的是 5/5 18 点起的 8 座神舆；5/3 競馬式，5/4 山车 22 台",
+      "dates": [
+        {
+          "start": "2027-04-30",
+          "end": "2027-05-06",
+          "source": "https://www.ookunitamajinja.or.jp/matsuri/5-kurayami.php"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "sanja-matsuri",
+      "name": "三社祭",
+      "kind": "traditional",
+      "match": [
+        "三社祭"
+      ],
+      "url": "https://asakusajinja.jp/sanjamatsuri/schedule/",
+      "venue": "浅草神社与浅草各町",
+      "months": [
+        5
+      ],
+      "note": "5/15 町内神舆约 100 座，5/16 本社神舆 7:00 宫出；官网注明日程可能变",
+      "dates": [
+        {
+          "start": "2027-05-14",
+          "end": "2027-05-16",
+          "source": "https://asakusajinja.jp/sanjamatsuri/schedule/"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "kanda-matsuri",
+      "name": "神田祭",
+      "kind": "traditional",
+      "match": [
+        "神田祭"
+      ],
+      "url": "https://www.kandamyoujin.or.jp/",
+      "venue": "神田明神与神田、日本橋、秋葉原",
+      "months": [
+        5
+      ],
+      "note": "两年一次，2027 年轮到本祭，日程还没公布",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "sanno-matsuri",
+      "name": "山王祭",
+      "kind": "traditional",
+      "match": [
+        "山王祭"
+      ],
+      "url": "https://www.tenkamatsuri.jp/",
+      "venue": "日枝神社（永田町）",
+      "months": [
+        6
+      ],
+      "note": "大行列（神幸祭）两年一次，2027 年不是本祭年，没有大行列",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "sumidagawa-hanabi",
+      "name": "隅田川花火大会",
+      "kind": "traditional",
+      "match": [
+        "隅田川花火大会"
+      ],
+      "url": "https://www.sumidagawa-hanabi.com/",
+      "venue": "隅田川（台東区、墨田区）",
+      "months": [
+        7
+      ],
+      "note": "2026 年是 7/25；雨天中止不顺延",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "koenji-awaodori",
+      "name": "東京高円寺阿波おどり",
+      "kind": "traditional",
+      "match": [
+        "高円寺阿波おどり"
+      ],
+      "url": "https://www.koenji-awaodori.com/",
+      "venue": "高円寺站周边",
+      "months": [
+        8
+      ],
+      "note": "2026 年是 8/29–30；舞者约 1 万人",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "kanda-furuhon",
+      "name": "神田古本まつり",
+      "kind": "traditional",
+      "match": [
+        "神田古本まつり"
+      ],
+      "url": "https://jimbou.info/news/20260908.html",
+      "venue": "神保町古书店街",
+      "months": [
+        10,
+        11
+      ],
+      "note": "2026 年是 10/23–11/1；约 120 家店、100 万册",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "yushima-ume",
+      "name": "湯島天神 梅まつり（文京梅まつり）",
+      "kind": "traditional",
+      "match": [
+        "湯島天神梅まつり",
+        "文京梅まつり"
+      ],
+      "url": "https://www.city.bunkyo.lg.jp/bunka/kanko/event/matsuri/ume.html",
+      "venue": "湯島天満宮境内",
+      "months": [
+        2,
+        3
+      ],
+      "note": "2026 年是 2/8–3/8；白梅为主约 300 株",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "comiket",
+      "name": "コミックマーケット",
+      "kind": "fair",
+      "match": [
+        "コミックマーケット",
+        "コミケ"
+      ],
+      "url": "https://www.comiket.co.jp/",
+      "venue": "東京ビッグサイト",
+      "months": [
+        8,
+        12
+      ],
+      "note": "C109 冬 3 天，C110 夏 2 天；一年两次",
+      "dates": [
+        {
+          "start": "2026-12-29",
+          "end": "2026-12-31",
+          "source": "https://www.comiket.co.jp/"
+        },
+        {
+          "start": "2027-08-14",
+          "end": "2027-08-15",
+          "source": "https://www.comiket.co.jp/"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "design-festa",
+      "name": "デザインフェスタ",
+      "kind": "fair",
+      "match": [
+        "デザインフェスタ",
+        "デザフェス"
+      ],
+      "url": "https://designfesta.com/",
+      "venue": "東京ビッグサイト 西・南館",
+      "months": [
+        5,
+        11
+      ],
+      "note": "vol.65，每天约 6,500 个摊位；一年两次，秋季场未公布",
+      "dates": [
+        {
+          "start": "2027-05-29",
+          "end": "2027-05-30",
+          "source": "https://designfesta.com/"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "bunfree-tokyo",
+      "name": "文学フリマ東京",
+      "kind": "fair",
+      "match": [
+        "文学フリマ東京"
+      ],
+      "url": "https://bunfree.net/event/tokyo44/",
+      "venue": "東京ビッグサイト 南1–4",
+      "months": [
+        5,
+        11
+      ],
+      "note": "12:00–17:00，约 4,000 摊；11 月那场只公布了日期",
+      "dates": [
+        {
+          "start": "2027-05-23",
+          "end": "2027-05-23",
+          "source": "https://bunfree.net/event/tokyo44/"
+        },
+        {
+          "start": "2027-11-21",
+          "end": "2027-11-21",
+          "source": "https://bunfree.net/event/"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "tokyo-mineral-show",
+      "name": "東京ミネラルショー",
+      "kind": "fair",
+      "match": [
+        "東京ミネラルショー"
+      ],
+      "url": "https://www.tokyomineralshow.com/outline/",
+      "venue": "池袋サンシャインシティ文化会館",
+      "months": [
+        12
+      ],
+      "note": "矿物、化石、陨石的展销会。2026 年是 12/11–14，刚结束",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "tokyo-mineral-fair",
+      "name": "東京国際ミネラルフェア",
+      "kind": "fair",
+      "match": [
+        "東京国際ミネラルフェア"
+      ],
+      "url": "http://www.tima.co.jp/",
+      "venue": "新宿住友ビル 三角広場",
+      "months": [
+        6
+      ],
+      "note": "每年 6 月，约 200 家、3 万人以上",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "hakubutsu-fes",
+      "name": "博物ふぇすてぃばる！",
+      "kind": "fair",
+      "match": [
+        "博物ふぇすてぃばる"
+      ],
+      "url": "https://www.hakubutufes.info/",
+      "venue": "東京ビッグサイト",
+      "months": [
+        7
+      ],
+      "note": "2026 年是 7/19–20，650 多个摊位",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "reptiles-world",
+      "name": "東京レプタイルズワールド",
+      "kind": "fair",
+      "match": [
+        "東京レプタイルズワールド"
+      ],
+      "url": "https://tokyo.reptilesworld.jp/",
+      "venue": "東京流通センター（由池袋迁来）",
+      "months": [
+        5,
+        7
+      ],
+      "note": "爬虫两栖展销。举办月份每年在动，2026 年是 7 月",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "tori-fes",
+      "name": "鳥フェス",
+      "kind": "fair",
+      "match": [
+        "鳥フェス"
+      ],
+      "url": "https://kotoricafe.jp/torifestop",
+      "venue": "1 月浅草（産業貿易センター台東館）／6 月池袋（サンシャインシティ）",
+      "months": [
+        1,
+        6
+      ],
+      "note": "鸟周边即卖会，当日 500 円；2027 年东京两场",
+      "dates": [
+        {
+          "start": "2027-01-16",
+          "end": "2027-01-17",
+          "source": "https://kotoricafe.jp/torifes/2244"
+        },
+        {
+          "start": "2027-06-26",
+          "end": "2027-06-27",
+          "source": "https://kotoricafe.jp/torifestop"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "tokyo-nominoichi",
+      "name": "東京蚤の市",
+      "kind": "fair",
+      "match": [
+        "東京蚤の市"
+      ],
+      "url": "https://tokyonominoichi.com/",
+      "venue": "国営昭和記念公園（立川市）",
+      "months": [
+        5,
+        10
+      ],
+      "note": "一年两次。2026 秋是 10/31–11/3",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "kamihaku",
+      "name": "紙博 in 東京",
+      "kind": "fair",
+      "match": [
+        "紙博"
+      ],
+      "url": "https://kamihaku.jp/",
+      "venue": "産業貿易センター台東館（浅草）",
+      "months": [
+        3,
+        9
+      ],
+      "note": "一年两次。日期没排：官网博客写 vol.14 是 2027/3/12–14，会场的日程表却把 vol.14 写在 9/17，两处对不上，待核",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "id": "tokyo-art-book-fair",
+      "name": "TOKYO ART BOOK FAIR",
+      "kind": "fair",
+      "match": [
+        "TOKYO ART BOOK FAIR",
+        "東京アートブックフェア"
+      ],
+      "url": "https://tokyoartbookfair.com/",
+      "venue": "東京都現代美術館",
+      "months": [
+        1
+      ],
+      "note": "两个周末、每周换一批出展者，共约 550 组。官网日期没写年份，按星期推定为 2027 年",
+      "dates": [
+        {
+          "start": "2027-01-21",
+          "end": "2027-01-24",
+          "source": "https://tokyoartbookfair.com/"
+        },
+        {
+          "start": "2027-01-29",
+          "end": "2027-01-31",
+          "source": "https://tokyoartbookfair.com/"
+        }
+      ],
+      "checkedAt": "2026-12-16"
+    }
+  ]
+}

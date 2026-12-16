@@ -23,6 +23,7 @@
     "collect-infra-tourism": "node scripts/collect-infra-tourism.mjs",
     "collect-prtimes": "node scripts/collect-prtimes.mjs",
     "collect-mdms-mania": "node scripts/collect-mdms-mania.mjs",
+    "collect-annual": "node scripts/collect-annual.mjs",
     "set-turso-token": "node scripts/set-turso-token.mjs"
   },
   "dependencies": {
