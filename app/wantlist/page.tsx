@@ -167,7 +167,10 @@ ${url}`);
     <main className="mx-auto max-w-lg p-6">
       <header className="mb-4 flex items-center justify-between">
         <h1 className="text-lg font-bold">想去清单（{upcoming.length}）</h1>
-        <a className="rounded border px-2 py-1 text-sm" href="/queue">回队列</a>
+        <span className="flex gap-2 text-sm">
+          <a className="rounded border px-2 py-1" href="/follows">跟踪的人</a>
+          <a className="rounded border px-2 py-1" href="/queue">回队列</a>
+        </span>
       </header>
       {toAsk.length ? (
         <section className="mb-6">
@@ -233,6 +236,9 @@ ${url}`);
                   {item.visit!.note ? ` · ${item.visit!.note}` : ''}
                   <button className="ml-2 underline" onClick={() => setEditing(editing === item.id ? null : item.id)}>改</button>
                 </p>
+                {item.visit!.outcome === 'loved' ? (
+                  <p className="mt-1 text-xs"><a className="underline" href="/follows">以后盯着这家主办 →</a></p>
+                ) : null}
                 {editing === item.id ? followUp(item) : null}
               </li>
             ))}
