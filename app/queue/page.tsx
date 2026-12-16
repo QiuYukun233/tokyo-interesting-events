@@ -3,12 +3,14 @@
 import { useCallback, useEffect, useState } from 'react';
 import { TAG_VOCABULARY } from '../../lib/tag-vocabulary.mjs';
 
+type Why = { code: string; name?: string; days?: number; span?: number; tags?: string[] };
 type Item = {
   id: string; title: string; titleZh: string | null; place: string | null;
   time: string | null; price: string | null; startDate: string; endDate: string | null;
   sourceUrl: string | null; changeType: string | null; popularity: number | null;
   tags: string[]; pickedFor: string; score: number;
   counterNote?: { popularity: number; familySize: number };
+  why?: Why[];
 };
 type Round = {
   roundId: string | null; tag: string | null; items: Item[];
@@ -20,6 +22,25 @@ const PICKED_LABEL: Record<string, string> = {
   nowness: '为什么是现在', score: '综合高分', diversity: '换换口味',
   exploration: '探索位', subscribed: '你订阅的', counter: '反推荐',
 };
+
+// The server sends codes (lib/queue.mjs whyOf); the wording lives here.
+function whyText(why: Why): string | null {
+  switch (why.code) {
+    case 'watchlist': return `你关注「${why.name}」`;
+    case 'mention': return `简介里提到「${why.name}」`;
+    case 'closing': return why.days === undefined ? '要关了' : why.days === 0 ? '今天关' : `${why.days} 天后关`;
+    case 'soon': {
+      const when = why.days === 0 ? '今天' : why.days === 1 ? '明天' : `${why.days} 天后`;
+      if (why.span === 1) return `${when}，只有一天`;
+      return (why.span ?? 99) <= 7 ? `${when}开始，只有 ${why.span} 天` : `${when}开始`;
+    }
+    case 'ending': return why.days === 0 ? '今天结束' : `还剩 ${why.days} 天`;
+    case 'family': return '这类来源你之前想去过';
+    case 'tags': return `你喜欢 ${(why.tags ?? []).join('、')}`;
+    case 'unexplored': return '这类你还没表过态';
+    default: return null;
+  }
+}
 
 function setToken(token: string) {
   document.cookie = `queue_token=${encodeURIComponent(token)}; path=/; max-age=31536000; samesite=lax`;
@@ -180,7 +201,6 @@ export default function QueuePage() {
         <section className="rounded-lg border p-6">
           <p className="text-xs text-gray-500">
             {index + 1} / {round.items.length} · {PICKED_LABEL[item.pickedFor] ?? item.pickedFor}
-            {item.changeType === 'closing' ? ' · 快结束了' : ''}
             {(item.popularity ?? 0) >= 10 ? ' · 口碑热' : ''}
           </p>
           {item.pickedFor === 'counter' && item.counterNote ? (
@@ -188,6 +208,9 @@ export default function QueuePage() {
               这类你多半不想去。但是——有 {item.counterNote.popularity} 个人想看或看过，
               是同类 {item.counterNote.familySize} 条里最多的。这一条投「不想去」不会影响以后的推荐。
             </p>
+          ) : null}
+          {(item.why ?? []).map(whyText).filter(Boolean).length ? (
+            <p className="mt-1 text-sm">{(item.why ?? []).map(whyText).filter(Boolean).join(' · ')}</p>
           ) : null}
           <h2 className="mt-2 text-xl font-bold">{item.titleZh ?? item.title}</h2>
           {item.titleZh ? <p className="text-sm text-gray-500">{item.title}</p> : null}
