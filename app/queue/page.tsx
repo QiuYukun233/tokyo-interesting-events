@@ -8,6 +8,7 @@ type Item = {
   time: string | null; price: string | null; startDate: string; endDate: string | null;
   sourceUrl: string | null; changeType: string | null; popularity: number | null;
   tags: string[]; pickedFor: string; score: number;
+  counterNote?: { popularity: number; familySize: number };
 };
 type Round = {
   roundId: string | null; tag: string | null; items: Item[];
@@ -17,7 +18,7 @@ type Round = {
 
 const PICKED_LABEL: Record<string, string> = {
   nowness: '为什么是现在', score: '综合高分', diversity: '换换口味',
-  exploration: '探索位', subscribed: '你订阅的',
+  exploration: '探索位', subscribed: '你订阅的', counter: '反推荐',
 };
 
 function setToken(token: string) {
@@ -182,6 +183,12 @@ export default function QueuePage() {
             {item.changeType === 'closing' ? ' · 快结束了' : ''}
             {(item.popularity ?? 0) >= 10 ? ' · 口碑热' : ''}
           </p>
+          {item.pickedFor === 'counter' && item.counterNote ? (
+            <p className="mt-2 rounded bg-gray-100 p-2 text-sm">
+              这类你多半不想去。但是——有 {item.counterNote.popularity} 个人想看或看过，
+              是同类 {item.counterNote.familySize} 条里最多的。这一条投「不想去」不会影响以后的推荐。
+            </p>
+          ) : null}
           <h2 className="mt-2 text-xl font-bold">{item.titleZh ?? item.title}</h2>
           {item.titleZh ? <p className="text-sm text-gray-500">{item.title}</p> : null}
           <p className="mt-2 text-sm">
