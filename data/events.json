@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T14:17:17+09:00",
-  "updatedAtLabel": "今日 14:17",
+  "updatedAt": "2026-12-16T18:52:26+09:00",
+  "updatedAtLabel": "今日 18:52",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -110,27 +110,27 @@
     {
       "name": "阿佐ヶ谷ロフトA",
       "ok": true,
-      "count": 64
+      "count": 69
     },
     {
       "name": "LOFT9 Shibuya",
       "ok": true,
-      "count": 65
+      "count": 68
     },
     {
       "name": "Rock Cafe Loft",
       "ok": true,
-      "count": 53
+      "count": 54
     },
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 34
+      "count": 37
     },
     {
       "name": "東京ミニシアター上映時間",
       "ok": true,
-      "count": 454
+      "count": 525
     },
     {
       "name": "東京都立産業貿易センター 台東館",
@@ -150,12 +150,12 @@
     {
       "name": "CoRich舞台芸術！",
       "ok": true,
-      "count": 260
+      "count": 269
     },
     {
       "name": "スポーツエントリー",
       "ok": true,
-      "count": 385
+      "count": 384
     }
   ],
   "events": [
