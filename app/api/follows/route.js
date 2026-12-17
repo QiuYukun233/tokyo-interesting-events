@@ -1,10 +1,10 @@
-import { cloudClient, requireToken, errorResponse } from '../_client.js';
+import { sessionFor, errorResponse } from '../_client.js';
 import { followList, follow, unfollow } from '../../../lib/cloud-api.mjs';
 
 export async function GET(request) {
-  const denied = requireToken(request);
-  if (denied) return denied;
-  const client = cloudClient();
+  const session = await sessionFor(request);
+  if (session.denied) return session.denied;
+  const { client } = session;
   try {
     return Response.json({ follows: await followList(client) });
   } finally {
@@ -13,10 +13,10 @@ export async function GET(request) {
 }
 
 export async function POST(request) {
-  const denied = requireToken(request);
-  if (denied) return denied;
+  const session = await sessionFor(request);
+  if (session.denied) return session.denied;
   const body = await request.json().catch(() => ({}));
-  const client = cloudClient();
+  const { client } = session;
   try {
     await follow(client, { name: body.name, kind: body.kind ?? 'organizer', candidateId: body.candidateId ?? null });
     return Response.json({ follows: await followList(client) });
@@ -28,10 +28,10 @@ export async function POST(request) {
 }
 
 export async function DELETE(request) {
-  const denied = requireToken(request);
-  if (denied) return denied;
+  const session = await sessionFor(request);
+  if (session.denied) return session.denied;
   const body = await request.json().catch(() => ({}));
-  const client = cloudClient();
+  const { client } = session;
   try {
     await unfollow(client, body.name);
     return Response.json({ follows: await followList(client) });

@@ -10,7 +10,7 @@ type WantItem = {
   id: string; title: string; titleZh: string | null; place: string | null;
   price: string | null; startDate: string; endDate: string | null;
   sourceUrl: string | null; tags: string[]; votedAt: string | null;
-  ended: boolean; visit: Visit | null;
+  ended: boolean; visit: Visit | null; alsoWant?: string[];
   invite: { code: string; replies: { name: string; vote: 'want' | 'ok' | 'no'; reason?: string | null }[] } | null;
 };
 type Friend = {
@@ -46,6 +46,7 @@ function daysUntil(date: string): number {
 export default function WantlistPage() {
   const [items, setItems] = useState<WantItem[] | null>(null);
   const [friends, setFriends] = useState<Friend[]>([]);
+  const [isOwner, setIsOwner] = useState(false);
   const [denied, setDenied] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [shareMsg, setShareMsg] = useState<Record<string, string>>({});
@@ -61,7 +62,8 @@ export default function WantlistPage() {
       const response = await fetch('/api/wantlist');
       if (response.status === 401) { setDenied(true); return; }
       if (!response.ok) throw new Error(String(response.status));
-      const data = (await response.json()) as { items: WantItem[]; friends?: Friend[] };
+      const data = (await response.json()) as { items: WantItem[]; friends?: Friend[]; me?: { role: string } };
+      setIsOwner(data.me?.role === 'owner');
       setItems(data.items);
       setFriends(data.friends ?? []);
     } catch {
@@ -168,6 +170,7 @@ ${url}`);
       <header className="mb-4 flex items-center justify-between">
         <h1 className="text-lg font-bold">想去清单（{upcoming.length}）</h1>
         <span className="flex gap-2 text-sm">
+          {isOwner ? <a className="rounded border px-2 py-1" href="/people">朋友们</a> : null}
           <a className="rounded border px-2 py-1" href="/follows">跟踪的人</a>
           <a className="rounded border px-2 py-1" href="/queue">回队列</a>
         </span>
@@ -203,6 +206,7 @@ ${url}`);
                 {urgent ? <span className="ml-2 font-bold text-red-600">还剩 {left} 天</span> : null}
               </p>
               <p className="mt-1 text-xs text-gray-500">{item.tags.join(' · ')}</p>
+              {item.alsoWant?.length ? <p className="mt-1 text-sm font-bold">{item.alsoWant.join('、')} 也想去</p> : null}
               <p className="mt-2 flex items-center gap-3 text-sm">
                 {item.sourceUrl ? (
                   <a className="underline" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗</a>
