@@ -1,11 +1,11 @@
-import { cloudClient, requireToken } from '../_client.js';
+import { sessionFor } from '../_client.js';
 import { logVisit } from '../../../lib/cloud-api.mjs';
 
 export async function POST(request) {
-  const denied = requireToken(request);
-  if (denied) return denied;
+  const session = await sessionFor(request);
+  if (session.denied) return session.denied;
   const body = await request.json().catch(() => ({}));
-  const client = cloudClient();
+  const { client } = session;
   try {
     const visit = await logVisit(client, {
       candidateId: body.candidateId, outcome: body.outcome, missedWhy: body.missedWhy ?? null, note: body.note ?? null,

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { cloudClient } from '../../api/_client.js';
+import { inviteClient } from '../../api/_client.js';
 import { getInvite } from '../../../lib/cloud-db.mjs';
 import InviteClient from './invite-client';
 
@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { code } = await params;
   const base: Metadata = { robots: { index: false, follow: false } };
   try {
-    const client = cloudClient();
+    const client = await inviteClient(code);
     try {
       const invite = await getInvite(client, code);
       if (!invite) return base;

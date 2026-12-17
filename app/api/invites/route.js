@@ -1,14 +1,14 @@
-import { cloudClient, requireToken, errorResponse } from '../_client.js';
+import { sessionFor, errorResponse } from '../_client.js';
 import { createInvite } from '../../../lib/cloud-api.mjs';
 
 /** Inviter only: get (or create) the share code for a want-list item. */
 export async function POST(request) {
-  const denied = requireToken(request);
-  if (denied) return denied;
+  const session = await sessionFor(request);
+  if (session.denied) return session.denied;
   const body = await request.json().catch(() => ({}));
-  const client = cloudClient();
+  const { client } = session;
   try {
-    return Response.json(await createInvite(client, { candidateId: body.candidateId }));
+    return Response.json(await createInvite(client, { candidateId: body.candidateId, memberId: session.user.id }));
   } catch (error) {
     return errorResponse(error);
   } finally {
