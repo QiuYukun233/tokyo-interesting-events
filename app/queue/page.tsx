@@ -2,7 +2,8 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import { TAG_VOCABULARY } from '../../lib/tag-vocabulary.mjs';
-import { SiteNav } from '../_components/site-nav';
+import { SiteNav, PageHead } from '../_components/site-nav';
+import { artFor, dateBlock } from '../../lib/card-art.mjs';
 
 type Why = { code: string; name?: string; days?: number; span?: number; tags?: string[] };
 type Item = {
@@ -122,66 +123,71 @@ export default function QueuePage() {
 
   if (needToken) {
     return (
-      <main className="mx-auto max-w-md p-8">
+      <main className="tk-page">
         <SiteNav current="queue" />
-        <h1 className="text-xl font-bold">先登录</h1>
-        <p className="mt-2 text-sm">
-          <a className="font-bold underline" href="/login">用 Google 账号登录 →</a>
-        </p>
-        <p className="mt-2 text-sm text-gray-500">
-          收到过专属链接的朋友：重新点一次那个链接，这台设备就会记住你。
-        </p>
-        <p className="mt-6 text-sm text-gray-500">站长用口令：</p>
+        <PageHead kicker="DISCOVERY QUEUE" title="先" accent="登录" glyph="?">
+          登录以后，每轮十几张卡片，逐张判断想不想去。
+        </PageHead>
+        <div className="tk-card p-5">
+          <a className="tk-btn tk-btn-acid" href="/login">用 Google 账号登录 →</a>
+          <p className="mt-4 text-sm">
+            收到过专属链接的朋友：重新点一次那个链接，这台设备就会记住你。
+          </p>
+        </div>
+        <h2 className="tk-h2">站长用口令</h2>
         {/* A real <form> so the mobile keyboard's go/enter key submits. */}
-        <form onSubmit={(e) => { e.preventDefault(); void setToken(tokenInput.trim()).then(() => load(tag, { fromSubmit: true })); }}>
-          <input className="mt-1 w-full rounded border p-2" type="password" value={tokenInput}
+        <form className="flex gap-2" onSubmit={(e) => { e.preventDefault(); void setToken(tokenInput.trim()).then(() => load(tag, { fromSubmit: true })); }}>
+          <input className="tk-input flex-1" type="password" value={tokenInput}
             onChange={(e) => setTokenInput(e.target.value)} placeholder="QUEUE_TOKEN" />
-          {tokenMsg ? <p className="mt-2 text-sm text-red-600">{tokenMsg}</p> : null}
-          {/* text-white! (important): globals.css's unlayered `button { color:inherit }`
-              beats layered Tailwind utilities, turning this black-on-black. */}
-          <button type="submit" className="mt-2 rounded bg-black px-4 py-2 text-white!">进入</button>
+          <button type="submit" className="tk-btn tk-btn-dark">进入</button>
         </form>
+        {tokenMsg ? <p className="mt-3 text-sm font-bold text-red-600">{tokenMsg}</p> : null}
       </main>
     );
   }
   if (error) {
     return (
-      <main className="mx-auto max-w-md p-8">
+      <main className="tk-page">
         <SiteNav current="queue" />
-        <p>{error}</p>
-        <button className="mt-4 rounded border px-4 py-2" onClick={() => void load(tag)}>重试</button>
+        <div className="tk-empty mt-8">
+          <p>{error}</p>
+          <button className="tk-btn mt-4" onClick={() => void load(tag)}>重试</button>
+        </div>
       </main>
     );
   }
-  if (loading || !round) return <main className="mx-auto max-w-lg p-6"><SiteNav current="queue" /><p>加载中…</p></main>;
+  if (loading || !round) return <main className="tk-page"><SiteNav current="queue" /><p className="tk-empty mt-8">加载中…</p></main>;
 
   const item = round.items[index];
   const done = !item;
   // Nothing to show and nothing voted: the pool (or this tag) is exhausted.
   // Offering "next round" here would just fetch the same emptiness forever.
   const empty = round.items.length === 0 && Object.keys(votes).length === 0;
+  const tally = (choice: string) => Object.values(votes).filter((v) => v === choice).length;
+  const art = item ? artFor(item) : null;
+  const when = item ? dateBlock(item.startDate) : null;
+  const whys = item ? (item.why ?? []).map(whyText).filter(Boolean) : [];
 
   return (
-    <main className="mx-auto max-w-lg p-6">
+    <main className="tk-page">
       <SiteNav current="queue" />
-      <header className="mb-4 flex flex-wrap items-center justify-between gap-2">
-        <h1 className="text-lg font-bold">探索队列{round.tag ? `｜${round.tag}` : ''}</h1>
-        <div className="flex gap-2">
-          <input className="w-24 rounded border p-1 text-sm" value={tag} placeholder="按 tag 开轮"
-            onChange={(e) => setTag(e.target.value)} />
-          <button className="rounded border px-2 text-sm" onClick={() => void load(tag)}>开专题轮</button>
-          <button className={`rounded border px-2 text-sm ${subs.length ? 'border-black font-bold' : ''}`}
-            onClick={() => setShowSubs((v) => !v)}>订阅{subs.length ? `(${subs.length})` : ''}</button>
-        </div>
-      </header>
+      <PageHead kicker={round.tag ? `DISCOVERY QUEUE · ${round.tag}` : 'DISCOVERY QUEUE'} title="探索" accent="队列" glyph="↗" />
+
+      <div className="tk-toolbar">
+        <input className="tk-input w-32" value={tag} placeholder="按 tag 开轮"
+          onChange={(e) => setTag(e.target.value)} />
+        <button className="tk-chip" onClick={() => void load(tag)}>开专题轮</button>
+        <button className={`tk-chip ${subs.length ? 'tk-chip-on' : ''}`}
+          onClick={() => setShowSubs((v) => !v)}>订阅{subs.length ? `（${subs.length}）` : ''}</button>
+      </div>
 
       {showSubs ? (
-        <section className="mb-4 rounded-lg border p-4">
+        <section className="tk-card mb-6 p-5">
           <p className="text-sm font-bold">订阅的 tag 会占每轮的大头，其余名额留给探索。改动从下一轮生效。</p>
           <p className="mt-3 flex flex-wrap gap-1.5">
             {TAG_VOCABULARY.map((t) => (
               <button key={t} onClick={() => toggleSub(t)}
-                className={`rounded-full border px-2.5 py-1 text-sm ${subs.includes(t) ? 'bg-black text-white!' : 'text-gray-600'}`}>
+                className={`tk-chip ${subs.includes(t) ? 'tk-chip-on' : ''}`}>
                 {t}
               </button>
             ))}
@@ -190,69 +196,77 @@ export default function QueuePage() {
       ) : null}
 
       {empty ? (
-        <section className="rounded-lg border p-6">
-          <h2 className="text-xl font-bold">{round.tag ? `「${round.tag}」暂时没有新东西` : '池子暂时空了'}</h2>
-          <p className="mt-2 text-sm text-gray-500">
+        <section className="tk-empty">
+          <h2 className="tk-title">{round.tag ? `「${round.tag}」暂时没有新东西` : '池子暂时空了'}</h2>
+          <p className="tk-mute mt-2 text-sm">
             {round.tag ? '没投过票的候选里没有带这个 tag 的。换个 tag，或清空 tag 回到综合轮。' : '所有候选都投过票了，等下次抓取。'}
           </p>
           {round.tag ? (
-            <button className="mt-4 rounded border px-4 py-2" onClick={() => { setTag(''); void load(''); }}>回到综合轮</button>
+            <button className="tk-btn mt-4" onClick={() => { setTag(''); void load(''); }}>回到综合轮</button>
           ) : null}
         </section>
       ) : done ? (
-        <section className="rounded-lg border p-6">
-          <h2 className="text-xl font-bold">本轮滑完了</h2>
-          <p className="mt-2 text-sm">
-            想去 {Object.values(votes).filter((v) => v === 'want').length} ·
-            可以 {Object.values(votes).filter((v) => v === 'ok').length} ·
-            不想去 {Object.values(votes).filter((v) => v === 'no').length}
+        <section className="tk-card tk-done">
+          <b aria-hidden="true">✓</b>
+          <h2 className="tk-title">本轮滑完了</h2>
+          <p className="tk-tally">
+            <span className="tk-stamp">想去 {tally('want')}</span>
+            <span className="tk-tag">可以 {tally('ok')}</span>
+            <span className="tk-tag">不想去 {tally('no')}</span>
           </p>
-          <div className="mt-4 flex flex-wrap items-center gap-3">
-            <button className="rounded bg-black px-4 py-2 text-white!" onClick={() => void load(tag)}>
-              开下一轮
-            </button>
-            <a className="text-sm underline" href="/wantlist">看想去清单 →</a>
+          <div className="flex flex-wrap items-center justify-center gap-4">
+            <button className="tk-btn tk-btn-dark" onClick={() => void load(tag)}>开下一轮 →</button>
+            <a className="tk-link text-sm" href="/wantlist">看想去清单</a>
           </div>
         </section>
       ) : (
-        <section className="rounded-lg border p-6">
-          <p className="text-xs text-gray-500">
-            {index + 1} / {round.items.length} · {PICKED_LABEL[item.pickedFor] ?? item.pickedFor}
-            {(item.popularity ?? 0) >= 10 ? ' · 口碑热' : ''}
-          </p>
-          {item.pickedFor === 'counter' && item.counterNote ? (
-            <p className="mt-2 rounded bg-gray-100 p-2 text-sm">
-              这类你多半不想去。但是——有 {item.counterNote.popularity} 个人想看或看过，
-              是同类 {item.counterNote.familySize} 条里最多的。这一条投「不想去」不会影响以后的推荐。
-            </p>
-          ) : null}
-          {(item.why ?? []).map(whyText).filter(Boolean).length ? (
-            <p className="mt-1 text-sm">{(item.why ?? []).map(whyText).filter(Boolean).join(' · ')}</p>
-          ) : null}
-          <h2 className="mt-2 text-xl font-bold">{item.titleZh ?? item.title}</h2>
-          {item.titleZh ? <p className="text-sm text-gray-500">{item.title}</p> : null}
-          <p className="mt-2 text-sm">
-            {item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}
-            {item.place ? ` · ${item.place}` : ''}{item.price ? ` · ${item.price}` : ''}
-          </p>
-          <p className="mt-2 flex flex-wrap gap-1">
-            {item.tags.map((t) => (
-              <span key={t} className={`rounded-full border px-2 py-0.5 text-xs ${round.likedTags.includes(t) ? 'border-black font-bold' : 'text-gray-500'}`}>
-                {t}{round.likedTags.includes(t) ? ' ♥' : ''}
-              </span>
-            ))}
-          </p>
-          {item.sourceUrl ? (
-            <a className="mt-2 inline-block text-sm underline" href={item.sourceUrl} target="_blank" rel="noreferrer">
-              去主办方页面看看 ↗
-            </a>
-          ) : null}
-          <div className="mt-6 grid grid-cols-3 gap-2">
-            <button className="rounded border py-3" onClick={() => void vote(item, 'no')}>不想去</button>
-            <button className="rounded border py-3" onClick={() => void vote(item, 'ok')}>可以</button>
-            <button className="rounded bg-black py-3 text-white!" onClick={() => void vote(item, 'want')}>想去！</button>
+        <>
+          <div className="tk-progress" role="img" aria-label={`第 ${index + 1} 张，共 ${round.items.length} 张`}>
+            {round.items.map((entry, i) => <i key={entry.id} className={i < index ? 'done' : i === index ? 'now' : ''} />)}
           </div>
-        </section>
+          <article className="event-card tk-queue-card">
+            <div className="event-art" style={{ background: art!.color }}>
+              {when ? <div className="date-block"><b>{when.date}</b><span>{when.dow}</span></div> : null}
+              <span className="art-word">{index + 1}<br />/ {round.items.length}</span>
+              <span className="art-icon" aria-hidden="true">{art!.symbol}</span>
+            </div>
+            <div className="event-body">
+              <span className="vibe">{PICKED_LABEL[item.pickedFor] ?? item.pickedFor}</span>
+              {(item.popularity ?? 0) >= 10 ? <span className="tk-stamp tk-stamp-red ml-2">口碑热</span> : null}
+              {item.pickedFor === 'counter' && item.counterNote ? (
+                <p className="tk-note tk-note-hot mt-3 text-sm">
+                  这类你多半不想去。但是——有 {item.counterNote.popularity} 个人想看或看过，
+                  是同类 {item.counterNote.familySize} 条里最多的。这一条投「不想去」不会影响以后的推荐。
+                </p>
+              ) : null}
+              {whys.length ? <p className="tk-why">{whys.join(' · ')}</p> : null}
+              <h3 lang="ja">{item.titleZh ?? item.title}</h3>
+              {item.titleZh && item.titleZh !== item.title ? <p className="event-zh" lang="ja">{item.title}</p> : <p className="event-zh" />}
+              <dl>
+                <div><dt>时间</dt><dd>{item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}</dd></div>
+                {item.place ? <div><dt>地点</dt><dd>{item.place}</dd></div> : null}
+                {item.price ? <div><dt>费用</dt><dd>{item.price}</dd></div> : null}
+              </dl>
+              {item.tags.length ? (
+                <p className="mt-3 flex flex-wrap gap-1.5">
+                  {item.tags.map((t) => (
+                    <span key={t} className={`tk-tag ${round.likedTags.includes(t) ? 'tk-tag-on' : ''}`}>
+                      {t}{round.likedTags.includes(t) ? ' ♥' : ''}
+                    </span>
+                  ))}
+                </p>
+              ) : null}
+              {item.sourceUrl ? (
+                <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">去主办方页面看看 ↗</a>
+              ) : null}
+              <div className="tk-votes">
+                <button className="tk-vote" onClick={() => void vote(item, 'no')}>不想去</button>
+                <button className="tk-vote tk-vote-ok" onClick={() => void vote(item, 'ok')}>可以</button>
+                <button className="tk-vote tk-vote-want" onClick={() => void vote(item, 'want')}>想去！</button>
+              </div>
+            </div>
+          </article>
+        </>
       )}
     </main>
   );

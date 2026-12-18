@@ -2,8 +2,8 @@
 
 import { useMemo, useState } from "react";
 import eventData from "../../data/events.json";
-import styles from "./pool.module.css";
-import { SiteNav } from "../_components/site-nav";
+import { SiteNav, PageHead } from "../_components/site-nav";
+import { dateBlock } from "../../lib/card-art.mjs";
 
 type EventItem = {
   id: string;
@@ -15,6 +15,7 @@ type EventItem = {
   startDate: string;
   vibe: string;
   color: string;
+  symbol?: string;
   sourceUrl: string;
   why?: string;
   imageUrl?: string;
@@ -39,57 +40,65 @@ function changeLabel(changeType?: string) {
   return null;
 }
 
+// The same card as the home page's shortlist (app/page.tsx), so the full list
+// reads as "more of those", plus the two things only this page carries: the
+// editor's reason and the shop-change stamp.
 export default function EventPoolPage() {
   const [filter, setFilter] = useState<(typeof filters)[number]>("全部");
   const visible = useMemo(() => events.filter((event) => matches(event, filter)), [filter]);
 
   return (
-    <main className={styles.page}>
-      <SiteNav current="pool" className="mx-auto mb-6 max-w-[820px]" />
-      <header className={styles.hero}>
-        <a href="/" className={styles.back}>← 东京不无聊</a>
-        <p className={styles.eyebrow}>DISCOVERY POOL · TOKYO</p>
-        <h1>先告诉你，<br />为什么值得去。</h1>
-        <p>官方图片、编辑理由、店铺状态与原始出处放在同一张卡片里。喜欢以后，再找谁一起去。</p>
-      </header>
+    <main className="tk-page tk-page-wide">
+      <SiteNav current="pool" />
+      <PageHead kicker="DISCOVERY POOL · TOKYO" title="全部" accent="活动" count={events.length} glyph="●">
+        首页只挑了最热的几条，这里是全部。喜欢的，去探索队列里判断，会留进你的想去清单。
+      </PageHead>
 
-      <nav className={styles.filters} aria-label="活动筛选">
+      <div className="filters" aria-label="活动筛选">
         {filters.map((item) => (
-          <button key={item} className={filter === item ? styles.active : ""} onClick={() => setFilter(item)}>
+          <button key={item} className={filter === item ? "active" : ""} onClick={() => setFilter(item)}>
             {item}
           </button>
         ))}
-      </nav>
+      </div>
 
-      <section className={styles.grid} aria-live="polite">
+      {visible.length === 0 ? <div className="empty"><b>这格暂时空着。</b><span>换个筛选看看。</span></div> : null}
+      <section className="event-grid" aria-live="polite">
         {visible.map((event) => {
           const shopLabel = changeLabel(event.changeType);
+          const when = dateBlock(event.startDate);
           return (
-            <article className={styles.card} key={event.id}>
+            <article className="event-card" key={event.id}>
               <div
-                className={`${styles.art} ${event.imageUrl ? styles.hasImage : ""}`}
+                className="event-art"
                 style={{
                   backgroundColor: event.color,
                   backgroundImage: event.imageUrl
                     ? `linear-gradient(180deg, rgba(10,10,10,.06), rgba(10,10,10,.7)), url("${event.imageUrl}")`
                     : undefined,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
                 }}
               >
-                <span className={styles.date}>{event.startDate}</span>
-                <span className={styles.badge}>{shopLabel ?? event.vibe}</span>
+                {when ? <div className="date-block"><b>{when.date}</b><span>{when.dow}</span></div> : null}
+                <span className="art-word">TOKYO<br />ODDITY</span>
+                {event.imageUrl ? null : <span className="art-icon" aria-hidden="true">{event.symbol ?? "●"}</span>}
               </div>
-              <div className={styles.body}>
-                <h2 lang="ja">{event.title}</h2>
-                <p className={styles.zh}>{event.titleZh}</p>
-                {event.why && <p className={styles.why}><strong>值得去</strong>{event.why}</p>}
+              <div className="event-body">
+                <span className="vibe">{event.vibe}</span>
+                {shopLabel ? <span className="tk-stamp tk-stamp-red ml-2">{shopLabel}</span> : null}
+                <h3 lang="ja">{event.title}</h3>
+                <p className="event-zh">{event.titleZh !== event.title ? event.titleZh : ""}</p>
+                {event.why ? <p className="tk-note tk-note-hot mb-4 text-sm"><b className="tk-why-label">值得去</b>{event.why}</p> : null}
                 <dl>
                   <div><dt>地点</dt><dd>{event.place}</dd></div>
                   <div><dt>时间</dt><dd>{event.time}</dd></div>
                   <div><dt>费用</dt><dd>{event.price}</dd></div>
                 </dl>
-                <a href={event.sourceUrl} target="_blank" rel="noreferrer">
+                <a className="source-link" href={event.sourceUrl} target="_blank" rel="noreferrer">
                   {event.attribution ? `${event.attribution}报道` : "查看主办方页面"} ↗
                 </a>
+                <a className="queue-card-link" href="/queue">在探索队列里判断 ↗</a>
               </div>
             </article>
           );
