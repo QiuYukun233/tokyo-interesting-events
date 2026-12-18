@@ -111,3 +111,9 @@ ul.tk-list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 
 @media(max-width:520px){.tk-head h1{max-width:70%}.tk-shapes{transform:scale(.8);transform-origin:top right}.tk-votes{gap:8px}.tk-nav.tk-nav-strip{padding:10px 20px}}
 @media(prefers-reduced-motion:reduce){.tk-btn,.tk-chip,.tk-vote,.tk-pill{transition:none}}
+
+/* the full list: the home page's grid inside an inner-page shell */
+.tk-page-wide{max-width:1180px;padding:0 5vw 96px}
+.tk-page-wide .tk-head h1{max-width:none}
+.tk-why-label{display:block;margin-bottom:3px;font:800 10px/1.4 monospace;letter-spacing:.12em;color:var(--red)}
+@media(max-width:640px){.tk-page-wide{padding:0 20px 90px}}
