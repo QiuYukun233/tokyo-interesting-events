@@ -3,6 +3,7 @@
 import { useMemo, useState } from "react";
 import eventData from "../../data/events.json";
 import styles from "./pool.module.css";
+import { SiteNav } from "../_components/site-nav";
 
 type EventItem = {
   id: string;
@@ -44,6 +45,7 @@ export default function EventPoolPage() {
 
   return (
     <main className={styles.page}>
+      <SiteNav current="pool" className="mx-auto mb-6 max-w-[820px]" />
       <header className={styles.hero}>
         <a href="/" className={styles.back}>← 东京不无聊</a>
         <p className={styles.eyebrow}>DISCOVERY POOL · TOKYO</p>

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import annual from '../../data/annual.json';
 import { calendarMonths } from '../../lib/annual.mjs';
+import { SiteNav } from '../_components/site-nav';
 
 export const metadata: Metadata = { title: '年度日历｜东京有点意思' };
 // "This month" must be today's, not the build's.
@@ -27,9 +28,9 @@ export default function CalendarPage() {
   const months = (calendarMonths(annual, { months: 12 }) as Month[]).filter((m) => m.dated.length || m.undated.length);
   return (
     <main className="mx-auto max-w-lg p-6">
-      <header className="mb-4 flex items-center justify-between">
+      <SiteNav current="calendar" />
+      <header className="mb-4">
         <h1 className="text-lg font-bold">年度日历</h1>
-        <a className="rounded border px-2 py-1 text-sm" href="/queue">探索队列</a>
       </header>
       <p className="mb-6 text-sm text-gray-500">
         每年都办的行事和即卖会，手写的名单。日期以主办方页面为准；没公布的只写大概在哪个月。
