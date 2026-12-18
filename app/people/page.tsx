@@ -19,7 +19,7 @@ export default function PeoplePage() {
   const [created, setCreated] = useState<Created | null>(null);
   const [message, setMessage] = useState<string | null>(null);
 
-  const call = useCallback(async (method: 'GET' | 'POST' | 'DELETE', body?: object) => {
+  const call = useCallback(async (method: 'GET' | 'POST' | 'DELETE' | 'PATCH', body?: object) => {
     setMessage(null);
     try {
       const response = await fetch('/api/members', {
@@ -116,7 +116,23 @@ ${url}`);
         ))}
       </ul>
       {revoked.length ? (
-        <p className="mt-6 text-xs text-gray-500">已停用：{revoked.map((m) => m.name).join('、')}（他们的记录还留着，链接不能用了）</p>
+        <section className="mt-6">
+          <h2 className="text-xs font-bold text-gray-500">已停用（{revoked.length}）</h2>
+          <p className="mt-1 text-xs text-gray-500">记录都还留着。恢复后，专属链接照旧能用，Google 账号可以重新登录。</p>
+          <ul className="mt-2 space-y-2">
+            {revoked.map((m) => (
+              <li key={m.id} className="flex items-center justify-between rounded-lg border border-dashed p-3 text-sm text-gray-500">
+                <span className="min-w-0">
+                  {m.name}
+                  <span className="ml-2 text-xs">
+                    {(m.revokedAt ?? '').slice(0, 10)} 停用 · {m.via === 'google' ? `Google${m.email ? ` ${m.email}` : ''}` : '专属链接'}
+                  </span>
+                </span>
+                <button className="shrink-0 text-xs underline" onClick={() => void call('PATCH', { id: m.id })}>恢复</button>
+              </li>
+            ))}
+          </ul>
+        </section>
       ) : null}
     </main>
   );

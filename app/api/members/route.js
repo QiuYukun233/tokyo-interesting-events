@@ -1,7 +1,7 @@
 import { sessionFor, ownerOnly, errorResponse } from '../_client.js';
-import { createMember, memberList, revokeMember } from '../../../lib/cloud-api.mjs';
+import { createMember, memberList, revokeMember, restoreMember } from '../../../lib/cloud-api.mjs';
 
-// Owner only. Members are added and revoked here; nothing is ever deleted.
+// Owner only. Members are added, revoked and restored here; nothing is ever deleted.
 
 export async function GET(request) {
   const session = await sessionFor(request);
@@ -25,6 +25,24 @@ export async function POST(request) {
     if (refused) return refused;
     const created = await createMember(raw, { name: body.name });
     return Response.json({ created, members: await memberList(raw) });
+  } catch (error) {
+    return errorResponse(error);
+  } finally {
+    raw.close();
+  }
+}
+
+/** Undo a revoke. */
+export async function PATCH(request) {
+  const session = await sessionFor(request);
+  if (session.denied) return session.denied;
+  const body = await request.json().catch(() => ({}));
+  const { raw } = session;
+  try {
+    const refused = ownerOnly(session);
+    if (refused) return refused;
+    await restoreMember(raw, body.id);
+    return Response.json({ members: await memberList(raw) });
   } catch (error) {
     return errorResponse(error);
   } finally {
