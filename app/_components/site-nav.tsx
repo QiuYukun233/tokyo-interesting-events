@@ -76,7 +76,7 @@ export function SiteNav({ current, strip = false, className = '' }: { current?: 
  * word gets the red-on-acid treatment, and the circle-and-triangle pair that
  * the home page's stamp started.
  */
-export function PageHead({ kicker, title, accent, count, glyph = '↗', children }: {
+export function PageHead({ kicker, title, accent, count, glyph = '↗︎', children }: {
   kicker: string; title: string; accent?: string; count?: number | null; glyph?: string; children?: ReactNode;
 }) {
   return (

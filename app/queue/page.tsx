@@ -4,12 +4,14 @@ import { useCallback, useEffect, useState } from 'react';
 import { TAG_VOCABULARY } from '../../lib/tag-vocabulary.mjs';
 import { SiteNav, PageHead } from '../_components/site-nav';
 import { artFor, dateBlock } from '../../lib/card-art.mjs';
+import { blurbOf } from '../../lib/blurb.mjs';
 
 type Why = { code: string; name?: string; days?: number; span?: number; tags?: string[] };
 type Item = {
   id: string; title: string; titleZh: string | null; place: string | null;
   time: string | null; price: string | null; startDate: string; endDate: string | null;
   sourceUrl: string | null; changeType: string | null; popularity: number | null;
+  summary?: string | null; description?: string | null;
   tags: string[]; pickedFor: string; score: number;
   counterNote?: { popularity: number; familySize: number };
   why?: Why[];
@@ -167,11 +169,12 @@ export default function QueuePage() {
   const art = item ? artFor(item) : null;
   const when = item ? dateBlock(item.startDate) : null;
   const whys = item ? (item.why ?? []).map(whyText).filter(Boolean) : [];
+  const blurb = item ? blurbOf(item) : null;
 
   return (
     <main className="tk-page">
       <SiteNav current="queue" />
-      <PageHead kicker={round.tag ? `DISCOVERY QUEUE · ${round.tag}` : 'DISCOVERY QUEUE'} title="探索" accent="队列" glyph="↗" />
+      <PageHead kicker={round.tag ? `DISCOVERY QUEUE · ${round.tag}` : 'DISCOVERY QUEUE'} title="探索" accent="队列" glyph="↗︎" />
 
       <div className="tk-toolbar">
         <input className="tk-input w-32" value={tag} placeholder="按 tag 开轮"
@@ -242,6 +245,7 @@ export default function QueuePage() {
               {whys.length ? <p className="tk-why">{whys.join(' · ')}</p> : null}
               <h3 lang="ja">{item.titleZh ?? item.title}</h3>
               {item.titleZh && item.titleZh !== item.title ? <p className="event-zh" lang="ja">{item.title}</p> : <p className="event-zh" />}
+              {blurb ? <p className="event-blurb">{blurb}</p> : null}
               <dl>
                 <div><dt>时间</dt><dd>{item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}</dd></div>
                 {item.place ? <div><dt>地点</dt><dd>{item.place}</dd></div> : null}
@@ -251,13 +255,13 @@ export default function QueuePage() {
                 <p className="mt-3 flex flex-wrap gap-1.5">
                   {item.tags.map((t) => (
                     <span key={t} className={`tk-tag ${round.likedTags.includes(t) ? 'tk-tag-on' : ''}`}>
-                      {t}{round.likedTags.includes(t) ? ' ♥' : ''}
+                      {t}{round.likedTags.includes(t) ? ' ♥︎' : ''}
                     </span>
                   ))}
                 </p>
               ) : null}
               {item.sourceUrl ? (
-                <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">去主办方页面看看 ↗</a>
+                <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">去主办方页面看看 ↗︎</a>
               ) : null}
               <div className="tk-votes">
                 <button className="tk-vote" onClick={() => void vote(item, 'no')}>不想去</button>

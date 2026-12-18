@@ -16,6 +16,7 @@
 import { writeFile, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { listCandidates, openPool, poolSummary } from '../lib/pool-db.mjs';
+import { blurbOf } from '../lib/blurb.mjs';
 import { OBJECT_TYPES, OBJECT_TYPE_LABELS } from '../lib/object-type.mjs';
 
 const ROOT = new URL('../', import.meta.url);
@@ -35,9 +36,16 @@ const SITE_FIELDS = [
   'why', 'changeType', 'attribution', 'imageUrl', 'objectType', 'popularity',
 ];
 
-const forSite = (row) => Object.fromEntries(
-  SITE_FIELDS.filter((field) => row[field] !== null && row[field] !== undefined).map((field) => [field, row[field]]),
-);
+// `blurb` is the card's one-line description: the written summary, else the
+// opening of the organiser's own text (lib/blurb.mjs). Computed here so the
+// site bundle does not carry every full description.
+const forSite = (row) => {
+  const site = Object.fromEntries(
+    SITE_FIELDS.filter((field) => row[field] !== null && row[field] !== undefined).map((field) => [field, row[field]]),
+  );
+  const blurb = blurbOf(row);
+  return blurb ? { ...site, blurb } : site;
+};
 
 const readJson = (url, fallback) => readFile(url, 'utf8').then(JSON.parse).catch((error) => {
   if (error.code === 'ENOENT') return fallback;

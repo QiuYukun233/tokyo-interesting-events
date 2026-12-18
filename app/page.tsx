@@ -6,7 +6,7 @@ import { SiteNav } from './_components/site-nav';
 
 // popularity is optional in the contract, so it vanishes from the inferred JSON
 // type whenever no published event happens to carry it; declare it explicitly.
-type EventItem = (typeof eventData.events)[number] & { popularity?: number };
+type EventItem = (typeof eventData.events)[number] & { popularity?: number; blurb?: string };
 // Vibe chips are derived from the data, not listed by hand: when the sources
 // started carrying performances a fourth vibe appeared and its events had no
 // filter to reach them.
@@ -49,22 +49,22 @@ export default function Home() {
   // eslint-disable-next-line react-hooks/set-state-in-effect
   useEffect(() => { setToday(tokyoToday()); }, []);
   const visible = useMemo(
-    () => eventData.events.filter((event) => matchesDate(event, filter)).sort(byHeat(today)).slice(0, HOME_PICKS),
+    () => (eventData.events as EventItem[]).filter((event) => matchesDate(event, filter)).sort(byHeat(today)).slice(0, HOME_PICKS),
     [filter, today]);
 
   return (
     <main>
       <nav className="nav">
         <a className="brand" href="#top" aria-label="东京有点意思首页"><span className="brand-mark">东</span><span>东京有点意思</span></a>
-        <div className="nav-links"><a href="#events">找活动</a><a href="#about">这是什么</a><a className="submit-button" href="/queue">开始探索 ↗</a></div>
+        <div className="nav-links"><a href="#events">找活动</a><a href="#about">这是什么</a><a className="submit-button" href="/queue">开始探索 ↗︎</a></div>
       </nav>
       <SiteNav current="home" strip />
       <section className="hero" id="top">
         <p className="eyebrow"><span /> TOKYO, BUT LESS BORING</p>
         <h1>别再说东京<br />没有<span>意思</span>。</h1>
-        <div className="hero-copy"><p>每天捞出那些不太好搜、但值得出门的活动。</p><div className="hero-actions"><a href="/queue">开始一轮探索 ↗</a><a href="/wantlist">查看想去清单</a><a href="/calendar">年度日历</a></div></div>
+        <div className="hero-copy"><p>每天捞出那些不太好搜、但值得出门的活动。</p><div className="hero-actions"><a href="/queue">开始一轮探索 ↗︎</a><a href="/wantlist">查看想去清单</a><a href="/calendar">年度日历</a></div></div>
         <a className="scroll-cue" href="#events">本周有什么 <span>↓</span></a>
-        <div className="hero-stamp" aria-hidden="true">見つける<br /><b>↗</b></div>
+        <div className="hero-stamp" aria-hidden="true">見つける<br /><b>↗︎</b></div>
       </section>
       <section className="ticker" aria-label="站点特点"><div>ONE GOOD PLAN <b>✦</b> 先找到一件值得出门的事 <b>✦</b> UPDATED EVERY DAY <b>✦</b> ONE GOOD PLAN</div></section>
       <section className="events-section" id="events">
@@ -78,7 +78,7 @@ export default function Home() {
               <div className="event-art" style={{ background: event.color }}>
                 <div className="date-block"><b>{meta.date}</b><span>{meta.dow}</span></div><span className="art-word">TOKYO<br />ODDITY</span><span className="art-icon">{event.symbol}</span>
               </div>
-              <div className="event-body"><span className="vibe">{event.vibe}</span><h3 lang="ja">{event.title}</h3><p className="event-zh">{event.titleZh}</p><dl><div><dt>地点</dt><dd>{event.place}</dd></div><div><dt>时间</dt><dd>{event.time}</dd></div><div><dt>费用</dt><dd>{event.price}</dd></div></dl><a className="source-link" href={event.sourceUrl} target="_blank" rel="noreferrer">查看主办方页面 ↗</a><a className="queue-card-link" href="/queue">在探索队列里判断 ↗</a></div>
+              <div className="event-body"><span className="vibe">{event.vibe}</span><h3 lang="ja">{event.title}</h3><p className="event-zh">{event.titleZh !== event.title ? event.titleZh : ''}</p>{event.blurb ? <p className="event-blurb">{event.blurb}</p> : null}<dl><div><dt>地点</dt><dd>{event.place}</dd></div><div><dt>时间</dt><dd>{event.time}</dd></div><div><dt>费用</dt><dd>{event.price}</dd></div></dl><a className="source-link" href={event.sourceUrl} target="_blank" rel="noreferrer">查看主办方页面 ↗︎</a><a className="queue-card-link" href="/queue">在探索队列里判断 ↗︎</a></div>
             </article>;
           })}
         </div>

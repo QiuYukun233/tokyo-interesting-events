@@ -34,6 +34,7 @@ npm run collect-mdms-mania   # マダミスマニア 东京剧本杀店（place 
 npm run collect-annual       # 手写年度日历 data/annual.json → 开始前 45 天写进池子（--dry-run 只看不写；不联网，手动跑）
 npm run collect-prtimes      # PR TIMES 新闻稿，按 data/watchlist.json 关注名单过滤（--dry-run 只看不写；每日任务里是非致命步骤）
 npm run tag-candidates       # 廉价模型批量打 tag（--dry-run 预览 / --retag 整批重打）
+npm run summarize-candidates # 廉价模型写卡片上的一句话中文简介（--dry-run / --limit N / --rewrite）
 npm run push-cloud           # 候选+分数单向上行 Turso（--dry-run 只报数量）
 npm run dev                  # 本地站点
 npm run build                # 构建
@@ -85,11 +86,12 @@ npm run update-events
 npm run apply-gate     → lib/gate.mjs 对 pending 应用规则，写 decisions（decidedBy: rule:…）
 npm run review         → 本地后台，人工写 decisions（decidedBy: human）
 npm run tag-candidates → 廉价模型打 tag，只写 tags 表（taggedBy: ai:…）
+npm run summarize-candidates → 廉价模型写一句话简介，只写 summaries 表（writtenBy: ai:…）
 npm run push-cloud     → Turso 镜像（事实合格集合 + score + tags；votes/rounds 只在云端）
 npm run export-site    → data/events.json（只含 published）+ data/backstage.json（整池，分类）
 ```
 
-**最要紧的一条规矩：抓取只写 `candidates`，判决只写 `decisions`，打 tag 只写 `tags`。**
+**最要紧的一条规矩：抓取只写 `candidates`，判决只写 `decisions`，打 tag 只写 `tags`，简介只写 `summaries`。**
 没有判决行的候选就是 pending，所以重抓永远不会撤销任何人的决定，
 也没有任何抓取代码路径能让东西上前台。见 `docs/决策记录/0003-候选池与后台.md`。
 
