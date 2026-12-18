@@ -121,3 +121,9 @@ ul.tk-list{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 /* the one line under a card's title that says what the thing is */
 .event-blurb{margin:0 0 14px;font-size:13px;line-height:1.65;font-weight:600}
 .event-zh:empty{margin:0 0 12px}
+
+/* Phones draw the north-east arrow and the heart suit as colour emoji (a blue arrow tile, a red heart)
+   unless told otherwise. Every use in app/ carries U+FE0E, the "text, please"
+   selector (lib/text-glyphs.test.mjs checks); this is the same request in CSS
+   for browsers that honour it. */
+body{font-variant-emoji:text}

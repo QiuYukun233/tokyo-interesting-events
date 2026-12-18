@@ -22,7 +22,7 @@ const weekday = (date: string) => dateBlock(date)?.dow ?? '';
 
 function Name({ entry }: { entry: Entry }) {
   return entry.url
-    ? <a className="tk-link" href={entry.url} target="_blank" rel="noreferrer">{entry.name} ↗</a>
+    ? <a className="tk-link" href={entry.url} target="_blank" rel="noreferrer">{entry.name} ↗︎</a>
     : <span className="font-bold">{entry.name}</span>;
 }
 

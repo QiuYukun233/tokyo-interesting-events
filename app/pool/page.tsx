@@ -98,9 +98,9 @@ export default function EventPoolPage() {
                   <div><dt>费用</dt><dd>{event.price}</dd></div>
                 </dl>
                 <a className="source-link" href={event.sourceUrl} target="_blank" rel="noreferrer">
-                  {event.attribution ? `${event.attribution}报道` : "查看主办方页面"} ↗
+                  {event.attribution ? `${event.attribution}报道` : "查看主办方页面"} ↗︎
                 </a>
-                <a className="queue-card-link" href="/queue">在探索队列里判断 ↗</a>
+                <a className="queue-card-link" href="/queue">在探索队列里判断 ↗︎</a>
               </div>
             </article>
           );

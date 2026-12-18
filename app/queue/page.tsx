@@ -174,7 +174,7 @@ export default function QueuePage() {
   return (
     <main className="tk-page">
       <SiteNav current="queue" />
-      <PageHead kicker={round.tag ? `DISCOVERY QUEUE · ${round.tag}` : 'DISCOVERY QUEUE'} title="探索" accent="队列" glyph="↗" />
+      <PageHead kicker={round.tag ? `DISCOVERY QUEUE · ${round.tag}` : 'DISCOVERY QUEUE'} title="探索" accent="队列" glyph="↗︎" />
 
       <div className="tk-toolbar">
         <input className="tk-input w-32" value={tag} placeholder="按 tag 开轮"
@@ -255,13 +255,13 @@ export default function QueuePage() {
                 <p className="mt-3 flex flex-wrap gap-1.5">
                   {item.tags.map((t) => (
                     <span key={t} className={`tk-tag ${round.likedTags.includes(t) ? 'tk-tag-on' : ''}`}>
-                      {t}{round.likedTags.includes(t) ? ' ♥' : ''}
+                      {t}{round.likedTags.includes(t) ? ' ♥︎' : ''}
                     </span>
                   ))}
                 </p>
               ) : null}
               {item.sourceUrl ? (
-                <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">去主办方页面看看 ↗</a>
+                <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">去主办方页面看看 ↗︎</a>
               ) : null}
               <div className="tk-votes">
                 <button className="tk-vote" onClick={() => void vote(item, 'no')}>不想去</button>

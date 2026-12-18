@@ -173,7 +173,7 @@ ${url}`);
   return (
     <main className="tk-page">
       <SiteNav current="wantlist" />
-      <PageHead kicker="THE ONES YOU PICKED" title="想去" accent="清单" count={upcoming.length} glyph="♥" />
+      <PageHead kicker="THE ONES YOU PICKED" title="想去" accent="清单" count={upcoming.length} glyph="♥︎" />
       {toAsk.length ? (
         <section className="mb-10">
           <h2 className="tk-h2">已经结束的（{toAsk.length}）· 点一下就行</h2>
@@ -223,7 +223,7 @@ ${url}`);
                     {item.invite ? '再发一次链接' : '问朋友 →'}
                   </button>
                   {item.sourceUrl ? (
-                    <a className="tk-link text-xs" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗</a>
+                    <a className="tk-link text-xs" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗︎</a>
                   ) : null}
                 </p>
                 {shareMsg[item.id] ? <p className="tk-mute mt-2 text-xs">{shareMsg[item.id]}</p> : null}

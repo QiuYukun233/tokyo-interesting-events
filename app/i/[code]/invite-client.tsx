@@ -146,7 +146,7 @@ export default function InviteClient({ code }: { code: string }) {
             <p className="mt-3 flex flex-wrap gap-1.5">{item.tags.map((t) => <span key={t} className="tk-tag">{t}</span>)}</p>
           ) : null}
           {item.sourceUrl ? (
-            <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗</a>
+            <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗︎</a>
           ) : null}
         </div>
       </article>
