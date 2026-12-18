@@ -10,7 +10,7 @@ type Match = 'both_want' | 'can_go' | 'both_ok' | 'no_match' | null;
 type View = {
   item: {
     title: string; titleZh: string | null; place: string | null; time: string | null; price: string | null;
-    startDate: string; endDate: string | null; sourceUrl: string | null; tags: string[];
+    startDate: string; endDate: string | null; sourceUrl: string | null; tags: string[]; blurb?: string | null;
   };
   replyCount: number;
   me: { name: string; vote: Vote; reason?: string | null } | null;
@@ -136,6 +136,7 @@ export default function InviteClient({ code }: { code: string }) {
         <div className="event-body">
           <h1 className="tk-title" lang="ja">{item.titleZh ?? item.title}</h1>
           {item.titleZh && item.titleZh !== item.title ? <p className="event-zh" lang="ja">{item.title}</p> : <p className="event-zh" />}
+          {item.blurb ? <p className="event-blurb">{item.blurb}</p> : null}
           <dl>
             <div><dt>时间</dt><dd>{item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}</dd></div>
             {item.place ? <div><dt>地点</dt><dd>{item.place}</dd></div> : null}

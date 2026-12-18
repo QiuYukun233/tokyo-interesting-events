@@ -18,6 +18,7 @@ type EventItem = {
   symbol?: string;
   sourceUrl: string;
   why?: string;
+  blurb?: string;
   imageUrl?: string;
   changeType?: "opening" | "closing" | "new-format" | string;
   attribution?: string;
@@ -89,6 +90,7 @@ export default function EventPoolPage() {
                 {shopLabel ? <span className="tk-stamp tk-stamp-red ml-2">{shopLabel}</span> : null}
                 <h3 lang="ja">{event.title}</h3>
                 <p className="event-zh">{event.titleZh !== event.title ? event.titleZh : ""}</p>
+                {event.blurb ? <p className="event-blurb">{event.blurb}</p> : null}
                 {event.why ? <p className="tk-note tk-note-hot mb-4 text-sm"><b className="tk-why-label">值得去</b>{event.why}</p> : null}
                 <dl>
                   <div><dt>地点</dt><dd>{event.place}</dd></div>

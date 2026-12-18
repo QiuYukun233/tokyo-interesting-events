@@ -19,6 +19,7 @@
     "seed-pool": "node scripts/seed-pool.mjs",
     "apply-gate": "node scripts/apply-gate.mjs",
     "tag-candidates": "node scripts/tag-candidates.mjs",
+    "summarize-candidates": "node scripts/summarize-candidates.mjs",
     "push-cloud": "node scripts/push-cloud.mjs",
     "collect-infra-tourism": "node scripts/collect-infra-tourism.mjs",
     "collect-prtimes": "node scripts/collect-prtimes.mjs",

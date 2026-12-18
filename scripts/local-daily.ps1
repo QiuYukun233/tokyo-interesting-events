@@ -63,6 +63,12 @@ try {
   if ($LASTEXITCODE -ne 0) { Write-Warning "collect-mdms-mania failed (exit $LASTEXITCODE); continuing" }
   Step 'apply-gate' { npm run apply-gate }
   if (Test-Path (Join-Path $WorkDir '.env.local')) { Step 'tag-candidates' { npm run tag-candidates } }
+  # One-line card summaries: nice to have, never a reason to stop the run.
+  if (Test-Path (Join-Path $WorkDir '.env.local')) {
+    Write-Host '== summarize-candidates'
+    npm run summarize-candidates
+    if ($LASTEXITCODE -ne 0) { Write-Warning "summarize-candidates failed (exit $LASTEXITCODE); continuing" }
+  }
   Step 'export-site' { npm run export-site }
   Step 'build' { npm run build }
 

@@ -3,6 +3,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { SiteNav, NeedToken, PageHead } from '../_components/site-nav';
 import { artFor, dateBlock } from '../../lib/card-art.mjs';
+import { blurbOf } from '../../lib/blurb.mjs';
 
 type Outcome = 'loved' | 'fine' | 'meh' | 'missed';
 type MissedWhy = 'time' | 'company' | 'money' | 'forgot' | 'lost_interest';
@@ -12,6 +13,7 @@ type WantItem = {
   id: string; title: string; titleZh: string | null; place: string | null;
   price: string | null; startDate: string; endDate: string | null;
   sourceUrl: string | null; tags: string[]; votedAt: string | null;
+  summary?: string | null; description?: string | null;
   ended: boolean; visit: Visit | null; alsoWant?: string[];
   invite: { code: string; replies: { name: string; vote: 'want' | 'ok' | 'no'; reason?: string | null }[] } | null;
 };
@@ -207,6 +209,7 @@ ${url}`);
               <div className="min-w-0">
                 {urgent ? <span className="tk-stamp tk-stamp-red mb-2">还剩 {left} 天</span> : null}
                 <p className="text-lg leading-snug font-black tracking-tight">{item.titleZh ?? item.title}</p>
+                {blurbOf(item) ? <p className="event-blurb mt-1">{blurbOf(item)}</p> : null}
                 <p className="mt-1 text-sm">
                   {item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}
                   {item.place ? ` · ${item.place}` : ''}{item.price ? ` · ${item.price}` : ''}

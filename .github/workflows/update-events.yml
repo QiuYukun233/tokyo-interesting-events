@@ -49,6 +49,11 @@ jobs:
       - name: Tag new candidates
         if: ${{ env.ANTHROPIC_BASE_URL != '' && env.ANTHROPIC_API_KEY != '' }}
         run: npm run tag-candidates
+      # One-line card summaries: same model channel as tagging, never fatal.
+      - name: Summarise new candidates
+        if: ${{ env.ANTHROPIC_BASE_URL != '' && env.ANTHROPIC_API_KEY != '' }}
+        continue-on-error: true
+        run: npm run summarize-candidates
       - name: Skip candidate tagging (secrets not configured)
         if: ${{ env.ANTHROPIC_BASE_URL == '' || env.ANTHROPIC_API_KEY == '' }}
         run: |
