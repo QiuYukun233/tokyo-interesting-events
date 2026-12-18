@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { SiteNav } from '../_components/site-nav';
+import { SiteNav, PageHead } from '../_components/site-nav';
 
 type GoogleId = {
   initialize(options: { client_id: string; callback: (response: { credential?: string }) => void }): void;
@@ -57,37 +57,41 @@ export default function LoginClient({ clientId }: { clientId: string | null }) {
 
   if (welcome) {
     return (
-      <main className="mx-auto max-w-lg p-6">
+      <main className="tk-page">
         <SiteNav />
-        <h1 className="text-lg font-bold">{welcome.name}，欢迎</h1>
-        <p className="mt-3 text-sm">
+        <PageHead kicker="WELCOME" title={`${welcome.name}，`} accent="欢迎" glyph="✦">
           这是一个东京活动的探索队列：每轮十几张卡片，逐张选「想去 / 可以 / 不想去」。选得越多，推给你的越准。
-        </p>
-        <p className="mt-2 text-sm text-gray-500">
-          你选了「想去」的活动，同样想去的人会看到你的名字；其他选择和你写的话别人看不到。
-        </p>
-        <a className="mt-5 inline-block rounded border px-4 py-2 font-bold" href="/queue">开始第一轮 →</a>
+        </PageHead>
+        <div className="tk-card p-5">
+          <p className="text-sm">
+            你选了「想去」的活动，同样想去的人会看到你的名字；其他选择和你写的话别人看不到。
+          </p>
+          <a className="tk-btn tk-btn-dark mt-5" href="/queue">开始第一轮 →</a>
+        </div>
       </main>
     );
   }
 
   return (
-    <main className="mx-auto max-w-lg p-6">
+    <main className="tk-page">
       <SiteNav current="login" />
-      <h1 className="text-lg font-bold">登录</h1>
-      {clientId ? (
-        <>
-          <p className="mt-2 text-sm">用 Google 账号登录，就有你自己的探索队列和想去清单。</p>
-          <div ref={button} className="mt-4 min-h-11" />
-          <p className="mt-4 text-xs text-gray-500">
-            只用来确认你是谁：站点会记下你的 Google 名字和邮箱。名字会显示给同样想去某个活动的人，邮箱只有站长看得到。
-          </p>
-        </>
-      ) : (
-        <p className="mt-2 text-sm">站点还没开通 Google 登录。</p>
-      )}
-      {message ? <p className="mt-3 text-sm text-red-600">{message}</p> : null}
-      <p className="mt-6 text-xs text-gray-500">
+      <PageHead kicker="SIGN IN" title="登" accent="录" glyph="→">
+        用 Google 账号登录，就有你自己的探索队列和想去清单。
+      </PageHead>
+      <div className="tk-card p-5">
+        {clientId ? (
+          <>
+            <div ref={button} className="min-h-11" />
+            <p className="tk-mute mt-4 text-xs">
+              只用来确认你是谁：站点会记下你的 Google 名字和邮箱。名字会显示给同样想去某个活动的人，邮箱只有站长看得到。
+            </p>
+          </>
+        ) : (
+          <p className="text-sm font-bold">站点还没开通 Google 登录。</p>
+        )}
+        {message ? <p className="mt-3 text-sm font-bold text-red-600">{message}</p> : null}
+      </div>
+      <p className="tk-mute mt-6 text-xs">
         收到过专属链接的朋友：重新点一次那个链接就行，不用在这里登录。
       </p>
     </main>

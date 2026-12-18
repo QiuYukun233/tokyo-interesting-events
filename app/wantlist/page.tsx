@@ -1,7 +1,8 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { SiteNav, NeedToken } from '../_components/site-nav';
+import { SiteNav, NeedToken, PageHead } from '../_components/site-nav';
+import { artFor, dateBlock } from '../../lib/card-art.mjs';
 
 type Outcome = 'loved' | 'fine' | 'meh' | 'missed';
 type MissedWhy = 'time' | 'company' | 'money' | 'forgot' | 'lost_interest';
@@ -121,11 +122,11 @@ ${url}`);
 
   function followUp(item: WantItem) {
     return (
-      <div className="mt-3 rounded bg-gray-50 p-3">
-        <p className="text-sm font-bold">去了吗？</p>
+      <div className="tk-note mt-3">
+        <p className="text-sm font-black">去了吗？</p>
         <p className="mt-2 flex flex-wrap gap-2">
           {OUTCOMES.map((o) => (
-            <button key={o.value} className="rounded border bg-white px-2 py-1 text-sm"
+            <button key={o.value} className="tk-chip bg-white"
               onClick={() => (o.value === 'missed' ? setAskingWhy(item.id) : void answer(item, o.value))}>
               {o.label}
             </button>
@@ -133,16 +134,16 @@ ${url}`);
         </p>
         {askingWhy === item.id ? (
           <p className="mt-2 flex flex-wrap gap-2 text-sm">
-            <span className="py-1 text-gray-500">因为</span>
+            <span className="tk-mute py-1">因为</span>
             {MISSED.map((m) => (
-              <button key={m.value} className="rounded border bg-white px-2 py-1" onClick={() => void answer(item, 'missed', m.value)}>
+              <button key={m.value} className="tk-chip bg-white" onClick={() => void answer(item, 'missed', m.value)}>
                 {m.label}
               </button>
             ))}
-            <button className="px-2 py-1 text-gray-500 underline" onClick={() => void answer(item, 'missed')}>不说了</button>
+            <button className="tk-mute px-2 py-1 underline" onClick={() => void answer(item, 'missed')}>不说了</button>
           </p>
         ) : null}
-        <input className="mt-2 w-full rounded border px-2 py-1 text-sm" maxLength={80} placeholder="想补一句的话（可不填，先写再点上面）"
+        <input className="tk-input mt-3 w-full" maxLength={80} placeholder="想补一句的话（可不填，先写再点上面）"
           value={notes[item.id] ?? ''} onChange={(e) => setNotes((prev) => ({ ...prev, [item.id]: e.target.value }))} />
         {visitMsg[item.id] ? <p className="mt-1 text-xs text-red-600">{visitMsg[item.id]}</p> : null}
       </div>
@@ -152,32 +153,32 @@ ${url}`);
   if (denied) return <NeedToken current="wantlist" />;
   if (error) {
     return (
-      <main className="mx-auto max-w-md p-8">
+      <main className="tk-page">
         <SiteNav current="wantlist" />
-        <p>{error}</p>
-        <button className="mt-4 rounded border px-4 py-2" onClick={() => void load()}>重试</button>
+        <div className="tk-empty mt-8">
+          <p>{error}</p>
+          <button className="tk-btn mt-4" onClick={() => void load()}>重试</button>
+        </div>
       </main>
     );
   }
-  if (!items) return <main className="mx-auto max-w-lg p-6"><SiteNav current="wantlist" /><p>加载中…</p></main>;
+  if (!items) return <main className="tk-page"><SiteNav current="wantlist" /><p className="tk-empty mt-8">加载中…</p></main>;
 
   const upcoming = items.filter((i) => !i.ended);
   const toAsk = items.filter((i) => i.ended && !i.visit);
   const answered = items.filter((i) => i.ended && i.visit).reverse();
 
   return (
-    <main className="mx-auto max-w-lg p-6">
+    <main className="tk-page">
       <SiteNav current="wantlist" />
-      <header className="mb-4">
-        <h1 className="text-lg font-bold">想去清单（{upcoming.length}）</h1>
-      </header>
+      <PageHead kicker="THE ONES YOU PICKED" title="想去" accent="清单" count={upcoming.length} glyph="♥" />
       {toAsk.length ? (
-        <section className="mb-6">
-          <h2 className="mb-2 text-sm font-bold">已经结束的（{toAsk.length}）· 点一下就行</h2>
-          <ul className="space-y-3">
+        <section className="mb-10">
+          <h2 className="tk-h2">已经结束的（{toAsk.length}）· 点一下就行</h2>
+          <ul className="tk-list">
             {toAsk.map((item) => (
-              <li key={item.id} className="rounded-lg border p-4">
-                <p className="font-bold">{item.titleZh ?? item.title}</p>
+              <li key={item.id} className="tk-card tk-card-acid p-4">
+                <p className="text-lg font-black tracking-tight">{item.titleZh ?? item.title}</p>
                 <p className="mt-1 text-sm">
                   {item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}{item.place ? ` · ${item.place}` : ''}
                 </p>
@@ -187,57 +188,69 @@ ${url}`);
           </ul>
         </section>
       ) : null}
-      {upcoming.length === 0 ? <p className="text-sm text-gray-500">还没有想去的，去队列里滑一轮。</p> : null}
-      <ul className="space-y-3">
+      {upcoming.length === 0 ? (
+        <div className="tk-empty">
+          <p>还没有想去的。</p>
+          <a className="tk-btn tk-btn-dark mt-4" href="/queue">去队列里滑一轮 →</a>
+        </div>
+      ) : null}
+      <ul className="tk-list">
         {upcoming.map((item) => {
           const deadline = item.endDate ?? item.startDate;
           const left = daysUntil(deadline);
           const urgent = left >= 0 && left <= SOON_DAYS;
           return (
-            <li key={item.id} className={`rounded-lg border p-4 ${urgent ? 'border-red-500' : ''}`}>
-              <p className="font-bold">{item.titleZh ?? item.title}</p>
-              <p className="mt-1 text-sm">
-                {item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}
-                {item.place ? ` · ${item.place}` : ''}{item.price ? ` · ${item.price}` : ''}
-                {urgent ? <span className="ml-2 font-bold text-red-600">还剩 {left} 天</span> : null}
-              </p>
-              <p className="mt-1 text-xs text-gray-500">{item.tags.join(' · ')}</p>
-              {item.alsoWant?.length ? <p className="mt-1 text-sm font-bold">{item.alsoWant.join('、')} 也想去</p> : null}
-              <p className="mt-2 flex items-center gap-3 text-sm">
-                {item.sourceUrl ? (
-                  <a className="underline" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗</a>
+            <li key={item.id} className={`tk-card tk-row ${urgent ? 'tk-card-hot' : ''}`}>
+              <div className="tk-date tk-date-color" style={{ background: artFor(item).color }}>
+                <b>{dateBlock(item.startDate)?.date ?? '—'}</b><span>{dateBlock(item.startDate)?.dow ?? ''}</span>
+              </div>
+              <div className="min-w-0">
+                {urgent ? <span className="tk-stamp tk-stamp-red mb-2">还剩 {left} 天</span> : null}
+                <p className="text-lg leading-snug font-black tracking-tight">{item.titleZh ?? item.title}</p>
+                <p className="mt-1 text-sm">
+                  {item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}
+                  {item.place ? ` · ${item.place}` : ''}{item.price ? ` · ${item.price}` : ''}
+                </p>
+                {item.tags.length ? (
+                  <p className="mt-2 flex flex-wrap gap-1.5">{item.tags.map((t) => <span key={t} className="tk-tag">{t}</span>)}</p>
                 ) : null}
-                <button className="rounded border px-2 py-0.5" onClick={() => void askFriends(item)}>
-                  {item.invite ? '再发一次链接' : '问朋友'}
-                </button>
-              </p>
-              {shareMsg[item.id] ? <p className="mt-1 text-xs text-gray-500">{shareMsg[item.id]}</p> : null}
-              {item.invite?.replies.length ? (
-                <ul className="mt-1 text-sm">
-                  {item.invite.replies.map((r, i) => (
-                    <li key={i}>{r.name} {VOTE_LABEL[r.vote]}{r.reason ? `：「${r.reason}」` : ''}</li>
-                  ))}
-                </ul>
-              ) : item.invite ? <p className="mt-1 text-xs text-gray-500">链接已发出，还没人回</p> : null}
+                {item.alsoWant?.length ? <p className="mt-3"><span className="tk-stamp">{item.alsoWant.join('、')} 也想去</span></p> : null}
+                <p className="mt-3 flex flex-wrap items-center gap-3 text-sm">
+                  <button className="tk-chip tk-chip-on" onClick={() => void askFriends(item)}>
+                    {item.invite ? '再发一次链接' : '问朋友 →'}
+                  </button>
+                  {item.sourceUrl ? (
+                    <a className="tk-link text-xs" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗</a>
+                  ) : null}
+                </p>
+                {shareMsg[item.id] ? <p className="tk-mute mt-2 text-xs">{shareMsg[item.id]}</p> : null}
+                {item.invite?.replies.length ? (
+                  <ul className="tk-note mt-3 space-y-1 text-sm">
+                    {item.invite.replies.map((r, i) => (
+                      <li key={i}><b>{r.name}</b> {VOTE_LABEL[r.vote]}{r.reason ? `：「${r.reason}」` : ''}</li>
+                    ))}
+                  </ul>
+                ) : item.invite ? <p className="tk-mute mt-2 text-xs">链接已发出，还没人回</p> : null}
+              </div>
             </li>
           );
         })}
       </ul>
       {answered.length ? (
-        <section className="mt-8">
-          <h2 className="mb-2 text-sm font-bold">回访过的（{answered.length}）</h2>
-          <ul className="space-y-2">
+        <section>
+          <h2 className="tk-h2">回访过的（{answered.length}）</h2>
+          <ul className="tk-list">
             {answered.map((item) => (
-              <li key={item.id} className="rounded-lg border p-3 text-sm">
-                <p>{item.titleZh ?? item.title}</p>
-                <p className="mt-1 text-xs text-gray-500">
+              <li key={item.id} className="tk-card tk-card-ghost p-4 text-sm">
+                <p className="font-bold">{item.titleZh ?? item.title}</p>
+                <p className="tk-mute mt-1 text-xs">
                   {item.startDate} · {OUTCOME_LABEL[item.visit!.outcome]}
                   {item.visit!.missedWhy ? `（${MISSED_LABEL[item.visit!.missedWhy]}）` : ''}
                   {item.visit!.note ? ` · ${item.visit!.note}` : ''}
                   <button className="ml-2 underline" onClick={() => setEditing(editing === item.id ? null : item.id)}>改</button>
                 </p>
                 {item.visit!.outcome === 'loved' ? (
-                  <p className="mt-1 text-xs"><a className="underline" href="/follows">以后盯着这家主办 →</a></p>
+                  <p className="mt-2 text-xs"><a className="tk-link" href="/follows">以后盯着这家主办 →</a></p>
                 ) : null}
                 {editing === item.id ? followUp(item) : null}
               </li>
@@ -246,16 +259,16 @@ ${url}`);
         </section>
       ) : null}
       {friends.length ? (
-        <section className="mt-8">
-          <h2 className="mb-2 text-sm font-bold">朋友的口味（只有你看得到）</h2>
-          <ul className="space-y-2">
+        <section>
+          <h2 className="tk-h2">朋友的口味（只有你看得到）</h2>
+          <ul className="tk-list">
             {friends.map((f) => (
-              <li key={f.name} className="rounded-lg border p-3 text-sm">
-                <p className="font-bold">{f.name}<span className="ml-2 font-normal text-gray-500">回过 {f.count} 次</span></p>
-                {f.wantTags.length ? <p className="mt-1">想去的：{tagList(f.wantTags)}</p> : null}
-                {f.noTags.length ? <p className="mt-1 text-gray-500">不想去的：{tagList(f.noTags)}</p> : null}
+              <li key={f.name} className="tk-card p-4 text-sm">
+                <p className="text-lg font-black tracking-tight">{f.name}<span className="tk-tag ml-2 align-middle">回过 {f.count} 次</span></p>
+                {f.wantTags.length ? <p className="mt-2">想去的：{tagList(f.wantTags)}</p> : null}
+                {f.noTags.length ? <p className="tk-mute mt-1">不想去的：{tagList(f.noTags)}</p> : null}
                 {f.reasons.map((r, i) => (
-                  <p key={i} className="mt-1 text-xs text-gray-500">{r.title} · {VOTE_LABEL[r.vote]}：「{r.text}」</p>
+                  <p key={i} className="tk-mute mt-1 text-xs">{r.title} · {VOTE_LABEL[r.vote]}：「{r.text}」</p>
                 ))}
               </li>
             ))}

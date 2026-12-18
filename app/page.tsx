@@ -58,7 +58,7 @@ export default function Home() {
         <a className="brand" href="#top" aria-label="东京有点意思首页"><span className="brand-mark">东</span><span>东京有点意思</span></a>
         <div className="nav-links"><a href="#events">找活动</a><a href="#about">这是什么</a><a className="submit-button" href="/queue">开始探索 ↗</a></div>
       </nav>
-      <SiteNav current="home" className="px-[5vw] py-2 max-sm:px-5" />
+      <SiteNav current="home" strip />
       <section className="hero" id="top">
         <p className="eyebrow"><span /> TOKYO, BUT LESS BORING</p>
         <h1>别再说东京<br />没有<span>意思</span>。</h1>

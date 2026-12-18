@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { SiteNav, NeedToken } from '../_components/site-nav';
+import { SiteNav, NeedToken, PageHead } from '../_components/site-nav';
 
 type Member = { id: string; name: string; createdAt: string; revokedAt: string | null; via?: string; email?: string | null };
 type Created = { id: string; name: string; token: string };
@@ -64,71 +64,66 @@ ${url}`);
   if (state === 'denied') return <NeedToken current="people" />;
   if (state === 'forbidden') {
     return (
-      <main className="mx-auto max-w-lg p-6">
+      <main className="tk-page">
         <SiteNav />
-        <p>这一页只有站长能看。</p>
+        <p className="tk-empty mt-8">这一页只有站长能看。</p>
       </main>
     );
   }
 
   const active = (members ?? []).filter((m) => !m.revokedAt);
   const revoked = (members ?? []).filter((m) => m.revokedAt);
+  const how = (m: Member) => (m.via === 'google' ? `Google${m.email ? ` ${m.email}` : ''}` : '专属链接');
 
   return (
-    <main className="mx-auto max-w-lg p-6">
+    <main className="tk-page">
       <SiteNav current="people" />
-      <header className="mb-4">
-        <h1 className="text-lg font-bold">朋友们{members ? `（${active.length}）` : ''}</h1>
-      </header>
-      <p className="mb-3 text-sm text-gray-500">
+      <PageHead kicker="WHO IS IN" title="朋友" accent="们" count={members ? active.length : null} glyph="友">
         用 Google 账号登录的人会自动出现在这里。也可以给朋友生成一个专属链接，不用 Google 账号。
         每个人有自己的队列和想去清单，和你的互不影响。
         你们都选了「想去」的活动，会在各自的想去清单上看到对方的名字。
-      </p>
-      <div className="mb-2 flex gap-2">
-        <input className="min-w-0 flex-1 rounded border px-2 py-1 text-sm" maxLength={20} placeholder="朋友的名字"
+      </PageHead>
+      <div className="tk-card flex flex-wrap gap-2 p-4">
+        <input className="tk-input flex-1" maxLength={20} placeholder="朋友的名字"
           value={name} onChange={(e) => setName(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter') void add(); }} />
-        <button className="rounded border px-3 py-1 text-sm" onClick={() => void add()}>生成链接</button>
+        <button className="tk-btn tk-btn-acid" onClick={() => void add()}>生成链接</button>
       </div>
-      {message ? <p className="mb-2 text-xs text-gray-500">{message}</p> : null}
+      {message ? <p className="mt-3 text-sm font-bold">{message}</p> : null}
       {created ? (
-        <div className="mb-4 rounded-lg border border-red-500 p-4 text-sm">
-          <p className="font-bold">{created.name} 的链接（只显示这一次）</p>
-          <p className="mt-2 break-all text-xs">{linkOf(created.token)}</p>
-          <p className="mt-2 text-xs text-gray-500">离开这页就看不到了。丢了的话，停用这个人再重新生成。</p>
-          <button className="mt-2 rounded border px-3 py-1" onClick={() => void share(created)}>发给 {created.name}</button>
+        <div className="tk-card tk-card-hot mt-6 p-5 text-sm">
+          <span className="tk-stamp tk-stamp-red">只显示这一次</span>
+          <p className="mt-3 text-lg font-black tracking-tight">{created.name} 的链接</p>
+          <p className="tk-note mt-3 break-all text-xs">{linkOf(created.token)}</p>
+          <p className="tk-mute mt-3 text-xs">离开这页就看不到了。丢了的话，停用这个人再重新生成。</p>
+          <button className="tk-btn tk-btn-dark mt-4" onClick={() => void share(created)}>发给 {created.name} →</button>
         </div>
       ) : null}
-      {!members ? <p className="mt-6 text-sm">加载中…</p> : null}
-      {members && active.length === 0 ? <p className="mt-6 text-sm text-gray-500">还没有加朋友。</p> : null}
-      <ul className="mt-4 space-y-2">
+      {!members ? <p className="tk-empty mt-8">加载中…</p> : null}
+      {members && active.length === 0 ? <p className="tk-empty mt-8">还没有加朋友。</p> : null}
+      <ul className="tk-list mt-8">
         {active.map((m) => (
-          <li key={m.id} className="flex items-center justify-between rounded-lg border p-3 text-sm">
-            <span className="min-w-0">
-              {m.name}
-              <span className="ml-2 text-xs text-gray-500">
-                {m.createdAt.slice(0, 10)} 加入 · {m.via === 'google' ? `Google${m.email ? ` ${m.email}` : ''}` : '专属链接'}
-              </span>
+          <li key={m.id} className="tk-card flex items-center justify-between gap-3 p-4 text-sm">
+            <span className="flex min-w-0 items-center gap-3">
+              <span className="tk-who-name shrink-0"><i aria-hidden="true">{[...m.name][0]}</i>{m.name}</span>
+              <span className="tk-mute min-w-0 truncate text-xs">{m.createdAt.slice(0, 10)} 加入 · {how(m)}</span>
             </span>
-            <button className="shrink-0 text-xs text-gray-500 underline" onClick={() => void call('DELETE', { id: m.id })}>停用</button>
+            <button className="tk-mute shrink-0 text-xs underline" onClick={() => void call('DELETE', { id: m.id })}>停用</button>
           </li>
         ))}
       </ul>
       {revoked.length ? (
-        <section className="mt-6">
-          <h2 className="text-xs font-bold text-gray-500">已停用（{revoked.length}）</h2>
-          <p className="mt-1 text-xs text-gray-500">记录都还留着。恢复后，专属链接照旧能用，Google 账号可以重新登录。</p>
-          <ul className="mt-2 space-y-2">
+        <section>
+          <h2 className="tk-h2">已停用（{revoked.length}）</h2>
+          <p className="tk-mute mb-4 text-xs">记录都还留着。恢复后，专属链接照旧能用，Google 账号可以重新登录。</p>
+          <ul className="tk-list">
             {revoked.map((m) => (
-              <li key={m.id} className="flex items-center justify-between rounded-lg border border-dashed p-3 text-sm text-gray-500">
-                <span className="min-w-0">
-                  {m.name}
-                  <span className="ml-2 text-xs">
-                    {(m.revokedAt ?? '').slice(0, 10)} 停用 · {m.via === 'google' ? `Google${m.email ? ` ${m.email}` : ''}` : '专属链接'}
-                  </span>
+              <li key={m.id} className="tk-card tk-card-ghost flex items-center justify-between gap-3 p-4 text-sm">
+                <span className="tk-mute min-w-0">
+                  <b>{m.name}</b>
+                  <span className="ml-2 text-xs">{(m.revokedAt ?? '').slice(0, 10)} 停用 · {how(m)}</span>
                 </span>
-                <button className="shrink-0 text-xs underline" onClick={() => void call('PATCH', { id: m.id })}>恢复</button>
+                <button className="tk-chip shrink-0" onClick={() => void call('PATCH', { id: m.id })}>恢复</button>
               </li>
             ))}
           </ul>

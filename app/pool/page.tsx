@@ -45,7 +45,7 @@ export default function EventPoolPage() {
 
   return (
     <main className={styles.page}>
-      <SiteNav current="pool" className="mx-auto mb-6 max-w-[820px]" />
+      <SiteNav current="pool" className="mx-auto mb-8 max-w-[820px]" />
       <header className={styles.hero}>
         <a href="/" className={styles.back}>← 东京不无聊</a>
         <p className={styles.eyebrow}>DISCOVERY POOL · TOKYO</p>

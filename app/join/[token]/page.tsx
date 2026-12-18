@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
+import { PageHead } from '../../_components/site-nav';
 
 // A friend's way in: the link carries their token. Opening it stores the
 // token in the same cookie the owner's passphrase uses, then checks it.
@@ -34,31 +35,34 @@ export default function JoinPage() {
     return () => { cancelled = true; };
   }, [token]);
 
-  if (state === 'checking') return <main className="p-8">正在确认链接…</main>;
+  if (state === 'checking') return <main className="tk-page"><p className="tk-empty mt-10">正在确认链接…</p></main>;
   if (state === 'bad') {
     return (
-      <main className="mx-auto max-w-md p-8">
-        <p>这个链接已经失效了，请找发给你链接的人再要一个。</p>
-        <Link className="mt-3 inline-block text-sm underline" href="/">去首页看看公开的活动</Link>
+      <main className="tk-page">
+        <div className="tk-empty mt-10">
+          <p>这个链接已经失效了，请找发给你链接的人再要一个。</p>
+          <Link className="tk-btn mt-4" href="/">去首页看看公开的活动</Link>
+        </div>
       </main>
     );
   }
-  if (state === 'error') return <main className="mx-auto max-w-md p-8">没连上，稍后再打开这个链接试试。</main>;
+  if (state === 'error') return <main className="tk-page"><p className="tk-empty mt-10">没连上，稍后再打开这个链接试试。</p></main>;
   return (
-    <main className="mx-auto max-w-md p-8">
-      <h1 className="text-lg font-bold">{name}，欢迎</h1>
-      <p className="mt-3 text-sm">
+    <main className="tk-page">
+      <PageHead kicker="WELCOME" title={`${name}，`} accent="欢迎" glyph="✦">
         这是一个东京活动的探索队列：每轮十几张卡片，逐张选「想去 / 可以 / 不想去」。选得越多，推给你的越准。
-      </p>
-      <p className="mt-2 text-sm text-gray-500">
-        这台设备已经记住你了，以后直接打开网站就行。换设备时再点一次这个链接。链接等于你的钥匙，不要转发给别人。
-      </p>
-      <p className="mt-2 text-sm text-gray-500">
-        你选了「想去」的活动，同样想去的朋友会看到你的名字；其他选择和你写的话别人看不到。
-      </p>
-      <div className="mt-5 flex flex-wrap items-center gap-3">
-        <a className="inline-block rounded border px-4 py-2 font-bold" href="/queue">开始第一轮 →</a>
-        <Link className="text-sm underline" href="/">先看看首页</Link>
+      </PageHead>
+      <div className="tk-card p-5">
+        <p className="text-sm">
+          这台设备已经记住你了，以后直接打开网站就行。换设备时再点一次这个链接。链接等于你的钥匙，不要转发给别人。
+        </p>
+        <p className="tk-mute mt-2 text-sm">
+          你选了「想去」的活动，同样想去的朋友会看到你的名字；其他选择和你写的话别人看不到。
+        </p>
+        <div className="mt-5 flex flex-wrap items-center gap-4">
+          <a className="tk-btn tk-btn-dark" href="/queue">开始第一轮 →</a>
+          <Link className="tk-link text-sm" href="/">先看看首页</Link>
+        </div>
       </div>
     </main>
   );

@@ -1,6 +1,9 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
+import Link from 'next/link';
+import { PageHead } from '../../_components/site-nav';
+import { artFor, dateBlock } from '../../../lib/card-art.mjs';
 
 type Vote = 'want' | 'ok' | 'no';
 type Match = 'both_want' | 'can_go' | 'both_ok' | 'no_match' | null;
@@ -86,31 +89,35 @@ export default function InviteClient({ code }: { code: string }) {
     }
   }
 
-  if (missing) return <main className="mx-auto max-w-md p-8">这个链接不存在或已失效。</main>;
+  if (missing) return <main className="tk-page"><p className="tk-empty mt-10">这个链接不存在或已失效。</p></main>;
   if (!view) {
     return (
-      <main className="mx-auto max-w-md p-8">
-        {error ? <><p>{error}</p><button className="mt-4 rounded border px-4 py-2" onClick={() => void load()}>重试</button></> : '加载中…'}
+      <main className="tk-page">
+        <div className="tk-empty mt-10">
+          {error ? <><p>{error}</p><button className="tk-btn mt-4" onClick={() => void load()}>重试</button></> : '加载中…'}
+        </div>
       </main>
     );
   }
 
   const { item } = view;
+  const art = artFor(item);
+  const when = dateBlock(item.startDate);
   // Optional, and for the inviter's eyes only — say so, since the votes
   // themselves ARE shown to everyone holding the link.
   const reasonBox = (
     <div className="mt-3">
-      <input className="w-full rounded border p-2 text-sm" value={reason} maxLength={80}
+      <input className="tk-input w-full" value={reason} maxLength={80}
         onChange={(e) => { setReason(e.target.value); setSaved(false); }}
         placeholder="一句话：为什么想去 / 不想去（可不填）" />
-      <p className="mt-1 text-xs text-gray-500">这句话只有邀请你的人看得到，其他朋友看不到。</p>
+      <p className="tk-mute mt-1 text-xs">这句话只有邀请你的人看得到，其他朋友看不到。</p>
     </div>
   );
   const buttons = (
-    <div className="mt-4 grid grid-cols-3 gap-2">
+    <div className="tk-votes">
       {(['no', 'ok', 'want'] as Vote[]).map((v) => (
         <button key={v} disabled={busy} onClick={() => void vote(v)}
-          className={`rounded py-3 ${v === 'want' ? 'bg-black text-white!' : 'border'} ${view.me?.vote === v ? 'ring-2 ring-offset-1 ring-black' : ''}`}>
+          className={`tk-vote ${v === 'want' ? 'tk-vote-want' : v === 'ok' ? 'tk-vote-ok' : ''} ${view.me?.vote === v ? 'tk-vote-picked' : ''}`}>
           {v === 'want' ? '想去！' : VOTE_LABEL[v]}
         </button>
       ))}
@@ -118,26 +125,35 @@ export default function InviteClient({ code }: { code: string }) {
   );
 
   return (
-    <main className="mx-auto max-w-lg p-6">
-      <p className="text-sm text-gray-500">朋友想去这个，你呢？</p>
-      <section className="mt-3 rounded-lg border p-6">
-        <h1 className="text-xl font-bold">{item.titleZh ?? item.title}</h1>
-        {item.titleZh ? <p className="text-sm text-gray-500">{item.title}</p> : null}
-        <p className="mt-2 text-sm">
-          {item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}
-          {item.place ? ` · ${item.place}` : ''}{item.price ? ` · ${item.price}` : ''}
-        </p>
-        {item.tags.length ? <p className="mt-2 text-xs text-gray-500">{item.tags.join(' · ')}</p> : null}
-        {item.sourceUrl ? (
-          <a className="mt-2 inline-block text-sm underline" href={item.sourceUrl} target="_blank" rel="noreferrer">
-            主办方页面 ↗
-          </a>
-        ) : null}
-      </section>
+    <main className="tk-page">
+      <PageHead kicker="A FRIEND IS ASKING" title="一起" accent="去吗" glyph="?">朋友想去这个，你呢？</PageHead>
+      <article className="event-card tk-queue-card">
+        <div className="event-art" style={{ background: art.color }}>
+          {when ? <div className="date-block"><b>{when.date}</b><span>{when.dow}</span></div> : null}
+          <span className="art-word">TOKYO<br />ODDITY</span>
+          <span className="art-icon" aria-hidden="true">{art.symbol}</span>
+        </div>
+        <div className="event-body">
+          <h1 className="tk-title" lang="ja">{item.titleZh ?? item.title}</h1>
+          {item.titleZh && item.titleZh !== item.title ? <p className="event-zh" lang="ja">{item.title}</p> : <p className="event-zh" />}
+          <dl>
+            <div><dt>时间</dt><dd>{item.startDate}{item.endDate ? ` – ${item.endDate}` : ''}</dd></div>
+            {item.place ? <div><dt>地点</dt><dd>{item.place}</dd></div> : null}
+            {item.price ? <div><dt>费用</dt><dd>{item.price}</dd></div> : null}
+          </dl>
+          {item.tags.length ? (
+            <p className="mt-3 flex flex-wrap gap-1.5">{item.tags.map((t) => <span key={t} className="tk-tag">{t}</span>)}</p>
+          ) : null}
+          {item.sourceUrl ? (
+            <a className="source-link" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗</a>
+          ) : null}
+        </div>
+      </article>
 
       {view.revealed ? (
-        <section className="mt-4 rounded-lg border p-6">
-          <h2 className="text-xl font-bold">
+        <section className="tk-card mt-6 p-5">
+          <span className="tk-stamp">揭晓</span>
+          <h2 className="tk-title mt-3">
             {view.match ? MATCH_HEADLINE[view.match] : '发起人还没表态'}
           </h2>
           <ul className="mt-3 space-y-1 text-sm">
@@ -146,23 +162,24 @@ export default function InviteClient({ code }: { code: string }) {
               <li key={i} className={r.isMe ? 'font-bold' : ''}>{r.name}{r.isMe ? '（你）' : ''}：{VOTE_LABEL[r.vote]}</li>
             ))}
           </ul>
-          <p className="mt-4 text-xs text-gray-500">改主意了，或想补一句理由？改完再点一下你的选择。</p>
+          <p className="tk-mute mt-4 text-xs">改主意了，或想补一句理由？改完再点一下你的选择。</p>
           {reasonBox}
           {buttons}
-          {saved ? <p className="mt-2 text-xs text-gray-500">记下了。</p> : null}
+          {saved ? <p className="mt-3 text-xs font-bold">记下了。</p> : null}
         </section>
       ) : (
-        <section className="mt-4 rounded-lg border p-6">
-          <input className="w-full rounded border p-2" value={name} maxLength={20}
+        <section className="tk-card mt-6 p-5">
+          <input className="tk-input w-full" value={name} maxLength={20}
             onChange={(e) => setName(e.target.value)} placeholder="你的昵称" />
           {reasonBox}
           {buttons}
-          <p className="mt-3 text-xs text-gray-500">
+          <p className="tk-mute mt-4 text-xs">
             {view.replyCount ? `已有 ${view.replyCount} 人回复。` : ''}投完才能看到大家的选择。
           </p>
         </section>
       )}
-      {error ? <p className="mt-2 text-sm text-red-600">{error}</p> : null}
+      {error ? <p className="mt-3 text-sm font-bold text-red-600">{error}</p> : null}
+      <p className="mt-10 text-center text-xs"><Link className="tk-link" href="/">东京有点意思 · 看看还有什么 →</Link></p>
     </main>
   );
 }

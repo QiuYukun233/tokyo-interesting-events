@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { SiteNav, NeedToken } from '../_components/site-nav';
+import { SiteNav, NeedToken, PageHead } from '../_components/site-nav';
 
 type Kind = 'troupe' | 'organizer' | 'curator' | 'circle' | 'creator';
 type Upcoming = {
@@ -62,48 +62,47 @@ export default function FollowsPage() {
   if (denied) return <NeedToken current="follows" />;
 
   return (
-    <main className="mx-auto max-w-lg p-6">
+    <main className="tk-page">
       <SiteNav current="follows" />
-      <header className="mb-4">
-        <h1 className="text-lg font-bold">跟踪的人{follows ? `（${follows.length}）` : ''}</h1>
-      </header>
-      <p className="mb-3 text-sm text-gray-500">
+      <PageHead kicker="PEOPLE TO FOLLOW" title="跟踪" accent="的人" count={follows ? follows.length : null} glyph="◎">
         写下剧团、主办、策展人或出摊社团的名字。标题里出现这个名字的活动会排进队列，不受每轮上限约束。
         名字要和主办方自己用的写法一致。
-      </p>
-      <div className="mb-2 flex gap-2">
-        <input className="min-w-0 flex-1 rounded border px-2 py-1 text-sm" maxLength={40} placeholder="名字，例如某个剧团"
+      </PageHead>
+      <div className="tk-card flex flex-wrap gap-2 p-4">
+        <input className="tk-input flex-1" maxLength={40} placeholder="名字，例如某个剧团"
           value={name} onChange={(e) => setName(e.target.value)}
           onKeyDown={(e) => { if (e.key === 'Enter') void add(); }} />
-        <select className="rounded border px-1 py-1 text-sm" value={kind} onChange={(e) => setKind(e.target.value as Kind)}>
+        <select className="tk-input" value={kind} onChange={(e) => setKind(e.target.value as Kind)}>
           {KINDS.map((k) => <option key={k.value} value={k.value}>{k.label}</option>)}
         </select>
-        <button className="rounded border px-3 py-1 text-sm" onClick={() => void add()}>跟踪</button>
+        <button className="tk-btn tk-btn-acid" onClick={() => void add()}>跟踪</button>
       </div>
-      {message ? <p className="mb-2 text-xs text-red-600">{message}</p> : null}
-      {!follows ? <p className="mt-6 text-sm">加载中…</p> : null}
-      {follows && follows.length === 0 ? <p className="mt-6 text-sm text-gray-500">还没有跟踪谁。</p> : null}
-      <ul className="mt-4 space-y-3">
+      {message ? <p className="mt-3 text-sm font-bold text-red-600">{message}</p> : null}
+      {!follows ? <p className="tk-empty mt-8">加载中…</p> : null}
+      {follows && follows.length === 0 ? <p className="tk-empty mt-8">还没有跟踪谁。</p> : null}
+      <ul className="tk-list mt-8">
         {(follows ?? []).map((f) => (
-          <li key={f.id} className="rounded-lg border p-4">
-            <p className="flex items-center justify-between">
-              <span className="font-bold">{f.name}<span className="ml-2 text-xs font-normal text-gray-500">{KIND_LABEL[f.kind] ?? f.kind}</span></span>
-              <button className="text-xs text-gray-500 underline" onClick={() => void call('DELETE', { name: f.name })}>不跟了</button>
+          <li key={f.id} className={`tk-card p-4 ${f.upcoming.length ? '' : 'tk-card-ghost'}`}>
+            <p className="flex items-center justify-between gap-3">
+              <span className="text-lg font-black tracking-tight">{f.name}<span className="tk-tag ml-2 align-middle">{KIND_LABEL[f.kind] ?? f.kind}</span></span>
+              <button className="tk-mute shrink-0 text-xs underline" onClick={() => void call('DELETE', { name: f.name })}>不跟了</button>
             </p>
             {f.upcoming.length === 0 ? (
-              <p className="mt-1 text-xs text-gray-500">现在的来源里还没有他们的下一场。</p>
+              <p className="tk-mute mt-2 text-xs">现在的来源里还没有他们的下一场。</p>
             ) : (
-              <ul className="mt-2 space-y-1 text-sm">
+              <ul className="mt-3 space-y-2 text-sm">
                 {f.upcoming.map((c) => (
-                  <li key={c.id}>
-                    <span className="text-gray-500">{c.startDate}{c.endDate && c.endDate !== c.startDate ? ` – ${c.endDate}` : ''}</span>{' '}
-                    {c.sourceUrl ? (
-                      <a className="underline" href={c.sourceUrl} target="_blank" rel="noreferrer">{c.titleZh ?? c.title}</a>
-                    ) : (c.titleZh ?? c.title)}
-                    {c.inTitle ? null : <span className="ml-1 text-xs text-gray-500">（只是提到）</span>}
+                  <li key={c.id} className="flex gap-3">
+                    <span className="tk-stamp shrink-0 self-start tabular-nums">{c.startDate.slice(5).replace('-', '.')}{c.endDate && c.endDate !== c.startDate ? `–${c.endDate.slice(5).replace('-', '.')}` : ''}</span>
+                    <span>
+                      {c.sourceUrl ? (
+                        <a className="tk-link" href={c.sourceUrl} target="_blank" rel="noreferrer">{c.titleZh ?? c.title}</a>
+                      ) : (c.titleZh ?? c.title)}
+                      {c.inTitle ? null : <span className="tk-mute ml-1 text-xs">（只是提到）</span>}
+                    </span>
                   </li>
                 ))}
-                {f.total > f.upcoming.length ? <li className="text-xs text-gray-500">另有 {f.total - f.upcoming.length} 条</li> : null}
+                {f.total > f.upcoming.length ? <li className="tk-mute text-xs">另有 {f.total - f.upcoming.length} 条</li> : null}
               </ul>
             )}
           </li>
