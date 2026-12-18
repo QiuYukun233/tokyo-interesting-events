@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T14:02:55+09:00",
-  "updatedAtLabel": "今日 14:02",
+  "updatedAt": "2026-12-19T01:04:21+09:00",
+  "updatedAtLabel": "今日 01:04",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -173,7 +173,8 @@
       "sourceUrl": "https://realdgame.jp/shop/ikebukuro/events/yukai/",
       "source": "リアル脱出ゲーム池袋店",
       "category": "脱出ゲーム・謎解き",
-      "objectType": "event"
+      "objectType": "event",
+      "blurb": "在池袋店玩密室逃脱，从被绑架所在的房间里找出线索脱出。"
     },
     {
       "id": "1e175fd14085",
@@ -189,7 +190,8 @@
       "sourceUrl": "https://realdgame.jp/shop/ikebukuro/events/hyoryu/",
       "source": "リアル脱出ゲーム池袋店",
       "category": "脱出ゲーム・謎解き",
-      "objectType": "event"
+      "objectType": "event",
+      "blurb": "在池袋店化身漂流在救生艇上的人，靠解谜逃出生天。"
     },
     {
       "id": "6a971d89bd74",
@@ -205,7 +207,8 @@
       "sourceUrl": "https://mysterycircus.jp/tokyo/events/13398",
       "source": "東京ミステリーサーカス",
       "category": "脱出ゲーム・謎解き",
-      "objectType": "event"
+      "objectType": "event",
+      "blurb": "在東京ミステリーサーカス找出108只熊っキー，边走边玩的寻宝解谜活动。"
     },
     {
       "id": "00a8dd9d472d",
@@ -243,7 +246,8 @@
       "why": "モノマチ2026で工房を開いた台東区の作り手。展示会の会期が終わっても店はそこにある。",
       "changeType": "discovery",
       "attribution": "モノマチ2026 参加店",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "浅草桥的老式钱汤，没有时髦桑拿，可以悠闲泡澡暖身，门口的弁天神祠是标志。"
     },
     {
       "id": "053cde4b2f46",
@@ -262,7 +266,8 @@
       "why": "モノマチ2026で工房を開いた台東区の作り手。展示会の会期が終わっても店はそこにある。",
       "changeType": "discovery",
       "attribution": "モノマチ2026 参加店",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "浅草桥的纽扣专卖店，售卖贝、金属、珍珠、皮革等多种材质纽扣。"
     },
     {
       "id": "b9481cf39fe4",
@@ -281,7 +286,8 @@
       "why": "モノマチ2026で工房を開いた台東区の作り手。展示会の会期が終わっても店はそこにある。",
       "changeType": "discovery",
       "attribution": "モノマチ2026 参加店",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "融合江户硝子传统技艺与现代设计的玻璃品牌，代表款为漆黑KUROCO。"
     },
     {
       "id": "da2fab7db683",
@@ -300,7 +306,8 @@
       "why": "モノマチ2026で工房を開いた台東区の作り手。展示会の会期が終わっても店はそこにある。",
       "changeType": "discovery",
       "attribution": "モノマチ2026 参加店",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "革职人池田耕平主持的工房，可参加皮革小物课程体验本格制作。"
     },
     {
       "id": "027fb2a003fb",
@@ -319,7 +326,8 @@
       "why": "おうめオープンファクトリー2025で見学を受け入れた青梅の作り手。イベントが終わっても工房はそこにある。",
       "changeType": "discovery",
       "attribution": "おうめオープンファクトリー2025 参加ファクトリー",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "用钣金、雕刻、印刷三种技术加工金属与树脂，实际动手制作自己的原创品。"
     },
     {
       "id": "2c2474f3419c",
@@ -338,7 +346,8 @@
       "why": "おおたオープンファクトリー2025で見学を受け入れた大田区の町工場。イベントが終わっても工場はそこにある。",
       "changeType": "discovery",
       "attribution": "おおたオープンファクトリー2025 オープン工場",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "用CNC铣削木材做组装椅，还能做簇绒地毯和激光加工。"
     },
     {
       "id": "450d7d4a9f39",
@@ -357,7 +366,8 @@
       "why": "おおたオープンファクトリー2025で見学を受け入れた大田区の町工場。イベントが終わっても工場はそこにある。",
       "changeType": "discovery",
       "attribution": "おおたオープンファクトリー2025 オープン工場",
-      "objectType": "place"
+      "objectType": "place",
+      "blurb": "加工发电设备、救灾特种车等的精密金属零件，也接定制件。"
     },
     {
       "id": "95a799196dd1",
@@ -374,7 +384,8 @@
       "sourceUrl": "https://www.tobikan.jp/exhibition/2026_orsay.html",
       "source": "東京都美術館",
       "category": "特別展",
-      "objectType": "exhibition"
+      "objectType": "exhibition",
+      "blurb": "在上野的东京都美术馆看奥赛美术馆藏品特别展。"
     },
     {
       "id": "3eec531255c3",
@@ -391,7 +402,8 @@
       "sourceUrl": "https://www.tobikan.jp/exhibition/2026_archives.html",
       "source": "東京都美術館",
       "category": "無料",
-      "objectType": "exhibition"
+      "objectType": "exhibition",
+      "blurb": "在东上野的东京都美术馆，免费参观开馆百年纪念展。"
     },
     {
       "id": "eba7306ef9fe",
@@ -408,7 +420,8 @@
       "sourceUrl": "https://www.tobikan.jp/exhibition/2026_waysofreading.html",
       "source": "東京都美術館",
       "category": "企画展無料",
-      "objectType": "exhibition"
+      "objectType": "exhibition",
+      "blurb": "东上野的东京都美术馆举办百年纪念企划展，可免费入场看展。"
     },
     {
       "id": "e8b66d2450b8",
@@ -425,7 +438,8 @@
       "sourceUrl": "https://www.waseda.jp/culture/wihl/other/13201",
       "source": "早稲田大学",
       "category": "大学公开活动",
-      "objectType": "exhibition"
+      "objectType": "exhibition",
+      "blurb": "在国際文学館一阶画廊区，看探讨身体如何被『翻译』的小型展览。"
     },
     {
       "id": "a52c8fb0678a",
@@ -443,7 +457,8 @@
       "source": "東京都歴史文化財団 · 体験100",
       "category": "ワークショップ",
       "attribution": "東京芸術劇場",
-      "objectType": "activity"
+      "objectType": "activity",
+      "blurb": "在东京艺术剧场参加「Tokyo Custom Drum Set」鼓组工作坊。"
     },
     {
       "id": "a0fb586229c3",
@@ -477,7 +492,8 @@
       "sourceUrl": "https://realdgame.jp/shop/kichijoji/events/rekangoku/",
       "source": "リアル脱出ゲーム吉祥寺店",
       "category": "脱出ゲーム・謎解き",
-      "objectType": "event"
+      "objectType": "event",
+      "blurb": "在吉祥寺店参与重现版密室逃脱，从监狱アルバトロス中解开谜题脱身。"
     },
     {
       "id": "4d996b1dd606",
