@@ -21,6 +21,9 @@ export default function JoinPage() {
         if (response.status === 401) { setState('bad'); return; }
         if (!response.ok) throw new Error(String(response.status));
         const me = (await response.json()) as { name: string };
+        // Script cannot replace an HttpOnly Google session cookie; clear it on the server first.
+        await fetch('/api/auth/logout', { method: 'POST' }).catch(() => undefined);
+        if (cancelled) return;
         document.cookie = `queue_token=${encodeURIComponent(token)}; path=/; max-age=31536000; samesite=lax`;
         setName(me.name);
         setState('ok');

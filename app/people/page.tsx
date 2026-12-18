@@ -3,7 +3,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { SiteNav, NeedToken } from '../_components/site-nav';
 
-type Member = { id: string; name: string; createdAt: string; revokedAt: string | null };
+type Member = { id: string; name: string; createdAt: string; revokedAt: string | null; via?: string; email?: string | null };
 type Created = { id: string; name: string; token: string };
 
 const ERRORS: Record<string, string> = {
@@ -81,7 +81,8 @@ ${url}`);
         <h1 className="text-lg font-bold">朋友们{members ? `（${active.length}）` : ''}</h1>
       </header>
       <p className="mb-3 text-sm text-gray-500">
-        给每个朋友生成一个专属链接。朋友打开后有自己的队列和想去清单，和你的互不影响。
+        用 Google 账号登录的人会自动出现在这里。也可以给朋友生成一个专属链接，不用 Google 账号。
+        每个人有自己的队列和想去清单，和你的互不影响。
         你们都选了「想去」的活动，会在各自的想去清单上看到对方的名字。
       </p>
       <div className="mb-2 flex gap-2">
@@ -104,8 +105,13 @@ ${url}`);
       <ul className="mt-4 space-y-2">
         {active.map((m) => (
           <li key={m.id} className="flex items-center justify-between rounded-lg border p-3 text-sm">
-            <span>{m.name}<span className="ml-2 text-xs text-gray-500">{m.createdAt.slice(0, 10)} 加入</span></span>
-            <button className="text-xs text-gray-500 underline" onClick={() => void call('DELETE', { id: m.id })}>停用链接</button>
+            <span className="min-w-0">
+              {m.name}
+              <span className="ml-2 text-xs text-gray-500">
+                {m.createdAt.slice(0, 10)} 加入 · {m.via === 'google' ? `Google${m.email ? ` ${m.email}` : ''}` : '专属链接'}
+              </span>
+            </span>
+            <button className="shrink-0 text-xs text-gray-500 underline" onClick={() => void call('DELETE', { id: m.id })}>停用</button>
           </li>
         ))}
       </ul>

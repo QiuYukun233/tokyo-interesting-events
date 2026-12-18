@@ -23,6 +23,12 @@ export function SiteNav({ current, className = 'mb-4' }: { current?: string; cla
     return () => { cancelled = true; };
   }, []);
 
+  // Clears the cookie on the server, since a Google session cookie is HttpOnly.
+  async function signOut() {
+    await fetch('/api/auth/logout', { method: 'POST' }).catch(() => undefined);
+    window.location.assign('/');
+  }
+
   const items = navFor({ role: me?.role ?? null, current: current ?? null });
   return (
     <nav aria-label="站内导航" className={`flex flex-wrap items-center gap-x-3 gap-y-1 border-b pb-2 text-sm ${className}`}>
@@ -32,7 +38,16 @@ export function SiteNav({ current, className = 'mb-4' }: { current?: string; cla
           {item.label}
         </a>
       ))}
-      <span className="ml-auto text-xs text-gray-500">{me === undefined ? '' : whoLabel(me)}</span>
+      <span className="ml-auto flex items-center gap-2 text-xs text-gray-500">
+        {me === undefined ? null : me ? (
+          <>
+            <span>{whoLabel(me)}</span>
+            <button className="underline" onClick={() => void signOut()}>退出</button>
+          </>
+        ) : current === 'login' ? <span>{whoLabel(me)}</span> : (
+          <a className="font-bold text-black underline" href="/login">登录</a>
+        )}
+      </span>
     </nav>
   );
 }
@@ -43,6 +58,9 @@ export function NeedToken({ current }: { current?: string }) {
     <main className="mx-auto max-w-lg p-6">
       <SiteNav current={current} />
       <h1 className="text-lg font-bold">这一页要先确认你是谁</h1>
+      <p className="mt-2 text-sm">
+        <a className="font-bold underline" href="/login">用 Google 账号登录 →</a>
+      </p>
       <p className="mt-2 text-sm">
         收到过专属链接的朋友：重新点一次那个链接，这台设备就会记住你。
       </p>

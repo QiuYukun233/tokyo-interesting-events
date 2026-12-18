@@ -15,6 +15,8 @@
 **多人（2026-12-18）**：站长在 `/people` 给朋友生成 `/join/<token>` 链接，朋友有自己的队列。
 成员不进原来的表，每人一套 `<表>__<成员id>`，靠改写表名的客户端隔离；见 `docs/多人设计.md`。
 路由一律用 `sessionFor(request)` 取身份和客户端，不要直接 `cloudClient()` 读个人数据。
+**Google 登录（2026-12-18）**：`/login` 用 Google 账号登录，首次自动成为成员（上限 30）。
+只需环境变量 `GOOGLE_CLIENT_ID`；验证在 `lib/google-auth.mjs`，会话存 `member_sessions`。
 
 ## 常用命令
 
