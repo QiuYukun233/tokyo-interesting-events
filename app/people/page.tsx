@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
+import { SiteNav, NeedToken } from '../_components/site-nav';
 
 type Member = { id: string; name: string; createdAt: string; revokedAt: string | null };
 type Created = { id: string; name: string; token: string };
@@ -60,20 +61,24 @@ ${url}`);
     }
   }
 
-  if (state === 'denied') return <main className="p-8">先去<a className="underline" href="/queue">队列页</a>输入口令。</main>;
-  if (state === 'forbidden') return <main className="p-8">这一页只有站长能看。<a className="underline" href="/queue">回队列</a></main>;
+  if (state === 'denied') return <NeedToken current="people" />;
+  if (state === 'forbidden') {
+    return (
+      <main className="mx-auto max-w-lg p-6">
+        <SiteNav />
+        <p>这一页只有站长能看。</p>
+      </main>
+    );
+  }
 
   const active = (members ?? []).filter((m) => !m.revokedAt);
   const revoked = (members ?? []).filter((m) => m.revokedAt);
 
   return (
     <main className="mx-auto max-w-lg p-6">
-      <header className="mb-4 flex items-center justify-between">
+      <SiteNav current="people" />
+      <header className="mb-4">
         <h1 className="text-lg font-bold">朋友们{members ? `（${active.length}）` : ''}</h1>
-        <span className="flex gap-2 text-sm">
-          <a className="rounded border px-2 py-1" href="/wantlist">想去清单</a>
-          <a className="rounded border px-2 py-1" href="/queue">回队列</a>
-        </span>
       </header>
       <p className="mb-3 text-sm text-gray-500">
         给每个朋友生成一个专属链接。朋友打开后有自己的队列和想去清单，和你的互不影响。

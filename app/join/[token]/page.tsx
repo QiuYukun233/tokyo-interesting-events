@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import Link from 'next/link';
 import { useParams } from 'next/navigation';
 
 // A friend's way in: the link carries their token. Opening it stores the
@@ -31,7 +32,14 @@ export default function JoinPage() {
   }, [token]);
 
   if (state === 'checking') return <main className="p-8">正在确认链接…</main>;
-  if (state === 'bad') return <main className="mx-auto max-w-md p-8">这个链接已经失效了，请找发给你链接的人再要一个。</main>;
+  if (state === 'bad') {
+    return (
+      <main className="mx-auto max-w-md p-8">
+        <p>这个链接已经失效了，请找发给你链接的人再要一个。</p>
+        <Link className="mt-3 inline-block text-sm underline" href="/">去首页看看公开的活动</Link>
+      </main>
+    );
+  }
   if (state === 'error') return <main className="mx-auto max-w-md p-8">没连上，稍后再打开这个链接试试。</main>;
   return (
     <main className="mx-auto max-w-md p-8">
@@ -45,7 +53,10 @@ export default function JoinPage() {
       <p className="mt-2 text-sm text-gray-500">
         你选了「想去」的活动，同样想去的朋友会看到你的名字；其他选择和你写的话别人看不到。
       </p>
-      <a className="mt-5 inline-block rounded border px-4 py-2 font-bold" href="/queue">开始第一轮 →</a>
+      <div className="mt-5 flex flex-wrap items-center gap-3">
+        <a className="inline-block rounded border px-4 py-2 font-bold" href="/queue">开始第一轮 →</a>
+        <Link className="text-sm underline" href="/">先看看首页</Link>
+      </div>
     </main>
   );
 }

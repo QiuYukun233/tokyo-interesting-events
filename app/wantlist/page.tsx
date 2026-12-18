@@ -1,6 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
+import { SiteNav, NeedToken } from '../_components/site-nav';
 
 type Outcome = 'loved' | 'fine' | 'meh' | 'missed';
 type MissedWhy = 'time' | 'company' | 'money' | 'forgot' | 'lost_interest';
@@ -46,7 +47,6 @@ function daysUntil(date: string): number {
 export default function WantlistPage() {
   const [items, setItems] = useState<WantItem[] | null>(null);
   const [friends, setFriends] = useState<Friend[]>([]);
-  const [isOwner, setIsOwner] = useState(false);
   const [denied, setDenied] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [shareMsg, setShareMsg] = useState<Record<string, string>>({});
@@ -63,7 +63,6 @@ export default function WantlistPage() {
       if (response.status === 401) { setDenied(true); return; }
       if (!response.ok) throw new Error(String(response.status));
       const data = (await response.json()) as { items: WantItem[]; friends?: Friend[]; me?: { role: string } };
-      setIsOwner(data.me?.role === 'owner');
       setItems(data.items);
       setFriends(data.friends ?? []);
     } catch {
@@ -150,16 +149,17 @@ ${url}`);
     );
   }
 
-  if (denied) return <main className="p-8">先去<a className="underline" href="/queue">队列页</a>输入口令。</main>;
+  if (denied) return <NeedToken current="wantlist" />;
   if (error) {
     return (
       <main className="mx-auto max-w-md p-8">
+        <SiteNav current="wantlist" />
         <p>{error}</p>
         <button className="mt-4 rounded border px-4 py-2" onClick={() => void load()}>重试</button>
       </main>
     );
   }
-  if (!items) return <main className="p-8">加载中…</main>;
+  if (!items) return <main className="mx-auto max-w-lg p-6"><SiteNav current="wantlist" /><p>加载中…</p></main>;
 
   const upcoming = items.filter((i) => !i.ended);
   const toAsk = items.filter((i) => i.ended && !i.visit);
@@ -167,13 +167,9 @@ ${url}`);
 
   return (
     <main className="mx-auto max-w-lg p-6">
-      <header className="mb-4 flex items-center justify-between">
+      <SiteNav current="wantlist" />
+      <header className="mb-4">
         <h1 className="text-lg font-bold">想去清单（{upcoming.length}）</h1>
-        <span className="flex gap-2 text-sm">
-          {isOwner ? <a className="rounded border px-2 py-1" href="/people">朋友们</a> : null}
-          <a className="rounded border px-2 py-1" href="/follows">跟踪的人</a>
-          <a className="rounded border px-2 py-1" href="/queue">回队列</a>
-        </span>
       </header>
       {toAsk.length ? (
         <section className="mb-6">

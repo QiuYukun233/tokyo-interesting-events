@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useState } from 'react';
 import { TAG_VOCABULARY } from '../../lib/tag-vocabulary.mjs';
+import { SiteNav } from '../_components/site-nav';
 
 type Why = { code: string; name?: string; days?: number; span?: number; tags?: string[] };
 type Item = {
@@ -119,7 +120,11 @@ export default function QueuePage() {
   if (needToken) {
     return (
       <main className="mx-auto max-w-md p-8">
+        <SiteNav current="queue" />
         <h1 className="text-xl font-bold">这里需要口令</h1>
+        <p className="mt-2 text-sm text-gray-500">
+          收到过专属链接的朋友不用口令：重新点一次那个链接，这台设备就会记住你。
+        </p>
         {/* A real <form> so the mobile keyboard's go/enter key submits. */}
         <form onSubmit={(e) => { e.preventDefault(); setToken(tokenInput.trim()); void load(tag, { fromSubmit: true }); }}>
           <input className="mt-4 w-full rounded border p-2" type="password" value={tokenInput}
@@ -135,12 +140,13 @@ export default function QueuePage() {
   if (error) {
     return (
       <main className="mx-auto max-w-md p-8">
+        <SiteNav current="queue" />
         <p>{error}</p>
         <button className="mt-4 rounded border px-4 py-2" onClick={() => void load(tag)}>重试</button>
       </main>
     );
   }
-  if (loading || !round) return <main className="p-8">加载中…</main>;
+  if (loading || !round) return <main className="mx-auto max-w-lg p-6"><SiteNav current="queue" /><p>加载中…</p></main>;
 
   const item = round.items[index];
   const done = !item;
@@ -150,7 +156,8 @@ export default function QueuePage() {
 
   return (
     <main className="mx-auto max-w-lg p-6">
-      <header className="mb-4 flex items-center justify-between">
+      <SiteNav current="queue" />
+      <header className="mb-4 flex flex-wrap items-center justify-between gap-2">
         <h1 className="text-lg font-bold">探索队列{round.tag ? `｜${round.tag}` : ''}</h1>
         <div className="flex gap-2">
           <input className="w-24 rounded border p-1 text-sm" value={tag} placeholder="按 tag 开轮"
@@ -158,8 +165,6 @@ export default function QueuePage() {
           <button className="rounded border px-2 text-sm" onClick={() => void load(tag)}>开专题轮</button>
           <button className={`rounded border px-2 text-sm ${subs.length ? 'border-black font-bold' : ''}`}
             onClick={() => setShowSubs((v) => !v)}>订阅{subs.length ? `(${subs.length})` : ''}</button>
-          <a className="rounded border px-2 py-1 text-sm" href="/wantlist">想去清单</a>
-          <a className="rounded border px-2 py-1 text-sm" href="/calendar">日历</a>
         </div>
       </header>
 
@@ -195,9 +200,12 @@ export default function QueuePage() {
             可以 {Object.values(votes).filter((v) => v === 'ok').length} ·
             不想去 {Object.values(votes).filter((v) => v === 'no').length}
           </p>
-          <button className="mt-4 rounded bg-black px-4 py-2 text-white!" onClick={() => void load(tag)}>
-            开下一轮
-          </button>
+          <div className="mt-4 flex flex-wrap items-center gap-3">
+            <button className="rounded bg-black px-4 py-2 text-white!" onClick={() => void load(tag)}>
+              开下一轮
+            </button>
+            <a className="text-sm underline" href="/wantlist">看想去清单 →</a>
+          </div>
         </section>
       ) : (
         <section className="rounded-lg border p-6">
