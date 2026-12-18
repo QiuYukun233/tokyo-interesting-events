@@ -55,3 +55,11 @@ export async function inviteClient(code) {
 export function errorResponse(error) {
   return Response.json({ error: error.message }, { status: error.status ?? 400 });
 }
+
+/**
+ * The cookie every way of signing in ends in. Same name the passphrase form
+ * and a friend's link set from the browser, so one lookup covers all three.
+ */
+export function sessionCookie(token, { maxAge = 31536000 } = {}) {
+  return `queue_token=${encodeURIComponent(token)}; Path=/; Max-Age=${maxAge}; SameSite=Lax; HttpOnly; Secure`;
+}

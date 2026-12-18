@@ -44,7 +44,10 @@ function whyText(why: Why): string | null {
   }
 }
 
-function setToken(token: string) {
+// A Google session cookie is HttpOnly, and script cannot replace one; the
+// server clears it first so the passphrase typed here is the one that counts.
+async function setToken(token: string) {
+  await fetch('/api/auth/logout', { method: 'POST' }).catch(() => undefined);
   document.cookie = `queue_token=${encodeURIComponent(token)}; path=/; max-age=31536000; samesite=lax`;
 }
 
@@ -121,13 +124,17 @@ export default function QueuePage() {
     return (
       <main className="mx-auto max-w-md p-8">
         <SiteNav current="queue" />
-        <h1 className="text-xl font-bold">这里需要口令</h1>
-        <p className="mt-2 text-sm text-gray-500">
-          收到过专属链接的朋友不用口令：重新点一次那个链接，这台设备就会记住你。
+        <h1 className="text-xl font-bold">先登录</h1>
+        <p className="mt-2 text-sm">
+          <a className="font-bold underline" href="/login">用 Google 账号登录 →</a>
         </p>
+        <p className="mt-2 text-sm text-gray-500">
+          收到过专属链接的朋友：重新点一次那个链接，这台设备就会记住你。
+        </p>
+        <p className="mt-6 text-sm text-gray-500">站长用口令：</p>
         {/* A real <form> so the mobile keyboard's go/enter key submits. */}
-        <form onSubmit={(e) => { e.preventDefault(); setToken(tokenInput.trim()); void load(tag, { fromSubmit: true }); }}>
-          <input className="mt-4 w-full rounded border p-2" type="password" value={tokenInput}
+        <form onSubmit={(e) => { e.preventDefault(); void setToken(tokenInput.trim()).then(() => load(tag, { fromSubmit: true })); }}>
+          <input className="mt-1 w-full rounded border p-2" type="password" value={tokenInput}
             onChange={(e) => setTokenInput(e.target.value)} placeholder="QUEUE_TOKEN" />
           {tokenMsg ? <p className="mt-2 text-sm text-red-600">{tokenMsg}</p> : null}
           {/* text-white! (important): globals.css's unlayered `button { color:inherit }`
