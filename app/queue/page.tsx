@@ -6,7 +6,7 @@ import { SiteNav, PageHead } from '../_components/site-nav';
 import { artFor, dateBlock } from '../../lib/card-art.mjs';
 import { blurbOf } from '../../lib/blurb.mjs';
 
-type Why = { code: string; name?: string; days?: number; span?: number; tags?: string[] };
+type Why = { code: string; name?: string; days?: number; span?: number; tags?: string[]; hobbyId?: string; level?: number; label?: string; hint?: string };
 type Item = {
   id: string; title: string; titleZh: string | null; place: string | null;
   time: string | null; price: string | null; startDate: string; endDate: string | null;
@@ -43,6 +43,8 @@ function whyText(why: Why): string | null {
     case 'family': return '这类来源你之前想去过';
     case 'tags': return `你喜欢 ${(why.tags ?? []).join('、')}`;
     case 'unexplored': return '这类你还没表过态';
+    // Hobby roads get a line of their own on the card (see hobbyLine).
+    case 'next_step': case 'try_once': return null;
     default: return null;
   }
 }
@@ -169,6 +171,7 @@ export default function QueuePage() {
   const art = item ? artFor(item) : null;
   const when = item ? dateBlock(item.startDate) : null;
   const whys = item ? (item.why ?? []).map(whyText).filter(Boolean) : [];
+  const road = item?.why?.find((w) => w.code === 'next_step' || w.code === 'try_once');
   const blurb = item ? blurbOf(item) : null;
 
   return (
@@ -240,6 +243,14 @@ export default function QueuePage() {
                 <p className="tk-note tk-note-hot mt-3 text-sm">
                   这类你多半不想去。但是——有 {item.counterNote.popularity} 个人想看或看过，
                   是同类 {item.counterNote.familySize} 条里最多的。这一条投「不想去」不会影响以后的推荐。
+                </p>
+              ) : null}
+              {road ? (
+                <p className="tk-note tk-note-hot mb-3 text-sm">
+                  {road.code === 'next_step'
+                    ? <>你在走「{road.name}」这条路 · 第 {road.level} 步：{road.label}。</>
+                    : <>试一次「{road.name}」：{road.label}。{road.hint ?? '不需要懂，去看一眼'}。</>}
+                  {' '}<a className="tk-link" href={`/hobbies/${road.hobbyId}`}>看这条路 →</a>
                 </p>
               ) : null}
               {whys.length ? <p className="tk-why">{whys.join(' · ')}</p> : null}

@@ -2,6 +2,7 @@ import { sessionFor } from '../_client.js';
 import { currentRound } from '../../../lib/cloud-api.mjs';
 import watchlist from '../../../data/watchlist.json';
 import annual from '../../../data/annual.json';
+import hobbies from '../../../data/hobbies.json';
 
 export async function GET(request) {
   const session = await sessionFor(request);
@@ -12,7 +13,7 @@ export async function GET(request) {
     // The repo watchlist is the owner's own taste; a member starts from none
     // and builds theirs on /follows. The annual calendar is everyone's.
     const list = session.user.role === 'owner' ? watchlist : { entries: [] };
-    return Response.json({ ...await currentRound(client, { tag, watchlist: list, annual }), me: { role: session.user.role, name: session.user.name } });
+    return Response.json({ ...await currentRound(client, { tag, watchlist: list, annual, hobbies }), me: { role: session.user.role, name: session.user.name } });
   } finally {
     client.close();
   }
