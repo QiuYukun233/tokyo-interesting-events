@@ -8,6 +8,11 @@ import { blurbOf } from '../../lib/blurb.mjs';
 type Outcome = 'loved' | 'fine' | 'meh' | 'missed';
 type MissedWhy = 'time' | 'company' | 'money' | 'forgot' | 'lost_interest';
 type Visit = { outcome: Outcome; missedWhy: MissedWhy | null; note: string | null };
+// What the server names right after a visit that went well (lib/cloud-api.mjs logVisit).
+type NextStep = {
+  hobbyId: string; name: string; level: number | null; label: string | null;
+  candidate: { id: string; title: string; titleZh: string | null; startDate: string; ongoing: boolean } | null;
+};
 
 type WantItem = {
   id: string; title: string; titleZh: string | null; place: string | null;
@@ -58,6 +63,9 @@ export default function WantlistPage() {
   const [notes, setNotes] = useState<Record<string, string>>({});
   const [visitMsg, setVisitMsg] = useState<Record<string, string>>({});
   const [editing, setEditing] = useState<string | null>(null);
+  const [nextSteps, setNextSteps] = useState<Record<string, NextStep | null>>({});
+  // An item still running that the person says they have already been to.
+  const [beenEarly, setBeenEarly] = useState<string | null>(null);
 
   const load = useCallback(async () => {
     setError(null);
@@ -112,8 +120,10 @@ ${url}`);
         body: JSON.stringify({ candidateId: item.id, outcome, missedWhy, note }),
       });
       if (!response.ok) throw new Error(String(response.status));
-      const { visit } = (await response.json()) as { visit: Visit };
+      const { visit: { next = null, ...visit } } = (await response.json()) as { visit: Visit & { next?: NextStep } };
       setItems((prev) => prev?.map((i) => (i.id === item.id ? { ...i, visit } : i)) ?? prev);
+      setNextSteps((prev) => ({ ...prev, [item.id]: next }));
+      setBeenEarly(null);
       setAskingWhy(null);
       setEditing(null);
       setVisitMsg((prev) => ({ ...prev, [item.id]: '' }));
@@ -166,9 +176,11 @@ ${url}`);
   }
   if (!items) return <main className="tk-page"><SiteNav current="wantlist" /><p className="tk-empty mt-8">加载中…</p></main>;
 
-  const upcoming = items.filter((i) => !i.ended);
+  // Answering does not wait for the last day: a show that runs two months can
+  // be seen in its first week, and a shop never ends at all.
+  const upcoming = items.filter((i) => !i.ended && !i.visit);
   const toAsk = items.filter((i) => i.ended && !i.visit);
-  const answered = items.filter((i) => i.ended && i.visit).reverse();
+  const answered = items.filter((i) => i.visit).reverse();
 
   return (
     <main className="tk-page">
@@ -225,7 +237,9 @@ ${url}`);
                   {item.sourceUrl ? (
                     <a className="tk-link text-xs" href={item.sourceUrl} target="_blank" rel="noreferrer">主办方页面 ↗︎</a>
                   ) : null}
+                  <button className="tk-mute text-xs underline" onClick={() => setBeenEarly(beenEarly === item.id ? null : item.id)}>已经去过了</button>
                 </p>
+                {beenEarly === item.id ? followUp(item) : null}
                 {shareMsg[item.id] ? <p className="tk-mute mt-2 text-xs">{shareMsg[item.id]}</p> : null}
                 {item.invite?.replies.length ? (
                   <ul className="tk-note mt-3 space-y-1 text-sm">
@@ -254,6 +268,16 @@ ${url}`);
                 </p>
                 {item.visit!.outcome === 'loved' ? (
                   <p className="mt-2 text-xs"><a className="tk-link" href="/follows">以后盯着这家主办 →</a></p>
+                ) : null}
+                {nextSteps[item.id] ? (
+                  <p className="tk-note tk-note-hot mt-2 text-sm">
+                    {nextSteps[item.id]!.candidate ? (
+                      <>「{nextSteps[item.id]!.name}」的下一步 · 第 {nextSteps[item.id]!.level} 步 {nextSteps[item.id]!.label}：
+                        <b>{nextSteps[item.id]!.candidate!.titleZh ?? nextSteps[item.id]!.candidate!.title}</b>
+                        {nextSteps[item.id]!.candidate!.ongoing ? '' : `（${nextSteps[item.id]!.candidate!.startDate}）`}。</>
+                    ) : <>这算在「{nextSteps[item.id]!.name}」这条路上。现在还没有下一步的活动。</>}
+                    {' '}<a className="tk-link" href={`/hobbies/${nextSteps[item.id]!.hobbyId}`}>看这条路 →</a>
+                  </p>
                 ) : null}
                 {editing === item.id ? followUp(item) : null}
               </li>
