@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-25T14:03:16+09:00",
+  "updatedAt": "2026-12-26T11:21:18+09:00",
   "summary": {
-    "total": 8272,
-    "pending": 7608,
+    "total": 8281,
+    "pending": 7616,
     "published": 138,
-    "rejected": 526,
+    "rejected": 527,
     "byType": [
       {
         "objectType": "activity",
@@ -34,7 +34,7 @@
       {
         "objectType": "event",
         "state": "pending",
-        "n": 6401
+        "n": 6409
       },
       {
         "objectType": "event",
@@ -44,7 +44,7 @@
       {
         "objectType": "event",
         "state": "rejected",
-        "n": 339
+        "n": 340
       },
       {
         "objectType": "exhibition",
@@ -116,12 +116,12 @@
       {
         "source": "えん食べ",
         "state": "pending",
-        "n": 374
+        "n": 375
       },
       {
         "source": "My TOKYO",
         "state": "pending",
-        "n": 289
+        "n": 292
       },
       {
         "source": "阿佐ヶ谷ロフトA",
@@ -131,17 +131,17 @@
       {
         "source": "新宿ロフトプラスワン",
         "state": "pending",
-        "n": 272
+        "n": 273
       },
       {
         "source": "Rock Cafe Loft",
         "state": "pending",
-        "n": 259
+        "n": 261
       },
       {
         "source": "LOFT9 Shibuya",
         "state": "pending",
-        "n": 254
+        "n": 255
       },
       {
         "source": "Tokyo Big Sight",
@@ -156,7 +156,7 @@
       {
         "source": "東京都立産業貿易センター 浜松町館",
         "state": "rejected",
-        "n": 131
+        "n": 132
       },
       {
         "source": "東京都立産業貿易センター 台東館",
@@ -1448,34 +1448,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "012036e34d47",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "新 居酒屋ゆうれい",
-          "titleZh": "新 居酒屋ゆうれい",
-          "place": "神保町シアター",
-          "time": "7回上映 · 12:00 / 13:15 / 16:30 / 17:45 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&q=%E6%96%B0+%E5%B1%85%E9%85%92%E5%B1%8B%E3%82%86%E3%81%86%E3%82%8C%E3%81%84",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "渡邊孝好監督レアもの大会 ～DVD＆Blu-ray化も配信もされない傑作たち～",
-          "objectType": "event",
-          "blurb": "居酒屋老板被前妻幽灵缠上的老片新版，在小影院看翻新的故事。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T03:01:33.491Z"
-        },
-        {
           "id": "0ed501941c62",
           "startDate": "2026-12-19",
           "title": "リアル脱出ゲーム『10minutes Table Game バーコードだらけの爆弾からの脱出』",
@@ -1526,267 +1498,6 @@
             "signal:escape_room"
           ],
           "firstSeenAt": "2026-12-20T00:53:48.700Z"
-        },
-        {
-          "id": "3f78ba2b3560",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "ショムニ",
-          "titleZh": "ショムニ",
-          "place": "神保町シアター",
-          "time": "7回上映 · 12:00 / 13:15 / 14:20 / 16:30 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&q=%E3%82%B7%E3%83%A7%E3%83%A0%E3%83%8B",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "渡邊孝好監督レアもの大会 ～DVD＆Blu-ray化も配信もされない傑作たち～",
-          "objectType": "event",
-          "blurb": "在神保町シアター观看以90年代东京为背景改编自漫画的剧场版《ショムニ》。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T03:01:33.491Z"
-        },
-        {
-          "id": "4e359f7542b8",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "殿様ホテル",
-          "titleZh": "殿様ホテル",
-          "place": "シネマヴェーラ渋谷",
-          "time": "7回上映 · 11:00 / 13:20 / 16:55 / 17:05 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%A9%E6%B8%8B%E8%B0%B7&q=%E6%AE%BF%E6%A7%98%E3%83%9B%E3%83%86%E3%83%AB",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "シネマヴェーラ渋谷と下村健氏が発掘した映画たち 発掘映画特集",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-14T12:38:56.985Z"
-        },
-        {
-          "id": "513377b1863e",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "濱口竜介監督特集",
-          "titleZh": "濱口竜介監督特集",
-          "place": "下高井戸シネマ",
-          "time": "7回上映 · 16:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E4%B8%8B%E9%AB%98%E4%BA%95%E6%88%B8%E3%82%B7%E3%83%8D%E3%83%9E&q=%E6%BF%B1%E5%8F%A3%E7%AB%9C%E4%BB%8B%E7%9B%A3%E7%9D%A3%E7%89%B9%E9%9B%86",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在下高井戸シネマ集中放映滨口龙介执导的影片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-06T05:00:05.829Z"
-        },
-        {
-          "id": "623c08356b3c",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "暖流",
-          "titleZh": "暖流",
-          "place": "シネマヴェーラ渋谷",
-          "time": "3回上映 · 11:00 / 12:50 / 18:50",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%A9%E6%B8%8B%E8%B0%B7&q=%E6%9A%96%E6%B5%81",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "シネマヴェーラ渋谷と下村健氏が発掘した映画たち 発掘映画特集",
-          "objectType": "event",
-          "blurb": "在シネマヴェーラ渋谷上映野村芳太郎执导的电影。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-22T02:10:56.316Z"
-        },
-        {
-          "id": "74da98eb11d4",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "エンジェル 僕の歌は君の歌",
-          "titleZh": "エンジェル 僕の歌は君の歌",
-          "place": "神保町シアター",
-          "time": "7回上映 · 11:00 / 12:00 / 14:15 / 15:30 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&q=%E3%82%A8%E3%83%B3%E3%82%B8%E3%82%A7%E3%83%AB+%E5%83%95%E3%81%AE%E6%AD%8C%E3%81%AF%E5%90%9B%E3%81%AE%E6%AD%8C",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "渡邊孝好監督レアもの大会 ～DVD＆Blu-ray化も配信もされない傑作たち～",
-          "objectType": "event",
-          "blurb": "在神保町シアター放映的电影，讲主人公得知分手恋人将死而奔走改命的恋爱故事。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-29T03:01:33.491Z"
-        },
-        {
-          "id": "a4becf3cdd4f",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "虹の谷",
-          "titleZh": "虹の谷",
-          "place": "シネマヴェーラ渋谷",
-          "time": "5回上映 · 11:00 / 16:50 / 18:45 / 19:10 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%A9%E6%B8%8B%E8%B0%B7&q=%E8%99%B9%E3%81%AE%E8%B0%B7",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "シネマヴェーラ渋谷と下村健氏が発掘した映画たち 発掘映画特集",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-14T12:38:56.985Z"
-        },
-        {
-          "id": "bfe2e4176680",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "〈特集上映〉タル・ベーラ 凝視せよ、抵抗せよ",
-          "titleZh": "〈特集上映〉タル・ベーラ 凝視せよ、抵抗せよ",
-          "place": "シアター・イメージフォーラム",
-          "time": "26回上映 · 10:35 / 10:40 / 10:50 / 11:00 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0&q=%E3%80%88%E7%89%B9%E9%9B%86%E4%B8%8A%E6%98%A0%E3%80%89%E3%82%BF%E3%83%AB%E3%83%BB%E3%83%99%E3%83%BC%E3%83%A9+%E5%87%9D%E8%A6%96%E3%81%9B%E3%82%88%E3%80%81%E6%8A%B5%E6%8A%97%E3%81%9B%E3%82%88",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "シアター・イメージフォーラム举办的タル・ベーラ导演特集放映。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
-        },
-        {
-          "id": "cd66d3a0aef0",
-          "startDate": "2026-12-19",
-          "endDate": "2026-12-25",
-          "title": "『クリスマス・キャロル』",
-          "titleZh": "『クリスマス・キャロル』",
-          "place": "Pit昴／サイスタジオ大山第１",
-          "time": "详见场次",
-          "price": "3,000円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/507173",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団昴",
-          "objectType": "event",
-          "popularity": 7,
-          "blurb": "在Pit昴等场地演出的《クリスマス・キャロル》舞台剧，适合亲子观看。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "8b40ef129a90",
-          "startDate": "2026-12-20",
-          "endDate": "2026-12-25",
-          "title": "ママの新婚旅行（1954）",
-          "titleZh": "ママの新婚旅行（1954）",
-          "place": "シネマヴェーラ渋谷",
-          "time": "5回上映 · 11:00 / 12:45 / 15:15 / 15:50 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%A9%E6%B8%8B%E8%B0%B7&q=%E3%83%9E%E3%83%9E%E3%81%AE%E6%96%B0%E5%A9%9A%E6%97%85%E8%A1%8C%EF%BC%881954%EF%BC%89",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "シネマヴェーラ渋谷と下村健氏が発掘した映画たち 発掘映画特集",
-          "objectType": "event",
-          "blurb": "在シネマヴェーラ渋谷放映佐藤武执导的1954年电影。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-14T12:38:56.985Z"
-        },
-        {
-          "id": "e628a738728f",
-          "startDate": "2026-12-21",
-          "endDate": "2026-12-25",
-          "title": "殺されたスチュワーデス 白か黒か",
-          "titleZh": "殺されたスチュワーデス 白か黒か",
-          "place": "シネマヴェーラ渋谷",
-          "time": "5回上映 · 11:00 / 12:55 / 14:30 / 14:35 ほか",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%B4%E3%82%A7%E3%83%BC%E3%83%A9%E6%B8%8B%E8%B0%B7&q=%E6%AE%BA%E3%81%95%E3%82%8C%E3%81%9F%E3%82%B9%E3%83%81%E3%83%A5%E3%83%AF%E3%83%BC%E3%83%87%E3%82%B9+%E7%99%BD%E3%81%8B%E9%BB%92%E3%81%8B",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "attribution": "シネマヴェーラ渋谷と下村健氏が発掘した映画たち 発掘映画特集",
-          "objectType": "event",
-          "blurb": "猪俣勝人执导的复古犯罪片在シネマヴェーラ渋谷放映。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
           "id": "9a8ccd3ca0f6",
@@ -1927,35 +1638,6 @@
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
         },
         {
-          "id": "50bf76a4304f",
-          "startDate": "2026-12-23",
-          "endDate": "2026-12-25",
-          "title": "～火遊び'26～",
-          "titleZh": "～火遊び'26～",
-          "place": "赤坂CHANCEシアター",
-          "time": "详见场次",
-          "price": "4,500円 ～ 4,500円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/507142",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "フェアリーテイルシアター",
-          "objectType": "event",
-          "popularity": 0,
-          "blurb": "在赤坂CHANCEシアター上演的舞台剧。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
           "id": "542500390066",
           "startDate": "2026-12-23",
           "endDate": "2026-12-27",
@@ -2032,35 +1714,6 @@
           "objectType": "event",
           "popularity": 1,
           "blurb": "在高田馬場ラビネスト上演的舞台剧。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "6a224f613cca",
-          "startDate": "2026-12-23",
-          "endDate": "2026-12-25",
-          "title": "「パンとサーカス そして再び」",
-          "titleZh": "「パンとサーカス そして再び」",
-          "place": "イズモギャラリー",
-          "time": "详见场次",
-          "price": "0円 ～ 4,000円",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://stage.corich.jp/stage/522986",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "Ｏ企画",
-          "objectType": "event",
-          "popularity": 0,
-          "blurb": "在イズモギャラリー上演的舞台剧。",
           "state": "pending",
           "decidedBy": null,
           "reasons": [
@@ -2772,32 +2425,6 @@
           "firstSeenAt": "2026-12-23T02:15:07.818Z"
         },
         {
-          "id": "0a159fdc2b1f",
-          "startDate": "2026-12-25",
-          "title": "マーダーミステリー専門店 ジョイマダ",
-          "titleZh": "マーダーミステリー専門店 ジョイマダ",
-          "place": "東京都新宿区舟町5-6 佐野ビル2階",
-          "time": "平日：13:00-23:00土日：9:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://mdms.jp/shops/joymada",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "0bc4e3974fb9",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -2823,56 +2450,6 @@
             "signal:nature"
           ],
           "firstSeenAt": "2026-12-23T02:15:07.818Z"
-        },
-        {
-          "id": "0c01301af587",
-          "startDate": "2026-12-25",
-          "title": "Rabbithole(ラビットホール) 水道橋店",
-          "titleZh": "Rabbithole(ラビットホール) 水道橋店",
-          "place": "東京都千代田区神田三崎町2-21-10 渡辺ビル3F",
-          "time": "9:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://rabbithole.jp/access/suidobashi",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "0db96348c783",
-          "startDate": "2026-12-25",
-          "title": "ヤンヤン 夏の想い出",
-          "titleZh": "ヤンヤン 夏の想い出",
-          "place": "K's Cinema (ケイズシネマ)",
-          "time": "1回上映 · 10:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=K%27s+Cinema+%28%E3%82%B1%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%8D%E3%83%9E%29&q=%E3%83%A4%E3%83%B3%E3%83%A4%E3%83%B3+%E5%A4%8F%E3%81%AE%E6%83%B3%E3%81%84%E5%87%BA",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "台北一家五口各自经历变化的家族故事，戛纳获奖导演的经典之作。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
           "id": "0dde2ade6c63",
@@ -3260,32 +2837,6 @@
           "firstSeenAt": "2026-12-22T05:00:08.891Z"
         },
         {
-          "id": "16fd47794ca5",
-          "startDate": "2026-12-25",
-          "title": "ロストプロダクト ヨヨギジンチ",
-          "titleZh": "ロストプロダクト ヨヨギジンチ",
-          "place": "東京都渋谷区代々木1-42-2 藤ビル402号室",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://www.lostproduct.jp/yoyogi/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:residential_room",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "17035a3d6947",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -3339,82 +2890,6 @@
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
         },
         {
-          "id": "197165c65def",
-          "startDate": "2026-12-25",
-          "title": "乱",
-          "titleZh": "乱",
-          "place": "新文芸坐",
-          "time": "1回上映 · 09:40",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%96%B0%E6%96%87%E8%8A%B8%E5%9D%90&q=%E4%B9%B1",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在新文芸坐观看黑泽明导演的战国时代剧《乱》，改编自《李尔王》。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:art"
-          ],
-          "signals": [
-            "signal:art"
-          ],
-          "firstSeenAt": "2026-12-12T05:00:05.935Z"
-        },
-        {
-          "id": "19edf8955f1e",
-          "startDate": "2026-12-25",
-          "title": "東京妄想地図 LIVE & TALK クリスマスの途中ですが",
-          "titleZh": "東京妄想地図 LIVE & TALK クリスマスの途中ですが",
-          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
-          "time": "OPEN 18:30 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/371695",
-          "source": "Rock Cafe Loft",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "東京妄想地図的演出与脱口秀，嘉宾为さとうがし。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T05:00:08.155Z"
-        },
-        {
-          "id": "1aefe91ef5ab",
-          "startDate": "2026-12-25",
-          "title": "ロストプロダクト シンジュクジンチ",
-          "titleZh": "ロストプロダクト シンジュクジンチ",
-          "place": "東京都新宿区新宿５丁目11-13 博雅ビル４階",
-          "time": "平日：13:00-22:00土日：9:00-22:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.lostproduct.jp/shinjyuku/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "1b5a9c1a35c3",
           "startDate": "2026-12-25",
           "endDate": "2026-12-30",
@@ -3440,82 +2915,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-05T05:00:06.399Z"
-        },
-        {
-          "id": "1b8ec42261ec",
-          "startDate": "2026-12-25",
-          "title": "#女子ガヤ",
-          "titleZh": "#女子ガヤ",
-          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
-          "time": "OPEN 24:00 / START 24:30",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369141",
-          "source": "阿佐ヶ谷ロフトA",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "出演：定点計画、ジャンク 小森、細野祐作",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "1c8544abe165",
-          "startDate": "2026-12-25",
-          "title": "影武者",
-          "titleZh": "影武者",
-          "place": "新文芸坐",
-          "time": "1回上映 · 12:55",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%96%B0%E6%96%87%E8%8A%B8%E5%9D%90&q=%E5%BD%B1%E6%AD%A6%E8%80%85",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在新文芸坐观看黑泽明导演的战国大片《影武者》，戛纳大奖作品。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:hands_on"
-          ],
-          "signals": [
-            "signal:hands_on"
-          ],
-          "firstSeenAt": "2026-12-12T05:00:05.935Z"
-        },
-        {
-          "id": "217abf1b1bdf",
-          "startDate": "2026-12-25",
-          "title": "ラブ・アクチュアリー",
-          "titleZh": "ラブ・アクチュアリー",
-          "place": "ヒューマントラストシネマ渋谷",
-          "time": "1回上映 · 17:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%8D%E3%83%9E%E6%B8%8B%E8%B0%B7&q=%E3%83%A9%E3%83%96%E3%83%BB%E3%82%A2%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "圣诞前的伦敦，多组人物的恋爱故事交织的群像喜剧。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-12-18T05:00:06.119Z"
         },
         {
           "id": "21c34a165339",
@@ -3570,56 +2969,6 @@
             "signal:in_building"
           ],
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "21df649c3980",
-          "startDate": "2026-12-25",
-          "title": "Queen’ｓWaltz(クインズワルツ) 高田馬場店",
-          "titleZh": "Queen’ｓWaltz(クインズワルツ) 高田馬場店",
-          "place": "東京都新宿区高田馬場1-33-1エスティビル4F",
-          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://queenswaltz.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-12-14T20:13:44.838Z"
-        },
-        {
-          "id": "225246d19967",
-          "startDate": "2026-12-25",
-          "title": "〈特集上映〉CINEMA BAND WAGON vol.2 ヴィータウタス・カトゥクス 、マーク・チュア& ラム・リーシュエン 、大河原恵 監督作品特集",
-          "titleZh": "〈特集上映〉CINEMA BAND WAGON vol.2 ヴィータウタス・カトゥクス 、マーク・チュア& ラム・リーシュエン 、大河原恵 監督作品特集",
-          "place": "シアター・イメージフォーラム",
-          "time": "1回上映 · 21:00",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8%E3%83%95%E3%82%A9%E3%83%BC%E3%83%A9%E3%83%A0&q=%E3%80%88%E7%89%B9%E9%9B%86%E4%B8%8A%E6%98%A0%E3%80%89CINEMA+BAND+WAGON+vol.2+%E3%83%B4%E3%82%A3%E3%83%BC%E3%82%BF%E3%82%A6%E3%82%BF%E3%82%B9%E3%83%BB%E3%82%AB%E3%83%88%E3%82%A5%E3%82%AF%E3%82%B9+%E3%80%81%E3%83%9E%E3%83%BC%E3%82%AF%E3%83%BB%E3%83%81%E3%83%A5%E3%82%A2%26+%E3%83%A9%E3%83%A0%E3%83%BB%E3%83%AA%E3%83%BC%E3%82%B7%E3%83%A5%E3%82%A8%E3%83%B3+%E3%80%81%E5%A4%A7%E6%B2%B3%E5%8E%9F%E6%81%B5+%E7%9B%A3%E7%9D%A3%E4%BD%9C%E5%93%81%E7%89%B9%E9%9B%86",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "監督：夏の終わりの訪問者",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-12T05:00:05.935Z"
         },
         {
           "id": "225ccbc3224d",
@@ -3880,30 +3229,6 @@
           "firstSeenAt": "2026-12-19T01:15:02.955Z"
         },
         {
-          "id": "2c1e55e7b473",
-          "startDate": "2026-12-25",
-          "title": "ラブ＆マーシー 終わらないメロディー",
-          "titleZh": "ラブ＆マーシー 終わらないメロディー",
-          "place": "角川シネマ有楽町",
-          "time": "1回上映 · 14:40",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E8%A7%92%E5%B7%9D%E3%82%B7%E3%83%8D%E3%83%9E%E6%9C%89%E6%A5%BD%E7%94%BA&q=%E3%83%A9%E3%83%96%EF%BC%86%E3%83%9E%E3%83%BC%E3%82%B7%E3%83%BC+%E7%B5%82%E3%82%8F%E3%82%89%E3%81%AA%E3%81%84%E3%83%A1%E3%83%AD%E3%83%87%E3%82%A3%E3%83%BC",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在角川シネマ有楽町观看Bill Pohlad执导的音乐题材电影。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-21T01:13:31.526Z"
-        },
-        {
           "id": "2c218257bffe",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -3956,31 +3281,6 @@
           "firstSeenAt": "2026-12-03T05:00:06.361Z"
         },
         {
-          "id": "2fbf8696430b",
-          "startDate": "2026-12-25",
-          "title": "DEAR SPIELE(ディアシュピール)",
-          "titleZh": "DEAR SPIELE(ディアシュピール)",
-          "place": "東京都中野区東中野4-9-1 第一元太ビル4-A",
-          "time": "13:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.dear-spiele.com/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "2fc516137fd0",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -4004,56 +3304,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-22T05:00:08.891Z"
-        },
-        {
-          "id": "308d3cb73ba7",
-          "startDate": "2026-12-25",
-          "title": "NAZA ナザ",
-          "titleZh": "NAZA ナザ",
-          "place": "ポレポレ東中野",
-          "time": "1回上映 · 16:10",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%9D%E3%83%AC%E3%83%9D%E3%83%AC%E6%9D%B1%E4%B8%AD%E9%87%8E&q=NAZA+%E3%83%8A%E3%82%B6",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "以色列记者与导演深入加沙，追查以色列军队攻击中平民伤亡真相的纪录片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "31478d0f54de",
-          "startDate": "2026-12-25",
-          "title": "本当にあった話（の話）",
-          "titleZh": "本当にあった話（の話）",
-          "place": "ポレポレ東中野",
-          "time": "1回上映 · 19:50",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%9D%E3%83%AC%E3%83%9D%E3%83%AC%E6%9D%B1%E4%B8%AD%E9%87%8E&q=%E6%9C%AC%E5%BD%93%E3%81%AB%E3%81%82%E3%81%A3%E3%81%9F%E8%A9%B1%EF%BC%88%E3%81%AE%E8%A9%B1%EF%BC%89",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在ポレポレ東中野观看水上恒司主演、武井佑吏导演的黑色讽刺电影《本当にあった話（の話）》。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-12-13T05:00:05.742Z"
         },
         {
           "id": "32e7f724eda4",
@@ -4162,30 +3412,6 @@
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
         },
         {
-          "id": "348a03a0f328",
-          "startDate": "2026-12-25",
-          "title": "京都ALS患者嘱託殺人事件",
-          "titleZh": "京都ALS患者嘱託殺人事件",
-          "place": "ユーロスペース",
-          "time": "1回上映 · 14:20",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%A6%E3%83%BC%E3%83%AD%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9&q=%E4%BA%AC%E9%83%BDALS%E6%82%A3%E8%80%85%E5%98%B1%E8%A8%97%E6%AE%BA%E4%BA%BA%E4%BA%8B%E4%BB%B6",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "纪录片追查2020年京都ALS患者嘱托杀人事件，涉及两名医生被捕与网络相遇的经过。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
           "id": "34e80af81277",
           "startDate": "2026-12-25",
           "endDate": "2026-12-28",
@@ -4238,30 +3464,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-19T03:20:25.802Z"
-        },
-        {
-          "id": "373286694974",
-          "startDate": "2026-12-25",
-          "title": "東京妄想地図 LIVE & TALK クリスマスの途中ですが",
-          "titleZh": "東京妄想地図 LIVE & TALK クリスマスの途中ですが",
-          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
-          "time": "OPEN 18:30 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/rockcafe/371695",
-          "source": "Rock Cafe Loft",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "さとうがし的现场演出与对谈活动，地点在新宿歌舞伎町的Rock Cafe Loft is your room。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-22T03:18:49.113Z"
         },
         {
           "id": "37461ec8952e",
@@ -4593,30 +3795,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "441b6b8c369e",
-          "startDate": "2026-12-25",
-          "title": "mystery mansion dots",
-          "titleZh": "mystery mansion dots",
-          "place": "東京都三鷹市下連雀3-23-7 エトワール三鷹第一 B2号室",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://mysterydots.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "blurb": "三鷹的谋杀谜案体验：玩家扮演角色，参与由演员带领的怪奇故事，共同破案。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "4456061ee2f2",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -4640,84 +3818,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-18T03:41:41.101Z"
-        },
-        {
-          "id": "44a10881f013",
-          "startDate": "2026-12-25",
-          "title": "12月企画公演 木六駄・籠太鼓",
-          "titleZh": "12月企画公演 木六駄・籠太鼓",
-          "place": "国立能楽堂",
-          "time": "详见活动页",
-          "price": "4,600円 ～ 7,300円",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://stage.corich.jp/stage/515919",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "国立劇場",
-          "objectType": "event",
-          "popularity": 0,
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "44d14e90348d",
-          "startDate": "2026-12-25",
-          "title": "ポリタスTV 報道ヨミトキ2026総集編SP＠ロフトプラスワン",
-          "titleZh": "ポリタスTV 報道ヨミトキ2026総集編SP＠ロフトプラスワン",
-          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
-          "time": "OPEN 18:15 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/plusone/371384",
-          "source": "新宿ロフトプラスワン",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "出演：青木理、浜田敬子、岡田麻沙",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-17T02:19:31.377Z"
-        },
-        {
-          "id": "47307e922f19",
-          "startDate": "2026-12-25",
-          "title": "Rabbithole(ラビットホール) 池袋店",
-          "titleZh": "Rabbithole(ラビットホール) 池袋店",
-          "place": "東京都豊島区西池袋1-32-8 青木ビル8F",
-          "time": "9:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://rabbithole.jp/access/ikebukuro",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "blurb": "池袋的谋杀谜案场馆，玩家分组扮演角色，参与由演员推进的怪奇故事。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "47dff7b3e49e",
@@ -4929,32 +4029,6 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
-          "id": "4ed5973fa1c5",
-          "startDate": "2026-12-25",
-          "title": "キャロル",
-          "titleZh": "キャロル",
-          "place": "アップリンク吉祥寺",
-          "time": "1回上映 · 20:15",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%A2%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E5%90%89%E7%A5%A5%E5%AF%BA&q=%E3%82%AD%E3%83%A3%E3%83%AD%E3%83%AB",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "1950年代纽约，一名百货店店员与年长女性之间的恋情。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
-        },
-        {
           "id": "4eed20b2ca09",
           "startDate": "2026-12-25",
           "endDate": "2026-12-28",
@@ -5134,29 +4208,6 @@
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
         },
         {
-          "id": "5748da26a2e4",
-          "startDate": "2026-12-25",
-          "title": "嘘の心",
-          "titleZh": "嘘の心",
-          "place": "新文芸坐",
-          "time": "1回上映 · 19:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%96%B0%E6%96%87%E8%8A%B8%E5%9D%90&q=%E5%98%98%E3%81%AE%E5%BF%83",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-18T05:00:06.119Z"
-        },
-        {
           "id": "584a5b95cbc4",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -5287,30 +4338,6 @@
           "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
-          "id": "5c5b1d928028",
-          "startDate": "2026-12-25",
-          "title": "大戸屋「国産黒毛和牛のすき鍋」12月25日から3万食限定！霜降り和牛150gの定食2,090円、アプリクーポンで200円引きに",
-          "titleZh": "大戸屋「国産黒毛和牛のすき鍋」12月25日から3万食限定！霜降り和牛150gの定食2,090円、アプリクーポンで200円引きに",
-          "place": "大戸屋 都内店舗",
-          "time": "营业时间内",
-          "price": "详见记事",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://entabe.jp/62729/ootoya-kuroge-wagyu-sukinabe-2026",
-          "source": "えん食べ",
-          "category": "すき焼き",
-          "objectType": "event",
-          "blurb": "大戸屋推出国产黑毛和牛寿喜锅定食，限量发售。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T02:31:50.244Z"
-        },
-        {
           "id": "5e2927706bc5",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -5363,32 +4390,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-18T05:00:06.119Z"
-        },
-        {
-          "id": "64402dff9207",
-          "startDate": "2026-12-25",
-          "title": "きれっぱしの愛",
-          "titleZh": "きれっぱしの愛",
-          "place": "下高井戸シネマ",
-          "time": "1回上映 · 13:55",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E4%B8%8B%E9%AB%98%E4%BA%95%E6%88%B8%E3%82%B7%E3%83%8D%E3%83%9E&q=%E3%81%8D%E3%82%8C%E3%81%A3%E3%81%B1%E3%81%97%E3%81%AE%E6%84%9B",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在下高井戸シネマ观看フリーヌル・パルマソン执导的冰岛家庭题材影片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:nature"
-          ],
-          "signals": [
-            "signal:nature"
-          ],
-          "firstSeenAt": "2026-12-06T05:00:05.829Z"
         },
         {
           "id": "64778bf53b73",
@@ -5518,32 +4519,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-19T01:15:02.955Z"
-        },
-        {
-          "id": "6766c82191ba",
-          "startDate": "2026-12-25",
-          "title": "スモーク",
-          "titleZh": "スモーク",
-          "place": "新文芸坐",
-          "time": "1回上映 · 16:25",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%96%B0%E6%96%87%E8%8A%B8%E5%9D%90&q=%E3%82%B9%E3%83%A2%E3%83%BC%E3%82%AF",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "保罗·奥斯特编剧、ウェイン・ワン执导的布鲁克林群像剧，新文芸坐放映。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
           "id": "67b9a4fb6567",
@@ -5678,30 +4653,6 @@
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
         },
         {
-          "id": "6cec8635f837",
-          "startDate": "2026-12-25",
-          "title": "#女子ガヤ",
-          "titleZh": "#女子ガヤ",
-          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
-          "time": "OPEN 24:00 / START 24:30",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.loft-prj.co.jp/lofta/369141",
-          "source": "阿佐ヶ谷ロフトA",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "定点計画、ジャンク小森、細野祐作的脱口秀。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T05:00:08.155Z"
-        },
-        {
           "id": "6e8eea5396ec",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -5757,30 +4708,6 @@
           "firstSeenAt": "2026-12-24T02:31:50.244Z"
         },
         {
-          "id": "719c4f544202",
-          "startDate": "2026-12-25",
-          "title": "REX 恐竜物語",
-          "titleZh": "REX 恐竜物語",
-          "place": "神保町シアター",
-          "time": "1回上映 · 14:15",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E7%A5%9E%E4%BF%9D%E7%94%BA%E3%82%B7%E3%82%A2%E3%82%BF%E3%83%BC&q=REX+%E6%81%90%E7%AB%9C%E7%89%A9%E8%AA%9E",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在神保町シアター观看角川春樹执导的影片《REX 恐竜物語》。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-14T12:38:56.985Z"
-        },
-        {
           "id": "71a12c3e7b65",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -5804,33 +4731,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "71e09f967abf",
-          "startDate": "2026-12-25",
-          "title": "ラブ・アクチュアリー",
-          "titleZh": "ラブ・アクチュアリー",
-          "place": "kino cinéma立川髙島屋S.C.館",
-          "time": "1回上映 · 18:35",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=kino+cin%C3%A9ma%E7%AB%8B%E5%B7%9D%E9%AB%99%E5%B3%B6%E5%B1%8BS.C.%E9%A4%A8&q=%E3%83%A9%E3%83%96%E3%83%BB%E3%82%A2%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "理查德·柯蒂斯执导的群像爱情喜剧，圣诞节前伦敦几组人的恋爱故事，在kino cinéma立川高岛屋S.C.館放映。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-12-18T05:00:06.119Z"
         },
         {
           "id": "72ca90035a74",
@@ -5909,32 +4809,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-02T05:00:06.114Z"
-        },
-        {
-          "id": "74610fc1a4f0",
-          "startDate": "2026-12-25",
-          "title": "TRPGカフェ モノドラコ",
-          "titleZh": "TRPGカフェ モノドラコ",
-          "place": "東京都台東区東上野2-15-11 ニュー佐藤ビル2F",
-          "time": "11:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.monodraco.com/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "75375b4b8cc0",
@@ -6067,30 +4941,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "7b2507c67355",
-          "startDate": "2026-12-25",
-          "title": "真夏の夜のジャズ",
-          "titleZh": "真夏の夜のジャズ",
-          "place": "角川シネマ有楽町",
-          "time": "1回上映 · 17:20",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E8%A7%92%E5%B7%9D%E3%82%B7%E3%83%8D%E3%83%9E%E6%9C%89%E6%A5%BD%E7%94%BA&q=%E7%9C%9F%E5%A4%8F%E3%81%AE%E5%A4%9C%E3%81%AE%E3%82%B8%E3%83%A3%E3%82%BA",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在角川シネマ有楽町观看Bert Stern执导的爵士主题纪录片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-21T01:13:31.526Z"
         },
         {
           "id": "7b3fd82b77ad",
@@ -6302,32 +5152,6 @@
           "firstSeenAt": "2026-12-22T05:00:08.891Z"
         },
         {
-          "id": "825f022b57de",
-          "startDate": "2026-12-25",
-          "title": "ロストプロダクト ギョエンジンチ",
-          "titleZh": "ロストプロダクト ギョエンジンチ",
-          "place": "東京都東京新宿1丁目15 柳生ビル2階/4階",
-          "time": "平日：18:00-23:00土日：10:00-23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://www.lostproduct.jp/gekiteki/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "853d4d5ca82f",
           "startDate": "2026-12-25",
           "endDate": "2026-12-27",
@@ -6378,31 +5202,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-16T05:00:10.551Z"
-        },
-        {
-          "id": "87ee3239c45f",
-          "startDate": "2026-12-25",
-          "title": "マダミスHOUSE 渋谷店",
-          "titleZh": "マダミスHOUSE 渋谷店",
-          "place": "東京都渋谷区桜丘町16-8アトラス桜丘4F",
-          "time": "13:00～22:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://werewolf-house.com/murder-mystery/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "88b3b662ccbd",
@@ -6508,30 +5307,6 @@
           "firstSeenAt": "2026-12-09T05:00:06.999Z"
         },
         {
-          "id": "8c52d47fcf2f",
-          "startDate": "2026-12-25",
-          "title": "魂のきせき",
-          "titleZh": "魂のきせき",
-          "place": "ユーロスペース",
-          "time": "1回上映 · 12:20",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%A6%E3%83%BC%E3%83%AD%E3%82%B9%E3%83%9A%E3%83%BC%E3%82%B9&q=%E9%AD%82%E3%81%AE%E3%81%8D%E3%81%9B%E3%81%8D",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在ユーロスペース放映的纪录片，拍摄多年后仍带着性暴力创伤生活的幸存者。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
           "id": "8c8f24f89866",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -6582,32 +5357,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "8dc530d77a80",
-          "startDate": "2026-12-25",
-          "title": "探偵キャンプ",
-          "titleZh": "探偵キャンプ",
-          "place": "東京都中央区銀座1丁目14-14 銀座中公ビル4階",
-          "time": "土日祝 13:30〜23:00 / 水木金 19:00〜23:00※最終入店時間は21時となります",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://tanteicamp.experiful.jp",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "8dc5e1451652",
@@ -6789,57 +5538,6 @@
           "firstSeenAt": "2026-11-25T04:54:07.586Z"
         },
         {
-          "id": "967dc02d48f9",
-          "startDate": "2026-12-25",
-          "title": "伊能と松本 東京決戦vol.2",
-          "titleZh": "伊能と松本 東京決戦vol.2",
-          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
-          "time": "OPEN 18:00 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/lofta/369578",
-          "source": "阿佐ヶ谷ロフトA",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "在阿佐ヶ谷ロフトA听伊能与松本的对谈现场，内容带学术气又热闹。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-11-21T03:11:30.600Z"
-        },
-        {
-          "id": "99ea073e768b",
-          "startDate": "2026-12-25",
-          "title": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
-          "titleZh": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
-          "place": "東京都 新宿区大久保1-11-1 オオモリビル5F",
-          "time": "19:00 ～ 23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://r.goope.jp/kmc1215/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater",
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
           "id": "9ab81ee1acae",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -6865,30 +5563,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-04T05:00:07.233Z"
-        },
-        {
-          "id": "9af734edc836",
-          "startDate": "2026-12-25",
-          "title": "「ココ・パーティン・ココ 進路発表会〜聖なる夜に〜」",
-          "titleZh": "「ココ・パーティン・ココ 進路発表会〜聖なる夜に〜」",
-          "place": "LOFT9 Shibuya（渋谷区円山町）",
-          "time": "OPEN 19:00 / START 20:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.loft-prj.co.jp/schedule/loft9/370439",
-          "source": "LOFT9 Shibuya",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "在LOFT9 Shibuya看ココ・パーティン・ココ与西澤メロディ裕郎带来的进路发表会式对谈。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-02T17:25:59.168Z"
         },
         {
           "id": "9be772cda7a1",
@@ -6966,30 +5640,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-18T05:00:06.119Z"
-        },
-        {
-          "id": "a0751d843b59",
-          "startDate": "2026-12-25",
-          "title": "しゃぶ葉に「いわて牛肩ロース」食べ放題が12月25日から！全国最多11回日本一のブランド和牛、平日ランチ4,399円から数量限定",
-          "titleZh": "しゃぶ葉に「いわて牛肩ロース」食べ放題が12月25日から！全国最多11回日本一のブランド和牛、平日ランチ4,399円から数量限定",
-          "place": "东京都内 · 详见记事",
-          "time": "营业时间内",
-          "price": "详见记事",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://entabe.jp/62730/shabuyo-iwategyu-katarosu-2026",
-          "source": "えん食べ",
-          "category": "しゃぶしゃぶ",
-          "objectType": "event",
-          "blurb": "しゃぶ葉推出いわて牛肩ロース涮涮锅无限量畅吃。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T05:00:08.155Z"
         },
         {
           "id": "a180cdf12e8d",
@@ -7146,57 +5796,6 @@
           "firstSeenAt": "2026-12-05T05:00:06.399Z"
         },
         {
-          "id": "a7919c7f5cc3",
-          "startDate": "2026-12-25",
-          "title": "これからミステリー 中野店",
-          "titleZh": "これからミステリー 中野店",
-          "place": "東京都中野区中野3-34-19 エンタメビル2.3階",
-          "time": "12:00-5:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://fno-mystery.co.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "blurb": "中野店提供的谋杀悬疑游戏，可以亲身参与剧情推理。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "a7bc314ee8b7",
-          "startDate": "2026-12-25",
-          "title": "Au cœur du mensonge",
-          "titleZh": "Au cœur du mensonge",
-          "place": "新文芸坐",
-          "time": "1回上映 · 19:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%96%B0%E6%96%87%E8%8A%B8%E5%9D%90&q=Au+c%C5%93ur+du+mensonge",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "監督：クロード・シャブロル",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-19T01:15:02.955Z"
-        },
-        {
           "id": "a80ce1d9653e",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -7328,58 +5927,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
-        },
-        {
-          "id": "adf3e1bac87d",
-          "startDate": "2026-12-25",
-          "title": "ふくぶくろ",
-          "titleZh": "ふくぶくろ",
-          "place": "東京都豊島区南池袋3-18-40 SHIMAビル 1-B",
-          "time": "详见活动页",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "http://gold-grace.jp/index.html",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "blurb": "池袋举办的谋杀悬疑游戏，可以扮演角色参与解谜。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "aec87901ec48",
-          "startDate": "2026-12-25",
-          "title": "E.T.",
-          "titleZh": "E.T.",
-          "place": "早稲田松竹",
-          "time": "1回上映 · 19:40",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%97%A9%E7%A8%B2%E7%94%B0%E6%9D%BE%E7%AB%B9&q=E.T.",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "在早稲田松竹重映，斯皮尔伯格执导的科幻片，讲述地球少年与滞留外星人的交流。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:nature"
-          ],
-          "signals": [
-            "signal:nature"
-          ],
-          "firstSeenAt": "2026-12-18T05:00:06.119Z"
         },
         {
           "id": "b09dfb108489",
@@ -7595,29 +6142,6 @@
           "firstSeenAt": "2026-12-22T05:00:08.891Z"
         },
         {
-          "id": "b50c17c24b3c",
-          "startDate": "2026-12-25",
-          "title": "伊能と松本 東京決戦vol.2",
-          "titleZh": "伊能と松本 東京決戦vol.2",
-          "place": "阿佐ヶ谷ロフトA（杉並区阿佐谷南）",
-          "time": "OPEN 18:00 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/lofta/369578",
-          "source": "阿佐ヶ谷ロフトA",
-          "category": "トークライブ",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T05:00:08.155Z"
-        },
-        {
           "id": "b676168dddfe",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -7668,59 +6192,6 @@
           "firstSeenAt": "2026-09-02T13:10:44.495Z"
         },
         {
-          "id": "b9b91519670a",
-          "startDate": "2026-12-25",
-          "title": "還り花",
-          "titleZh": "還り花",
-          "place": "池袋シネマ・ロサ",
-          "time": "1回上映 · 17:50",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%B1%A0%E8%A2%8B%E3%82%B7%E3%83%8D%E3%83%9E%E3%83%BB%E3%83%AD%E3%82%B5&q=%E9%82%84%E3%82%8A%E8%8A%B1",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "以菲律宾ボホール岛为舞台，日本青年在失踪恋人消失后寻访真相的奇幻人情剧。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "bb3117313f09",
-          "startDate": "2026-12-25",
-          "title": "Queen’ｓWaltz(クインズワルツ) 大塚店",
-          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大塚店",
-          "place": "東京都豊島区北大塚2-9-8吉田ビル2F",
-          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://queenswaltz.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "blurb": "大冢店的谋杀悬疑游戏，可以亲身参与剧情推理。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-12-14T20:13:44.838Z"
-        },
-        {
           "id": "bb59d5e50f66",
           "startDate": "2026-12-25",
           "endDate": "2026-12-27",
@@ -7769,57 +6240,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-20T00:53:48.700Z"
-        },
-        {
-          "id": "bbd889cca95d",
-          "startDate": "2026-12-25",
-          "title": "トリックスター",
-          "titleZh": "トリックスター",
-          "place": "東京都豊島区北大塚2-6-10 壁田ビル4階6号室",
-          "time": "平日13:00〜23:00 / 土日・祝日10:00〜23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://d-mystery.jp/trickster",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "blurb": "大冢店的谋杀悬疑游戏，可扮演角色参与解谜。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "be14acc38eb0",
-          "startDate": "2026-12-25",
-          "title": "「ココ・パーティン・ココ 進路発表会〜聖なる夜に〜」",
-          "titleZh": "「ココ・パーティン・ココ 進路発表会〜聖なる夜に〜」",
-          "place": "LOFT9 Shibuya（渋谷区円山町）",
-          "time": "OPEN 19:00 / START 20:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://www.loft-prj.co.jp/loft9/370439",
-          "source": "LOFT9 Shibuya",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "ココ・パーティン・ココ的圣诞夜脱口秀活动。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T05:00:08.155Z"
         },
         {
           "id": "be5d9f3be676",
@@ -8212,30 +6632,6 @@
           "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
-          "id": "cdc4ca008dee",
-          "startDate": "2026-12-25",
-          "title": "ディスクロージャー・デイ",
-          "titleZh": "ディスクロージャー・デイ",
-          "place": "早稲田松竹",
-          "time": "2回上映 · 12:10 / 16:55",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%97%A9%E7%A8%B2%E7%94%B0%E6%9D%BE%E7%AB%B9&q=%E3%83%87%E3%82%A3%E3%82%B9%E3%82%AF%E3%83%AD%E3%83%BC%E3%82%B8%E3%83%A3%E3%83%BC%E3%83%BB%E3%83%87%E3%82%A4",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "早稲田松竹放映スティーブン・スピルバーグ执导的科幻悬疑片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-05T03:38:07.388Z"
-        },
-        {
           "id": "cfeb76f89d3d",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -8317,32 +6713,6 @@
           "firstSeenAt": "2026-12-25T05:00:08.590Z"
         },
         {
-          "id": "d7136eb0c1db",
-          "startDate": "2026-12-25",
-          "title": "ラブ・アクチュアリー",
-          "titleZh": "ラブ・アクチュアリー",
-          "place": "アップリンク吉祥寺",
-          "time": "1回上映 · 20:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%82%A2%E3%83%83%E3%83%97%E3%83%AA%E3%83%B3%E3%82%AF%E5%90%89%E7%A5%A5%E5%AF%BA&q=%E3%83%A9%E3%83%96%E3%83%BB%E3%82%A2%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "理查德·柯蒂斯执导的群像爱情喜剧，圣诞节前伦敦几组人的恋爱故事，在アップリンク吉祥寺放映。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
-        },
-        {
           "id": "d9395259a638",
           "startDate": "2026-12-25",
           "endDate": "2026-12-31",
@@ -8368,31 +6738,6 @@
           "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
-          "id": "d944bf25fd44",
-          "startDate": "2026-12-25",
-          "title": "Queen’ｓWaltz(クインズワルツ) 大久保店",
-          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大久保店",
-          "place": "東京都新宿区百人町2-23-7 櫻井ビル202",
-          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://queenswaltz.jp/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-12-14T20:13:44.838Z"
-        },
-        {
           "id": "daecbbcb9912",
           "startDate": "2026-12-25",
           "endDate": "2026-12-27",
@@ -8416,32 +6761,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-23T02:41:05.056Z"
-        },
-        {
-          "id": "db7f33f28131",
-          "startDate": "2026-12-25",
-          "title": "ぐるりのこと。",
-          "titleZh": "ぐるりのこと。",
-          "place": "下高井戸シネマ",
-          "time": "1回上映 · 11:20",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E4%B8%8B%E9%AB%98%E4%BA%95%E6%88%B8%E3%82%B7%E3%83%8D%E3%83%9E&q=%E3%81%90%E3%82%8B%E3%82%8A%E3%81%AE%E3%81%93%E3%81%A8%E3%80%82",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "下高井戸シネマ放映橋口亮輔执导的夫妻十年人生题材剧情片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:art"
-          ],
-          "signals": [
-            "signal:art"
-          ],
-          "firstSeenAt": "2026-12-06T05:00:05.829Z"
         },
         {
           "id": "dd4c50d62b4b",
@@ -8494,32 +6813,6 @@
           "firstSeenAt": "2026-12-22T05:00:08.891Z"
         },
         {
-          "id": "defb4225a056",
-          "startDate": "2026-12-25",
-          "title": "ラブ・アクチュアリー",
-          "titleZh": "ラブ・アクチュアリー",
-          "place": "ヒューマントラストシネマ有楽町",
-          "time": "1回上映 · 17:55",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E3%83%92%E3%83%A5%E3%83%BC%E3%83%9E%E3%83%B3%E3%83%88%E3%83%A9%E3%82%B9%E3%83%88%E3%82%B7%E3%83%8D%E3%83%9E%E6%9C%89%E6%A5%BD%E7%94%BA&q=%E3%83%A9%E3%83%96%E3%83%BB%E3%82%A2%E3%82%AF%E3%83%81%E3%83%A5%E3%82%A2%E3%83%AA%E3%83%BC",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "圣诞前伦敦多组男女的群像恋爱喜剧，首相、作家等各自卷入爱情。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-12-18T05:00:06.119Z"
-        },
-        {
           "id": "df15a26f7f6c",
           "startDate": "2026-12-25",
           "endDate": "2026-12-30",
@@ -8543,30 +6836,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-25T02:30:31.266Z"
-        },
-        {
-          "id": "df2afed4fcc8",
-          "startDate": "2026-12-25",
-          "title": "ポリタスTV 報道ヨミトキ2026総集編SP＠ロフトプラスワン",
-          "titleZh": "ポリタスTV 報道ヨミトキ2026総集編SP＠ロフトプラスワン",
-          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
-          "time": "OPEN 18:15 / START 19:00",
-          "price": "详见活动页",
-          "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://www.loft-prj.co.jp/plusone/371384",
-          "source": "新宿ロフトプラスワン",
-          "category": "トークライブ",
-          "objectType": "event",
-          "blurb": "出演：青木理、浜田敬子、岡田麻沙",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-24T05:00:08.155Z"
         },
         {
           "id": "df7748c709d3",
@@ -8648,56 +6917,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
-        },
-        {
-          "id": "e1b81aa72246",
-          "startDate": "2026-12-25",
-          "title": "花花世界",
-          "titleZh": "花花世界",
-          "place": "東京都台東区東上野5-7 上原ビル4階",
-          "time": "9:00～23:00",
-          "price": "详见活动页",
-          "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://hanahana-sekai.hp.peraichi.com/home/",
-          "source": "マダミスマニア",
-          "category": "マーダーミステリー",
-          "objectType": "event",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [
-            "signal:off_street",
-            "signal:in_building"
-          ],
-          "firstSeenAt": "2026-08-30T06:16:10.175Z"
-        },
-        {
-          "id": "e28988ab5faf",
-          "startDate": "2026-12-25",
-          "title": "東京ランドマーク",
-          "titleZh": "東京ランドマーク",
-          "place": "K's Cinema (ケイズシネマ)",
-          "time": "1回上映 · 20:10",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=K%27s+Cinema+%28%E3%82%B1%E3%82%A4%E3%82%BA%E3%82%B7%E3%83%8D%E3%83%9E%29&q=%E6%9D%B1%E4%BA%AC%E3%83%A9%E3%83%B3%E3%83%89%E3%83%9E%E3%83%BC%E3%82%AF",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "K's Cinema放映林知亜季执导的东京年轻人生活方式剧情片。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-16T05:00:10.551Z"
         },
         {
           "id": "e28a09187296",
@@ -9096,30 +7315,6 @@
           "firstSeenAt": "2026-12-18T05:00:06.119Z"
         },
         {
-          "id": "f7f412555dcf",
-          "startDate": "2026-12-25",
-          "title": "ヒンド・ラジャブの声",
-          "titleZh": "ヒンド・ラジャブの声",
-          "place": "下高井戸シネマ",
-          "time": "1回上映 · 09:30",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E4%B8%8B%E9%AB%98%E4%BA%95%E6%88%B8%E3%82%B7%E3%83%8D%E3%83%9E&q=%E3%83%92%E3%83%B3%E3%83%89%E3%83%BB%E3%83%A9%E3%82%B8%E3%83%A3%E3%83%96%E3%81%AE%E5%A3%B0",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "加沙六岁少女欣德·拉贾布遇难事件改编的纪录电影放映。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-06T05:00:05.829Z"
-        },
-        {
           "id": "f85e5ed74980",
           "startDate": "2026-12-25",
           "endDate": "2026-12-30",
@@ -9193,30 +7388,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-09T05:00:06.999Z"
-        },
-        {
-          "id": "fd66826a7f1b",
-          "startDate": "2026-12-25",
-          "title": "オークストリートの異変",
-          "titleZh": "オークストリートの異変",
-          "place": "早稲田松竹",
-          "time": "2回上映 · 10:10 / 14:55",
-          "price": "详见活动页",
-          "vibe": "艺术现场",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://cinematokyo.com/#view=cinema&cinema=%E6%97%A9%E7%A8%B2%E7%94%B0%E6%9D%BE%E7%AB%B9&q=%E3%82%AA%E3%83%BC%E3%82%AF%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%81%AE%E7%95%B0%E5%A4%89",
-          "source": "東京ミニシアター上映時間",
-          "category": "ミニシアター上映",
-          "objectType": "event",
-          "blurb": "安妮·海瑟薇主演的生存惊悚片，小镇突现异象、恐龙袭击，一家人设法逃生。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-05T03:38:07.388Z"
         },
         {
           "id": "fdec0f602e21",
@@ -9308,8 +7479,8 @@
           "time": "2026年12月26日",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.my.metro.tokyo.lg.jp/w/000-20261127-282111935",
           "source": "My TOKYO",
           "objectType": "event",
@@ -9321,6 +7492,58 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-21T01:13:31.526Z"
+        },
+        {
+          "id": "0a159fdc2b1f",
+          "startDate": "2026-12-26",
+          "title": "マーダーミステリー専門店 ジョイマダ",
+          "titleZh": "マーダーミステリー専門店 ジョイマダ",
+          "place": "東京都新宿区舟町5-6 佐野ビル2階",
+          "time": "平日：13:00-23:00土日：9:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://mdms.jp/shops/joymada",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "0c01301af587",
+          "startDate": "2026-12-26",
+          "title": "Rabbithole(ラビットホール) 水道橋店",
+          "titleZh": "Rabbithole(ラビットホール) 水道橋店",
+          "place": "東京都千代田区神田三崎町2-21-10 渡辺ビル3F",
+          "time": "9:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://rabbithole.jp/access/suidobashi",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "0c84ade7ebe9",
@@ -9425,6 +7648,32 @@
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
         },
         {
+          "id": "16fd47794ca5",
+          "startDate": "2026-12-26",
+          "title": "ロストプロダクト ヨヨギジンチ",
+          "titleZh": "ロストプロダクト ヨヨギジンチ",
+          "place": "東京都渋谷区代々木1-42-2 藤ビル402号室",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.lostproduct.jp/yoyogi/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:residential_room",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "1720ccbcbae6",
           "startDate": "2026-12-26",
           "endDate": "2026-12-30",
@@ -9472,6 +7721,32 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-09-02T12:01:01.557Z"
+        },
+        {
+          "id": "1aefe91ef5ab",
+          "startDate": "2026-12-26",
+          "title": "ロストプロダクト シンジュクジンチ",
+          "titleZh": "ロストプロダクト シンジュクジンチ",
+          "place": "東京都新宿区新宿５丁目11-13 博雅ビル４階",
+          "time": "平日：13:00-22:00土日：9:00-22:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.lostproduct.jp/shinjyuku/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "1c3cf6817089",
@@ -9551,6 +7826,32 @@
           "firstSeenAt": "2026-12-23T02:15:07.818Z"
         },
         {
+          "id": "21df649c3980",
+          "startDate": "2026-12-26",
+          "title": "Queen’ｓWaltz(クインズワルツ) 高田馬場店",
+          "titleZh": "Queen’ｓWaltz(クインズワルツ) 高田馬場店",
+          "place": "東京都新宿区高田馬場1-33-1エスティビル4F",
+          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://queenswaltz.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-14T20:13:44.838Z"
+        },
+        {
           "id": "23506d48f8b2",
           "startDate": "2026-12-26",
           "title": "年末走り納め耐久リレーマラソン2026【東京豊洲会場】",
@@ -9627,6 +7928,30 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
+        },
+        {
+          "id": "2505c0d92621",
+          "startDate": "2026-12-26",
+          "title": "年末年始のカフェ新作まとめ【2026年12月】猿田彦珈琲「おしるこラテ」700円、タリーズ「熟成抹茶 くちどけ和三盆の宇治抹茶ラテ」、スタバ リザーブ カフェの新ドルチェほか",
+          "titleZh": "年末年始のカフェ新作まとめ【2026年12月】猿田彦珈琲「おしるこラテ」700円、タリーズ「熟成抹茶 くちどけ和三盆の宇治抹茶ラテ」、スタバ リザーブ カフェの新ドルチェほか",
+          "place": "タリーズ 都内店舗",
+          "time": "营业时间内",
+          "price": "详见记事",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://entabe.jp/62782/cafe-new-menu-newyear-2026",
+          "source": "えん食べ",
+          "category": "カフェ",
+          "objectType": "event",
+          "blurb": "猿田彦珈琲やタリーズコーヒー、スターバックス リザーブ カフェ、エッグスンシングスで、12月26日から年末年始の期間限定メニューが登場します。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-26T02:17:50.815Z"
         },
         {
           "id": "25796eadda99",
@@ -9776,6 +8101,31 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-24T05:00:08.155Z"
+        },
+        {
+          "id": "2fbf8696430b",
+          "startDate": "2026-12-26",
+          "title": "DEAR SPIELE(ディアシュピール)",
+          "titleZh": "DEAR SPIELE(ディアシュピール)",
+          "place": "東京都中野区東中野4-9-1 第一元太ビル4-A",
+          "time": "13:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.dear-spiele.com/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "30736a088c3c",
@@ -9950,6 +8300,30 @@
           "firstSeenAt": "2026-09-15T07:26:04.954Z"
         },
         {
+          "id": "441b6b8c369e",
+          "startDate": "2026-12-26",
+          "title": "mystery mansion dots",
+          "titleZh": "mystery mansion dots",
+          "place": "東京都三鷹市下連雀3-23-7 エトワール三鷹第一 B2号室",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://mysterydots.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "blurb": "三鷹的谋杀谜案体验：玩家扮演角色，参与由演员带领的怪奇故事，共同破案。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "46b2003fac53",
           "startDate": "2026-12-26",
           "title": "行く年行く年 リンドバーグがけんぞうに乗ってヤッホイ！2026年お疲れ様でしたオールナイト大感謝SP！",
@@ -10020,6 +8394,33 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-23T02:15:07.818Z"
+        },
+        {
+          "id": "47307e922f19",
+          "startDate": "2026-12-26",
+          "title": "Rabbithole(ラビットホール) 池袋店",
+          "titleZh": "Rabbithole(ラビットホール) 池袋店",
+          "place": "東京都豊島区西池袋1-32-8 青木ビル8F",
+          "time": "9:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://rabbithole.jp/access/ikebukuro",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "blurb": "池袋的谋杀谜案场馆，玩家分组扮演角色，参与由演员推进的怪奇故事。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "48cdbc667041",
@@ -10135,7 +8536,7 @@
           "source": "阿佐ヶ谷ロフトA",
           "category": "トークライブ",
           "objectType": "event",
-          "blurb": "出演：柳生玄十郎、上田航平、おミュータンツ 宮戸フィルム",
+          "blurb": "出演：柳生玄十郎、ケイティ、鷹梳あや",
           "state": "pending",
           "decidedBy": null,
           "reasons": [
@@ -10252,8 +8653,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62732/kfc-kenta-oju-2027",
           "source": "えん食べ",
           "category": "フライドチキン",
@@ -10420,6 +8821,32 @@
           "firstSeenAt": "2026-11-29T05:00:07.023Z"
         },
         {
+          "id": "74610fc1a4f0",
+          "startDate": "2026-12-26",
+          "title": "TRPGカフェ モノドラコ",
+          "titleZh": "TRPGカフェ モノドラコ",
+          "place": "東京都台東区東上野2-15-11 ニュー佐藤ビル2F",
+          "time": "11:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.monodraco.com/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "76d73252c746",
           "startDate": "2026-12-26",
           "title": "東京下町めぐりロゲ6",
@@ -10518,6 +8945,32 @@
           "firstSeenAt": "2026-12-21T01:13:31.526Z"
         },
         {
+          "id": "825f022b57de",
+          "startDate": "2026-12-26",
+          "title": "ロストプロダクト ギョエンジンチ",
+          "titleZh": "ロストプロダクト ギョエンジンチ",
+          "place": "東京都東京新宿1丁目15 柳生ビル2階/4階",
+          "time": "平日：18:00-23:00土日：10:00-23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.lostproduct.jp/gekiteki/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "853c2c4776e7",
           "startDate": "2026-12-26",
           "endDate": "2026-12-31",
@@ -10565,6 +9018,57 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-24T05:00:08.155Z"
+        },
+        {
+          "id": "87ee3239c45f",
+          "startDate": "2026-12-26",
+          "title": "マダミスHOUSE 渋谷店",
+          "titleZh": "マダミスHOUSE 渋谷店",
+          "place": "東京都渋谷区桜丘町16-8アトラス桜丘4F",
+          "time": "13:00～22:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://werewolf-house.com/murder-mystery/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
+          "id": "8dc530d77a80",
+          "startDate": "2026-12-26",
+          "title": "探偵キャンプ",
+          "titleZh": "探偵キャンプ",
+          "place": "東京都中央区銀座1丁目14-14 銀座中公ビル4階",
+          "time": "土日祝 13:30〜23:00 / 水木金 19:00〜23:00※最終入店時間は21時となります",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://tanteicamp.experiful.jp",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "97c351173eb5",
@@ -10671,6 +9175,33 @@
           "firstSeenAt": "2026-11-26T04:07:52.080Z"
         },
         {
+          "id": "99ea073e768b",
+          "startDate": "2026-12-26",
+          "title": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
+          "titleZh": "Cafe&Bar KMC(歌舞伎ミステリーカフェ)",
+          "place": "東京都 新宿区大久保1-11-1 オオモリビル5F",
+          "time": "19:00 ～ 23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://r.goope.jp/kmc1215/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "signal:theater"
+          ],
+          "signals": [
+            "signal:theater",
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
+        },
+        {
           "id": "a07f542a1545",
           "startDate": "2026-12-26",
           "title": "のら犬ブラザースのアニメ！ギョーカイ時事放談",
@@ -10723,6 +9254,33 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-12-21T05:00:08.672Z"
+        },
+        {
+          "id": "a7919c7f5cc3",
+          "startDate": "2026-12-26",
+          "title": "これからミステリー 中野店",
+          "titleZh": "これからミステリー 中野店",
+          "place": "東京都中野区中野3-34-19 エンタメビル2.3階",
+          "time": "12:00-5:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://fno-mystery.co.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "blurb": "中野店提供的谋杀悬疑游戏，可以亲身参与剧情推理。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "a81c06739e26",
@@ -10824,6 +9382,32 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-23T02:15:07.818Z"
+        },
+        {
+          "id": "adf3e1bac87d",
+          "startDate": "2026-12-26",
+          "title": "ふくぶくろ",
+          "titleZh": "ふくぶくろ",
+          "place": "東京都豊島区南池袋3-18-40 SHIMAビル 1-B",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "http://gold-grace.jp/index.html",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "blurb": "池袋举办的谋杀悬疑游戏，可以扮演角色参与解谜。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "afaf4106259c",
@@ -10928,6 +9512,60 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-13T05:00:05.742Z"
+        },
+        {
+          "id": "bb3117313f09",
+          "startDate": "2026-12-26",
+          "title": "Queen’ｓWaltz(クインズワルツ) 大塚店",
+          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大塚店",
+          "place": "東京都豊島区北大塚2-9-8吉田ビル2F",
+          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://queenswaltz.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "blurb": "大冢店的谋杀悬疑游戏，可以亲身参与剧情推理。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-14T20:13:44.838Z"
+        },
+        {
+          "id": "bbd889cca95d",
+          "startDate": "2026-12-26",
+          "title": "トリックスター",
+          "titleZh": "トリックスター",
+          "place": "東京都豊島区北大塚2-6-10 壁田ビル4階6号室",
+          "time": "平日13:00〜23:00 / 土日・祝日10:00〜23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://d-mystery.jp/trickster",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "blurb": "大冢店的谋杀悬疑游戏，可扮演角色参与解谜。",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "be1b05e7c585",
@@ -11182,8 +9820,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62731/starbucks-fukairi-hojicha-frappuccino-2026",
           "source": "えん食べ",
           "category": "カフェ",
@@ -11249,6 +9887,31 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-21T01:13:31.526Z"
+        },
+        {
+          "id": "d944bf25fd44",
+          "startDate": "2026-12-26",
+          "title": "Queen’ｓWaltz(クインズワルツ) 大久保店",
+          "titleZh": "Queen’ｓWaltz(クインズワルツ) 大久保店",
+          "place": "東京都新宿区百人町2-23-7 櫻井ビル202",
+          "time": "平日 / 10:00~23:00土日祝日 / 10:00~23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://queenswaltz.jp/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-12-14T20:13:44.838Z"
         },
         {
           "id": "da7d89dd89a3",
@@ -11397,6 +10060,32 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-11-19T03:20:25.802Z"
+        },
+        {
+          "id": "e1b81aa72246",
+          "startDate": "2026-12-26",
+          "title": "花花世界",
+          "titleZh": "花花世界",
+          "place": "東京都台東区東上野5-7 上原ビル4階",
+          "time": "9:00～23:00",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://hanahana-sekai.hp.peraichi.com/home/",
+          "source": "マダミスマニア",
+          "category": "マーダーミステリー",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [
+            "signal:off_street",
+            "signal:in_building"
+          ],
+          "firstSeenAt": "2026-08-30T06:16:10.175Z"
         },
         {
           "id": "e317202a8088",
@@ -11789,8 +10478,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62736/yoshinoya-party-pack-coupon-2026-12",
           "source": "えん食べ",
           "category": "牛丼",
@@ -13166,8 +11855,8 @@
           "time": "OPEN 18:30 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/370541",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -13204,6 +11893,29 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-24T05:00:08.155Z"
+        },
+        {
+          "id": "1ff59052b8fa",
+          "startDate": "2026-12-28",
+          "title": "ulalodistok vol.26",
+          "titleZh": "ulalodistok vol.26",
+          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
+          "time": "OPEN 12:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#6c59c8",
+          "symbol": "♪",
+          "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/371915",
+          "source": "Rock Cafe Loft",
+          "category": "トークライブ",
+          "objectType": "event",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-26T02:17:50.815Z"
         },
         {
           "id": "28464b057151",
@@ -13628,6 +12340,30 @@
           "firstSeenAt": "2026-12-20T00:53:48.700Z"
         },
         {
+          "id": "8011a57bc189",
+          "startDate": "2026-12-28",
+          "title": "今月の宮下雄也vol.109",
+          "titleZh": "今月の宮下雄也vol.109",
+          "place": "新宿ロフトプラスワン（新宿区歌舞伎町）",
+          "time": "OPEN 23:50 / START 1:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.loft-prj.co.jp/plusone/371894",
+          "source": "新宿ロフトプラスワン",
+          "category": "トークライブ",
+          "objectType": "event",
+          "blurb": "出演：宮下雄也、橋本祥平、平野良",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-26T02:17:50.815Z"
+        },
+        {
           "id": "8129d9b9056f",
           "startDate": "2026-12-28",
           "title": "練習会 初心者向け 山手線1周ウォーク 10 20 28 40 42キロ 時速3～4キロ 3000円",
@@ -13885,8 +12621,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62733/mcdonalds-shakashaka-potato-happyturn-2026",
           "source": "えん食べ",
           "category": "フライドポテト",
@@ -14187,8 +12923,8 @@
           "time": "OPEN 13:00 / START 13:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/370238",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -14362,8 +13098,8 @@
           "time": "OPEN 19:00 / START 19:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/370745",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -14937,8 +13673,8 @@
           "time": "OPEN 12:00 / START 12:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/370627",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -15059,8 +13795,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/368172",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -15178,8 +13914,8 @@
           "time": "OPEN 23:45 / START 24:15",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/369323",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -15567,8 +14303,8 @@
           "time": "OPEN 17:30 / START 18:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/368594",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -15710,8 +14446,8 @@
           "time": "OPEN 12:30 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/371692",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -15757,8 +14493,8 @@
           "time": "OPEN 24:00 / START 24:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/369127",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -15853,8 +14589,8 @@
           "time": "OPEN 18:30 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/369327",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -16227,8 +14963,8 @@
           "time": "OPEN 18:30 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/367678",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -16421,8 +15157,8 @@
           "time": "OPEN 21:30 / START 22:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/370816",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -16786,8 +15522,8 @@
           "time": "OPEN 12:00 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/plusone/367589",
           "source": "新宿ロフトプラスワン",
           "category": "トークライブ",
@@ -16835,8 +15571,8 @@
           "time": "OPEN 12:30 / START 13:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/370154",
           "source": "Rock Cafe Loft",
           "category": "トークライブ",
@@ -17202,8 +15938,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://entabe.jp/62758/gusto-waiwai-kanpai-fes-coupon-2026",
           "source": "えん食べ",
           "category": "ピザ",
@@ -17529,8 +16265,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62734/marugame-toshiake-udon-2027",
           "source": "えん食べ",
           "category": "うどん",
@@ -23005,8 +21741,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://entabe.jp/62667/valentine-new-sweets-matome-2027",
           "source": "えん食べ",
           "category": "チョコレート",
@@ -28623,6 +27359,30 @@
           "firstSeenAt": "2026-12-24T05:00:08.155Z"
         },
         {
+          "id": "0be4ad1e76ad",
+          "startDate": "2027-01-26",
+          "title": "喋るし聞くし",
+          "titleZh": "喋るし聞くし",
+          "place": "LOFT9 Shibuya（渋谷区円山町）",
+          "time": "OPEN 18:00 / START 19:00",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.loft-prj.co.jp/loft9/371875",
+          "source": "LOFT9 Shibuya",
+          "category": "トークライブ",
+          "objectType": "event",
+          "blurb": "出演：カーネーション吉田、スパイク松浦、紅しょうが稲田",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-26T02:17:50.815Z"
+        },
+        {
           "id": "285c7a50d173",
           "startDate": "2027-01-26",
           "endDate": "2027-01-30",
@@ -28953,8 +27713,8 @@
           "time": "OPEN 18:00 / START 19:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.loft-prj.co.jp/loft9/369335",
           "source": "LOFT9 Shibuya",
           "category": "トークライブ",
@@ -29203,8 +27963,8 @@
           "time": "OPEN 19:00 / START 20:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.loft-prj.co.jp/loft9/371005",
           "source": "LOFT9 Shibuya",
           "category": "トークライブ",
@@ -29741,8 +28501,8 @@
           "time": "OPEN 17:30 / START 18:30",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.loft-prj.co.jp/loft9/371775",
           "source": "LOFT9 Shibuya",
           "category": "トークライブ",
@@ -29904,6 +28664,30 @@
           "firstSeenAt": "2026-12-04T11:02:15.282Z"
         },
         {
+          "id": "a150afb78a5c",
+          "startDate": "2027-01-31",
+          "title": "フォーンクルック幹治の〈B面人生劇場〉vol.5",
+          "titleZh": "フォーンクルック幹治の〈B面人生劇場〉vol.5",
+          "place": "Rock Cafe Loft is your room（新宿区歌舞伎町）",
+          "time": "OPEN 17:00 / START 17:30",
+          "price": "详见活动页",
+          "vibe": "小众音乐",
+          "color": "#d6a72d",
+          "symbol": "●",
+          "sourceUrl": "https://www.loft-prj.co.jp/rockcafe/371910",
+          "source": "Rock Cafe Loft",
+          "category": "トークライブ",
+          "objectType": "event",
+          "blurb": "出演：ジョージ・カックル、渡辺麻耶、ジョー横溝",
+          "state": "pending",
+          "decidedBy": null,
+          "reasons": [
+            "review:no_public_experience_signal"
+          ],
+          "signals": [],
+          "firstSeenAt": "2026-12-26T02:17:50.815Z"
+        },
+        {
           "id": "aa8f1424832b",
           "startDate": "2027-01-31",
           "title": "私だけのインターネット ～Parklife～",
@@ -30058,8 +28842,8 @@
           "time": "OPEN 11:30 / START 12:00",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.loft-prj.co.jp/loft9/371043",
           "source": "LOFT9 Shibuya",
           "category": "トークライブ",
@@ -30098,6 +28882,34 @@
             "signal:tech"
           ],
           "firstSeenAt": "2026-11-15T13:37:08.543Z"
+        },
+        {
+          "id": "020c299edf53",
+          "startDate": "2027-02-02",
+          "title": "おおてなしHR就職・転職合同説明会",
+          "titleZh": "おおてなしHR就職・転職合同説明会",
+          "place": "东京都立产业贸易中心 滨松町馆 · ５階北側",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "奇妙体验",
+          "color": "#3d66f5",
+          "symbol": "◒",
+          "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/hamamatsucho/event/41672",
+          "source": "東京都立産業貿易センター 浜松町館",
+          "category": "就活関連",
+          "audience": "公開",
+          "attribution": "株式会社ネクストビート",
+          "objectType": "event",
+          "state": "rejected",
+          "decidedBy": "rule:not_a_destination",
+          "reasons": [
+            "hard:career_event",
+            "hard:recruiting"
+          ],
+          "signals": [
+            "signal:off_street"
+          ],
+          "firstSeenAt": "2026-12-26T02:17:50.815Z"
         },
         {
           "id": "24fa0baae9b9",
@@ -37695,8 +36507,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "奇妙体验",
-          "color": "#6c59c8",
-          "symbol": "♪",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2027&month=5",
           "source": "東京都立産業貿易センター 台東館",
           "category": "イベント",
@@ -37877,8 +36689,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#ef5b3f",
-          "symbol": "✦",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2027&month=5",
           "source": "東京都立産業貿易センター 台東館",
           "category": "イベント",
@@ -37953,8 +36765,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "小众音乐",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#ef5b3f",
+          "symbol": "✦",
           "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2027&month=5",
           "source": "東京都立産業貿易センター 台東館",
           "category": "イベント",
@@ -39317,35 +38129,6 @@
           "firstSeenAt": "2026-08-27T18:20:11.801Z"
         },
         {
-          "id": "baba50667279",
-          "startDate": "2026-11-14",
-          "endDate": "2026-12-25",
-          "title": "髑髏城の七人 LAST STAND",
-          "titleZh": "髑髏城の七人 LAST STAND",
-          "place": "新橋演舞場",
-          "time": "详见场次",
-          "price": "3,500円 ～ 17,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/494436",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "劇団☆新感線",
-          "objectType": "exhibition",
-          "popularity": 8,
-          "blurb": "在新桥演舞场观看大型舞台剧《髑髏城の七人 LAST STAND》。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "3eec531255c3",
           "startDate": "2026-11-19",
           "endDate": "2027-01-11",
@@ -39522,8 +38305,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62704/sukesan-udon-toshikoshi-soba-10off-2026",
           "source": "えん食べ",
           "category": "そば",
@@ -39536,35 +38319,6 @@
           ],
           "signals": [],
           "firstSeenAt": "2026-12-22T03:18:49.113Z"
-        },
-        {
-          "id": "372f81ac7220",
-          "startDate": "2026-12-02",
-          "endDate": "2026-12-25",
-          "title": "十二月大歌舞伎",
-          "titleZh": "十二月大歌舞伎",
-          "place": "歌舞伎座",
-          "time": "详见场次",
-          "price": "4,500円 ～ 17,000円",
-          "vibe": "艺术现场",
-          "color": "#6c59c8",
-          "symbol": "♪",
-          "sourceUrl": "https://stage.corich.jp/stage/507272",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "松竹",
-          "objectType": "exhibition",
-          "popularity": 0,
-          "blurb": "在歌舞伎座看十二月大歌舞伎公演，欣赏传统歌舞伎舞台。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
         },
         {
           "id": "b2180e7b4a29",
@@ -39819,35 +38573,6 @@
           "firstSeenAt": "2026-12-14T07:43:19.559Z"
         },
         {
-          "id": "67b13cbad9ce",
-          "startDate": "2026-12-12",
-          "endDate": "2026-12-25",
-          "title": "ブロードウェイ クリスマス・ワンダーランド 2026",
-          "titleZh": "ブロードウェイ クリスマス・ワンダーランド 2026",
-          "place": "東急シアターオーブ",
-          "time": "详见场次",
-          "price": "4,800円 ～ 11,800円",
-          "vibe": "艺术现场",
-          "color": "#ef5b3f",
-          "symbol": "✦",
-          "sourceUrl": "https://stage.corich.jp/stage/511793",
-          "source": "CoRich舞台芸術！",
-          "category": "舞台・演劇",
-          "attribution": "Bunkamura",
-          "objectType": "exhibition",
-          "popularity": 0,
-          "blurb": "在東急シアターオーブ观看大型百老汇圣诞主题演出。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "signal:theater"
-          ],
-          "signals": [
-            "signal:theater"
-          ],
-          "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
           "id": "4ca2c02fe0b3",
           "startDate": "2026-12-13",
           "endDate": "2026-12-30",
@@ -39875,31 +38600,6 @@
             "signal:theater"
           ],
           "firstSeenAt": "2026-11-15T14:22:29.501Z"
-        },
-        {
-          "id": "0e87f6dd94ad",
-          "startDate": "2026-12-14",
-          "endDate": "2026-12-25",
-          "title": "【じゅうじゅうカルビ】カルビランチが430円引きの1,099円！ランチ食べ放題も1,099円 12月25日まで「歳末大感謝祭」",
-          "titleZh": "【じゅうじゅうカルビ】カルビランチが430円引きの1,099円！ランチ食べ放題も1,099円 12月25日まで「歳末大感謝祭」",
-          "place": "东京都内 · 详见记事",
-          "time": "营业时间内",
-          "price": "详见记事",
-          "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
-          "sourceUrl": "https://entabe.jp/62605/jyujyukarubi-saimatsu-daikanshasai-2026-12",
-          "source": "えん食べ",
-          "category": "焼肉",
-          "objectType": "exhibition",
-          "blurb": "じゅうじゅうカルビ岁末感谢祭，用app会员优惠吃钏拌饭午餐或80分钟午餐自助。",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-15T05:00:07.049Z"
         },
         {
           "id": "07c39b3d26e0",
@@ -40567,8 +39267,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#d6a72d",
+          "symbol": "●",
           "sourceUrl": "https://entabe.jp/62781/gusto-akami-steak-special-set-2026",
           "source": "えん食べ",
           "category": "ステーキ",
@@ -40617,8 +39317,8 @@
           "time": "营业时间内",
           "price": "详见记事",
           "vibe": "奇妙体验",
-          "color": "#d6a72d",
-          "symbol": "●",
+          "color": "#3d66f5",
+          "symbol": "◒",
           "sourceUrl": "https://entabe.jp/62665/gyukaku-tarabagani-2026",
           "source": "えん食べ",
           "category": "焼肉",
@@ -44601,8 +43301,8 @@
           "time": "详见活动页",
           "price": "详见活动页",
           "vibe": "艺术现场",
-          "color": "#3d66f5",
-          "symbol": "◒",
+          "color": "#6c59c8",
+          "symbol": "♪",
           "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2027&month=5",
           "source": "東京都立産業貿易センター 台東館",
           "category": "展示会・見本市",
@@ -44898,6 +43598,35 @@
           "objectType": "exhibition",
           "state": "pending",
           "decidedBy": null,
+          "reasons": [
+            "signal:art"
+          ],
+          "signals": [
+            "signal:art",
+            "signal:off_street"
+          ],
+          "firstSeenAt": "2026-12-14T12:38:56.985Z"
+        },
+        {
+          "id": "dcc243b090ce",
+          "startDate": "2027-06-24",
+          "endDate": "2027-06-27",
+          "title": "たんす屋株式会社「たんす屋夏祭り」",
+          "titleZh": "たんす屋株式会社「たんす屋夏祭り」",
+          "place": "东京都立产业贸易中心 台东馆（浅草） · ７階南側",
+          "time": "详见活动页",
+          "price": "详见活动页",
+          "vibe": "艺术现场",
+          "color": "#ef5b3f",
+          "symbol": "✦",
+          "sourceUrl": "https://www.sanbo.metro.tokyo.lg.jp/taito/event?year=2027&month=6",
+          "source": "東京都立産業貿易センター 台東館",
+          "category": "展示会・見本市",
+          "audience": "招待",
+          "attribution": "たんす屋株式会社",
+          "objectType": "exhibition",
+          "state": "rejected",
+          "decidedBy": "rule:not_open_to_public",
           "reasons": [
             "signal:art"
           ],
@@ -55043,7 +53772,7 @@
         },
         {
           "id": "0588a1ce5106",
-          "startDate": "2026-12-25",
+          "startDate": "2026-12-26",
           "title": "ルミネtheよしもと",
           "titleZh": "ルミネtheよしもと",
           "place": "新宿 · ルミネtheよしもと",
@@ -55072,7 +53801,7 @@
         },
         {
           "id": "1a7c89c95576",
-          "startDate": "2026-12-25",
+          "startDate": "2026-12-26",
           "title": "渋谷よしもと漫才劇場",
           "titleZh": "渋谷よしもと漫才劇場",
           "place": "渋谷 · 渋谷よしもと漫才劇場",
@@ -55101,7 +53830,7 @@
         },
         {
           "id": "674fdacf147d",
-          "startDate": "2026-12-25",
+          "startDate": "2026-12-26",
           "title": "神保町よしもと漫才劇場",
           "titleZh": "神保町よしもと漫才劇場",
           "place": "神保町 · 神保町よしもと漫才劇場",
@@ -55130,7 +53859,7 @@
         },
         {
           "id": "7edc507ca8f8",
-          "startDate": "2026-12-25",
+          "startDate": "2026-12-26",
           "title": "YOSHIMOTO ROPPONGI THEATER",
           "titleZh": "YOSHIMOTO ROPPONGI THEATER",
           "place": "六本木 · YOSHIMOTO ROPPONGI THEATER",
@@ -55268,32 +53997,6 @@
             "signal:hands_on"
           ],
           "firstSeenAt": "2026-12-04T05:00:07.233Z"
-        },
-        {
-          "id": "1555f8e66dbb",
-          "startDate": "2026-12-25",
-          "title": "吉祥寺のジュンク堂にシェア本棚「キューブックス」 東京初出店",
-          "titleZh": "吉祥寺のジュンク堂にシェア本棚「キューブックス」 東京初出店",
-          "place": "武蔵野市吉祥寺本町1",
-          "time": "报道所述变动日",
-          "price": "不适用",
-          "vibe": "奇妙体验",
-          "color": "#3d66f5",
-          "symbol": "◒",
-          "sourceUrl": "https://kichijoji.keizai.biz/headline/3492/",
-          "source": "吉祥寺経済新聞",
-          "category": "買う",
-          "why": "东京新出现的店铺形态，适合和朋友一起尝鲜",
-          "changeType": "opening",
-          "attribution": "吉祥寺経済新聞",
-          "objectType": "opening",
-          "state": "pending",
-          "decidedBy": null,
-          "reasons": [
-            "review:no_public_experience_signal"
-          ],
-          "signals": [],
-          "firstSeenAt": "2026-12-18T05:00:36.028Z"
         },
         {
           "id": "da881a4c156e",
