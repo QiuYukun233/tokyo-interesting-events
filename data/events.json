@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T10:31:26+09:00",
-  "updatedAtLabel": "今日 10:31",
+  "updatedAt": "2026-12-27T14:03:02+09:00",
+  "updatedAtLabel": "今日 14:03",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -18,16 +18,19 @@
       "count": 1
     },
     {
+      "name": "JR-Cross",
+      "ok": true,
+      "count": 6
+    },
+    {
       "name": "My TOKYO",
-      "ok": false,
-      "count": 0,
-      "error": "My TOKYO returned 403 for https://www.my.metro.tokyo.lg.jp/event/?sort=near-end"
+      "ok": true,
+      "count": 20
     },
     {
       "name": "Tokyo Big Sight",
-      "ok": false,
-      "count": 0,
-      "error": "Tokyo Big Sight returned 403 for https://www.opendata.metro.tokyo.lg.jp/tokyobigsight/tokyobigsighteventinformation.csv"
+      "ok": true,
+      "count": 53
     },
     {
       "name": "東京大学",
@@ -105,6 +108,16 @@
       "count": 1
     },
     {
+      "name": "CoRich舞台芸術！",
+      "ok": true,
+      "count": 249
+    },
+    {
+      "name": "スポーツエントリー",
+      "ok": true,
+      "count": 386
+    },
+    {
       "name": "新宿ロフトプラスワン",
       "ok": true,
       "count": 76
@@ -127,12 +140,12 @@
     {
       "name": "えん食べ",
       "ok": true,
-      "count": 34
+      "count": 37
     },
     {
       "name": "東京ミニシアター上映時間",
       "ok": true,
-      "count": 490
+      "count": 477
     },
     {
       "name": "東京都立産業貿易センター 台東館",
@@ -143,21 +156,6 @@
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
       "count": 263
-    },
-    {
-      "name": "JR-Cross",
-      "ok": true,
-      "count": 6
-    },
-    {
-      "name": "CoRich舞台芸術！",
-      "ok": true,
-      "count": 241
-    },
-    {
-      "name": "スポーツエントリー",
-      "ok": true,
-      "count": 386
     }
   ],
   "events": [
