@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:38:46+09:00",
-  "updatedAtLabel": "今日 11:38",
+  "updatedAt": "2026-12-31T14:03:23+09:00",
+  "updatedAtLabel": "今日 14:03",
   "sourceStatus": [
     {
       "name": "産総研・臨海副都心センター",
@@ -16,6 +16,11 @@
       "name": "東京都公園協会 · 特別体験",
       "ok": true,
       "count": 1
+    },
+    {
+      "name": "JR-Cross",
+      "ok": true,
+      "count": 6
     },
     {
       "name": "My TOKYO",
@@ -103,6 +108,16 @@
       "count": 1
     },
     {
+      "name": "CoRich舞台芸術！",
+      "ok": true,
+      "count": 233
+    },
+    {
+      "name": "スポーツエントリー",
+      "ok": true,
+      "count": 386
+    },
+    {
       "name": "新宿ロフトプラスワン",
       "ok": true,
       "count": 81
@@ -110,7 +125,7 @@
     {
       "name": "阿佐ヶ谷ロフトA",
       "ok": true,
-      "count": 79
+      "count": 80
     },
     {
       "name": "LOFT9 Shibuya",
@@ -124,8 +139,9 @@
     },
     {
       "name": "えん食べ",
-      "ok": true,
-      "count": 40
+      "ok": false,
+      "count": 0,
+      "error": "えん食べ returned 403 for https://entabe.jp/news/gourmet"
     },
     {
       "name": "東京ミニシアター上映時間",
@@ -141,21 +157,6 @@
       "name": "東京都立産業貿易センター 浜松町館",
       "ok": true,
       "count": 263
-    },
-    {
-      "name": "JR-Cross",
-      "ok": true,
-      "count": 6
-    },
-    {
-      "name": "CoRich舞台芸術！",
-      "ok": true,
-      "count": 235
-    },
-    {
-      "name": "スポーツエントリー",
-      "ok": true,
-      "count": 386
     }
   ],
   "events": [
